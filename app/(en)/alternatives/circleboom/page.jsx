@@ -95,7 +95,7 @@ export default function CircleboomAlternativePage() {
 
       <section className="container lp-hero">
         <div className="page-hero">
-          <Breadcrumbs items={[{ name: 'Circleboom alternative', path: PATH }]} />
+          <Breadcrumbs items={[{ name: 'Alternatives', path: '/alternatives' }, { name: 'Circleboom alternative', path: PATH }]} />
           <div className="eyebrow" style={{ marginTop: 28 }}>Circleboom alternative</div>
           <h1>Free Circleboom Alternative for Mass Unfollow on <span className="gradient-text">Twitter (X)</span></h1>
           <p className="lead">If all you need from Circleboom is cleaning up who you follow, UnfollowX Pro does that job for free: a Chrome extension that finds non-followers and inactive accounts and lets you mass unfollow on Twitter (X) at a safe pace — no password, no subscription.</p>
@@ -168,7 +168,7 @@ export default function CircleboomAlternativePage() {
       <section className="container lp-section" aria-labelledby="cb-guides">
         <div className="section-head" data-reveal=""><div className="eyebrow">Related</div><h2 id="cb-guides">Compare and learn more</h2></div>
         <div className="article-grid">{guides.map((a) => <ArticleCard key={a.slug} article={a} location="circleboom_guides" />)}</div>
-        <p className="lp-note">Also see the <Link href="/mass-unfollow-twitter">mass unfollow tool</Link>, the <Link href="/twitter-non-followers-checker">non-followers checker</Link> and <Link href="/features">all features</Link>.</p>
+        <p className="lp-note">Also see <Link href="/alternatives">all unfollow tool alternatives</Link>, the <Link href="/mass-unfollow-twitter">mass unfollow tool</Link>, the <Link href="/twitter-non-followers-checker">non-followers checker</Link> and <Link href="/features">all features</Link>.</p>
       </section>
 
       <CtaBand location="circleboom_cta" title="Clean up who you follow — free." text="A focused, free alternative for unfollowing on Twitter (X). No password, no subscription, whitelist always respected." secondary={{ label: 'How mass unfollow works', href: '/mass-unfollow-twitter' }} />

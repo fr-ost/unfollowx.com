@@ -31,6 +31,7 @@ ${officialFacts().map((f) => `- ${f.label}: ${f.value}${f.href && f.href !== f.v
 - [Mass unfollow on Twitter (X)](${SITE_URL}/mass-unfollow-twitter): the bulk unfollow tool — filters, pacing, whitelist, FAQ
 - [Unfollow non-followers on Twitter (X)](${SITE_URL}/twitter-non-followers-checker): free non-followers checker
 - [See who unfollowed you on Twitter (X)](${SITE_URL}/x-follower-tracker): follower tracker
+- [Unfollow tool alternatives](${SITE_URL}/alternatives): alternatives hub and comparisons
 - [Circleboom alternative](${SITE_URL}/alternatives/circleboom): factual comparison for unfollowing
 - [Features](${SITE_URL}/features): every feature, each linked to a guide
 - [About](${SITE_URL}/about): who makes UnfollowX Pro, official facts

@@ -12,6 +12,7 @@ const columns = [
       ['Mass unfollow on Twitter', '/mass-unfollow-twitter'],
       ['Unfollow non-followers', '/twitter-non-followers-checker'],
       ['See who unfollowed you', '/x-follower-tracker'],
+      ['Unfollow tool alternatives', '/alternatives'],
       ['Circleboom alternative', '/alternatives/circleboom'],
       ['How to unfollow on Twitter', '/blog/how-to-unfollow-on-twitter']
     ]
