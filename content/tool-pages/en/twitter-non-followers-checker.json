@@ -1,0 +1,145 @@
+{
+  "meta": {
+    "title": "Unfollow Non-Followers on Twitter (X) – Free Checker",
+    "description": "Find and unfollow non-followers on Twitter (X) with a free Chrome extension: a read-only check of who doesn’t follow you back, then a paced bulk unfollow."
+  },
+  "breadcrumbs": [
+    "Features",
+    "Non-followers checker"
+  ],
+  "eyebrow": "Twitter / X non-followers checker",
+  "h1": [
+    "Unfollow Non-Followers on Twitter (X) – ",
+    "Free Checker"
+  ],
+  "lead": "UnfollowX Pro, a free Chrome extension, shows who doesn’t follow you back on Twitter (X) after one read-only scan of the accounts you follow. You review the list, protect anyone you want to keep, and unfollow the rest in bulk at a safe pace. No password and no sign-up.",
+  "points": [
+    "Uses X’s own “follows you” flag for every account",
+    "Scans in the background — about a minute for most lists",
+    "Results stay in Chrome extension storage on your computer"
+  ],
+  "heroShot": {
+    "alt": "Twitter non-followers checker: the UnfollowX Pro popup after a scan, showing 432 accounts that don’t follow back and an Unfollow non-followers button",
+    "caption": "The popup right after a scan (real interface, sample account)"
+  },
+  "how": {
+    "eyebrow": "How the check works",
+    "title": "Three numbers, then a list you can work with.",
+    "paragraphs": [
+      "A non-follower checker compares two sides of every relationship: accounts you follow, and whether each of them follows you. UnfollowX Pro reads your following list page by page through X’s own Following timeline, which includes X’s per-account “follows you” flag, so there’s no guesswork and no second list to match.",
+      "When the scan finishes, the popup shows **Following**, **Don’t follow back** and **Mutuals**. **Review & pick** opens the full list in the dashboard."
+    ],
+    "steps": [
+      {
+        "b": "Open x.com in Chrome",
+        "span": "Signed in to the account you want to check. No password is shared."
+      },
+      {
+        "b": "Press “Scan my following”",
+        "span": "In the UnfollowX Pro popup. The scan only reads."
+      },
+      {
+        "b": "Review “Don’t follow back”",
+        "span": "Search, filter and sort; protect anyone with the shield."
+      },
+      {
+        "b": "Decide",
+        "span": "Keep, export to CSV, or unfollow selected accounts at your own pace."
+      }
+    ]
+  },
+  "refine": {
+    "eyebrow": "Beyond a raw list",
+    "title": "Turn hundreds of non-followers into a short, sensible list.",
+    "intro": "Most people don’t want to unfollow every non-follower — news, experts and creators rarely follow back. These tools help you find the ones you actually mean.",
+    "cards": [
+      {
+        "title": "Filters that matter",
+        "text": "No profile photo, under 10 posts, under 50 followers, follows 10× more than followed, verified, private — plus followers range, follow ratio, join date, bio keywords and writing system."
+      },
+      {
+        "title": "Inactive and not blue",
+        "text": "Check when each non-follower last posted (30, 90, 180 days or a year) and see who doesn’t have a blue check. Unreadable accounts are listed separately, never guessed."
+      },
+      {
+        "title": "Protection first",
+        "text": "Whitelisted accounts and Keep rules (verified, private, big accounts, keywords, recent follows) can’t be selected or unfollowed in any mode."
+      }
+    ]
+  },
+  "methods": {
+    "eyebrow": "Your options",
+    "title": "Checker vs checking by hand",
+    "paragraphs": [
+      "You can always check the **Follows you** label on each profile, or compare the following and follower files in [X’s data archive](https://help.x.com/en/managing-your-account/accessing-your-x-data). Both are free and accurate; both get slow past a hundred or so accounts, and neither is easy to repeat.",
+      "A checker does the same comparison in a minute and lets you act on the result. Our step-by-step guide covers all three methods: [how to see who doesn’t follow you back on X](/blog/how-to-see-who-doesnt-follow-you-back-on-x)."
+    ],
+    "shot": {
+      "alt": "UnfollowX Pro dashboard Following page: Don’t follow back tab, quick filters, account list with followers, posts and join date, whitelist shields and a bar to save, keep, export or unfollow selected accounts",
+      "caption": "Following page: Don’t follow back tab, filters and selection (sample accounts)"
+    }
+  },
+  "bulk": {
+    "eyebrow": "Next step",
+    "title": "Unfollow them in bulk",
+    "paragraphs": [
+      "Once the list looks right, press **Unfollow N non-followers** in the popup, or select specific accounts in the dashboard and unfollow just those. Whitelisted accounts and anything covered by a Keep rule are skipped automatically.",
+      "The run works in the background with random delays, breaks and a daily limit ({defaultDailyLimit} by default). It rests if X asks it to slow down and stops if X asks you to verify, and you can pause or stop at any time. See how it works on the [mass unfollow on Twitter page](/mass-unfollow-twitter), or read the [step-by-step bulk unfollow guide](/blog/how-to-mass-unfollow-accounts-on-x) before a large run."
+    ],
+    "shot": {
+      "alt": "Unfollow non-followers on Twitter (X) in bulk: the UnfollowX Pro popup during a paced run, 127 of 408 unfollowed, with Pause and Stop",
+      "caption": "A paced run unfollowing non-followers (real interface, sample account)"
+    },
+    "warning": "X applies its own limits and rules to every account, so no tool can guarantee X will never limit an account. Start with the Safe or Balanced preset and stop if X shows a warning."
+  },
+  "faq": {
+    "eyebrow": "Questions",
+    "title": "About the non-followers checker",
+    "items": [
+      {
+        "id": "accurate",
+        "q": "How accurate is the non-follower check?",
+        "a": [
+          "It uses X’s own “follows you” flag for each account in your following list, read through the same Following timeline X’s website uses. If X returns an incomplete list, rescan before acting. Results are a snapshot of the moment you scanned."
+        ]
+      },
+      {
+        "id": "read-only",
+        "q": "Does checking unfollow anyone?",
+        "a": [
+          "No. The scan is read-only. Nothing changes on your account until you select accounts and start an action yourself."
+        ]
+      },
+      {
+        "id": "size",
+        "q": "Does it work with large following lists?",
+        "a": [
+          "Yes. UnfollowX Pro sets no cap on list size. Very large lists simply take longer to read, and X’s own availability can affect how quickly it answers."
+        ]
+      },
+      {
+        "id": "free",
+        "q": "Is the checker free?",
+        "a": [
+          "Yes — like every UnfollowX Pro feature. No subscription, no premium tier, no per-check fee."
+        ]
+      },
+      {
+        "id": "mobile",
+        "q": "Can I check non-followers on my phone?",
+        "a": [
+          "Not with UnfollowX Pro; it’s a desktop Chrome extension. The results apply to your account everywhere, so you can review on a computer and keep using X on mobile."
+        ]
+      }
+    ]
+  },
+  "guides": {
+    "eyebrow": "Related guides",
+    "title": "Learn more"
+  },
+  "cta": {
+    "title": "Find out who doesn’t follow you back.",
+    "text": "Free forever. Read-only scan. No password, no subscription, no premium unlocks.",
+    "secondary": "See all features"
+  }
+}

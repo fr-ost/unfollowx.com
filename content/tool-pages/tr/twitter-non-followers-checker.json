@@ -1,0 +1,145 @@
+{
+  "meta": {
+    "title": "Twitter (X) Takip Etmeyenleri Ücretsiz Takipten Çık | UnfollowX Pro",
+    "description": "Twitter (X) üzerinde seni takip etmeyenleri ücretsiz Chrome eklentisiyle bul: önce yalnızca okuyan bir kontrol, sonra kontrollü hızda toplu takipten çıkma."
+  },
+  "breadcrumbs": [
+    "Özellikler",
+    "Takip etmeyenleri bulma aracı"
+  ],
+  "eyebrow": "Twitter / X takip etmeyenleri bulma aracı",
+  "h1": [
+    "Twitter (X) Hesabında Takip Etmeyenleri Takipten Çık – ",
+    "Ücretsiz Kontrol Aracı"
+  ],
+  "lead": "Ücretsiz bir Chrome eklentisi olan UnfollowX Pro, takip ettiğin hesapları yalnızca okuyan tek bir taramayla Twitter (X) üzerinde seni kimin geri takip etmediğini gösterir. Listeyi incelersin, tutmak istediklerini korursun ve geri kalanları güvenli bir hızda toplu olarak takipten çıkarsın. Şifre yok, kayıt yok.",
+  "points": [
+    "Her hesap için X'in kendi “seni takip ediyor” işaretini kullanır",
+    "Arka planda tarar: çoğu liste için yaklaşık bir dakika",
+    "Sonuçlar bilgisayarındaki Chrome eklenti depolama alanında kalır"
+  ],
+  "heroShot": {
+    "alt": "Twitter takip etmeyenleri bulma aracı: tarama sonrası UnfollowX Pro açılır penceresi; geri takip etmeyen 432 hesap ve “Takip etmeyenleri takipten çık” düğmesi görünüyor",
+    "caption": "Taramadan hemen sonra açılır pencere (gerçek arayüz, örnek hesap)"
+  },
+  "how": {
+    "eyebrow": "Kontrol nasıl çalışır",
+    "title": "Önce üç sayı, sonra üzerinde çalışabileceğin bir liste.",
+    "paragraphs": [
+      "Takip etmeyenleri bulan bir araç, her ilişkinin iki tarafını karşılaştırır: takip ettiğin hesaplar ve her birinin seni takip edip etmediği. UnfollowX Pro, takip listeni X'in kendi Takip edilenler akışı üzerinden sayfa sayfa okur. Bu akış, her hesap için X'in “seni takip ediyor” işaretini içerir. Yani tahmin yürütmeye ya da eşleştirilecek ikinci bir listeye gerek kalmaz.",
+      "Tarama bitince açılır pencere **Takip edilenler**, **Seni takip etmeyenler** ve **Karşılıklı** sayılarını gösterir. **İncele ve seç** düğmesi tam listeyi panelde açar."
+    ],
+    "steps": [
+      {
+        "b": "Chrome'da x.com'u aç",
+        "span": "Kontrol etmek istediğin hesapla giriş yapmış ol. Şifre paylaşılmaz."
+      },
+      {
+        "b": "“Takip ettiklerimi tara” düğmesine bas",
+        "span": "UnfollowX Pro açılır penceresinde. Tarama yalnızca okur."
+      },
+      {
+        "b": "“Seni takip etmeyenler” listesini incele",
+        "span": "Ara, filtrele ve sırala; dilediğin hesabı kalkanla koru."
+      },
+      {
+        "b": "Karar ver",
+        "span": "Tut, CSV olarak dışa aktar ya da seçtiğin hesapları kendi hızında takipten çık."
+      }
+    ]
+  },
+  "refine": {
+    "eyebrow": "Ham listenin ötesinde",
+    "title": "Yüzlerce takip etmeyeni kısa ve mantıklı bir listeye dönüştür.",
+    "intro": "Çoğu kişi, takip etmeyen herkesi takipten çıkmak istemez. Haber hesapları, uzmanlar ve içerik üreticileri nadiren geri takip eder. Bu araçlar, gerçekten çıkarmak istediklerini bulmana yardım eder.",
+    "cards": [
+      {
+        "title": "İşe yarayan filtreler",
+        "text": "Profil fotoğrafı yok, 10'dan az gönderi, 50'den az takipçi, takipçisinin 10× fazlasını takip ediyor, onaylı, gizli. Ayrıca takipçi aralığı, takip oranı, katılma tarihi, biyografideki anahtar kelimeler ve yazı sistemi."
+      },
+      {
+        "title": "Pasif ve mavi değil",
+        "text": "Seni takip etmeyen her hesabın en son ne zaman paylaşım yaptığına bak (30, 90, 180 gün ya da bir yıl) ve kimin mavi tiki olmadığını gör. Okunamayan hesaplar ayrı listelenir, asla tahmin edilmez."
+      },
+      {
+        "title": "Önce koruma",
+        "text": "Beyaz listedeki hesaplar ve Tutma kurallarına giren hesaplar (onaylı, gizli, büyük hesaplar, anahtar kelimeler, yakın zamanda takip edilenler) hiçbir modda seçilemez ve takipten çıkarılamaz."
+      }
+    ]
+  },
+  "methods": {
+    "eyebrow": "Seçeneklerin",
+    "title": "Kontrol aracı mı, elle kontrol mü?",
+    "paragraphs": [
+      "Her profildeki **Seni takip ediyor** etiketine her zaman bakabilir ya da [X'in veri arşivindeki](https://help.x.com/en/managing-your-account/accessing-your-x-data) takip edilenler ve takipçiler dosyalarını karşılaştırabilirsin. İkisi de ücretsiz ve doğru. Ama ikisi de yüz civarı hesabı geçince yavaşlar ve hiçbirini tekrarlamak kolay değildir.",
+      "Bir kontrol aracı aynı karşılaştırmayı bir dakikada yapar ve sonuca göre harekete geçmeni sağlar. Adım adım rehberimiz üç yöntemi de anlatıyor: [X'te seni kimin geri takip etmediğini görme](/blog/how-to-see-who-doesnt-follow-you-back-on-x)."
+    ],
+    "shot": {
+      "alt": "UnfollowX Pro paneli, Takip edilenler sayfası: “Seni takip etmeyenler” sekmesi, hızlı filtreler, takipçi, gönderi ve katılma tarihi bilgileriyle hesap listesi, beyaz liste kalkanları ve seçili hesapları kaydetmek, tutmak, dışa aktarmak ya da takipten çıkmak için bir çubuk",
+      "caption": "Takip edilenler sayfası: “Seni takip etmeyenler” sekmesi, filtreler ve seçim (örnek hesaplar)"
+    }
+  },
+  "bulk": {
+    "eyebrow": "Sonraki adım",
+    "title": "Onları toplu olarak takipten çık",
+    "paragraphs": [
+      "Liste doğru görünüyorsa açılır pencerede **Takip etmeyen N hesabı takipten çık** düğmesine bas ya da panelde belirli hesapları seçip yalnızca onları takipten çık. Beyaz listedeki hesaplar ve bir Tutma kuralına giren her şey otomatik olarak atlanır.",
+      "İşlem arka planda rastgele beklemeler, molalar ve günlük bir sınırla (varsayılan olarak {defaultDailyLimit}) çalışır. X yavaşlamasını isterse dinlenir, X senden doğrulama isterse durur; sen de istediğin an duraklatabilir ya da durdurabilirsin. Nasıl çalıştığını [Twitter'da toplu takipten çıkma sayfasında](/mass-unfollow-twitter) görebilir ya da büyük bir işlemden önce [adım adım toplu takipten çıkma rehberini](/blog/how-to-mass-unfollow-accounts-on-x) okuyabilirsin."
+    ],
+    "shot": {
+      "alt": "Twitter (X) üzerinde takip etmeyenleri toplu olarak takipten çıkma: kontrollü hızdaki bir işlem sırasında UnfollowX Pro açılır penceresi, 408 hesaptan 127'si takipten çıkarılmış, Duraklat ve Durdur düğmeleriyle",
+      "caption": "Takip etmeyenleri kontrollü hızda takipten çıkaran bir işlem (gerçek arayüz, örnek hesap)"
+    },
+    "warning": "X her hesaba kendi sınırlarını ve kurallarını uygular; bu yüzden hiçbir araç X'in bir hesabı asla kısıtlamayacağını garanti edemez. Güvenli ya da Dengeli ön ayarıyla başla ve X bir uyarı gösterirse dur."
+  },
+  "faq": {
+    "eyebrow": "Sorular",
+    "title": "Takip etmeyenleri bulma aracı hakkında",
+    "items": [
+      {
+        "id": "accurate",
+        "q": "Takip etmeyen kontrolü ne kadar doğru?",
+        "a": [
+          "Takip listendeki her hesap için X'in kendi “seni takip ediyor” işaretini kullanır; bu işaret, X'in sitesinin kullandığı aynı Takip edilenler akışından okunur. X eksik bir liste döndürürse işlem yapmadan önce yeniden tara. Sonuçlar, tarama yaptığın anın bir anlık görüntüsüdür."
+        ]
+      },
+      {
+        "id": "read-only",
+        "q": "Kontrol etmek birini takipten çıkarır mı?",
+        "a": [
+          "Hayır. Tarama yalnızca okur. Sen hesapları seçip bir işlemi kendin başlatana kadar hesabında hiçbir şey değişmez."
+        ]
+      },
+      {
+        "id": "size",
+        "q": "Uzun takip listeleriyle çalışır mı?",
+        "a": [
+          "Evet. UnfollowX Pro liste boyutuna bir üst sınır koymaz. Çok uzun listelerin okunması yalnızca daha uzun sürer; X'in o anki hizmet durumu da ne kadar hızlı yanıt verdiğini etkileyebilir."
+        ]
+      },
+      {
+        "id": "free",
+        "q": "Kontrol aracı ücretsiz mi?",
+        "a": [
+          "Evet, UnfollowX Pro'nun diğer tüm özellikleri gibi. Abonelik yok, premium paket yok, kontrol başına ücret yok."
+        ]
+      },
+      {
+        "id": "mobile",
+        "q": "Takip etmeyenleri telefonumdan kontrol edebilir miyim?",
+        "a": [
+          "UnfollowX Pro ile hayır; bu bir masaüstü Chrome eklentisi. Sonuçlar hesabın için her yerde geçerlidir, yani bilgisayarda inceleyip X'i telefonda kullanmaya devam edebilirsin."
+        ]
+      }
+    ]
+  },
+  "guides": {
+    "eyebrow": "İlgili rehberler",
+    "title": "Daha fazlasını öğren"
+  },
+  "cta": {
+    "title": "Seni kimin geri takip etmediğini öğren.",
+    "text": "Sonsuza dek ücretsiz. Yalnızca okuyan tarama. Şifre yok, abonelik yok, parayla açılan özellik yok.",
+    "secondary": "Tüm özellikleri gör"
+  }
+}

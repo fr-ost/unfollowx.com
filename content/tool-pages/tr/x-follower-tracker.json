@@ -1,0 +1,132 @@
+{
+  "meta": {
+    "title": "Twitter (X) Hesabını Takipten Çıkanları Gör | UnfollowX Pro",
+    "description": "Twitter (X) üzerinde seni kimin takipten çıktığını gör: ücretsiz Chrome takipçi izleme. Yanlış alarm vermeyen karşılaştırma, geri takip, veriler cihazında."
+  },
+  "breadcrumbs": [
+    "Özellikler",
+    "Takipçi izleme aracı"
+  ],
+  "eyebrow": "X / Twitter takipçi izleme aracı",
+  "h1": [
+    "Twitter (X) Hesabını ",
+    "Takipten Çıkanları Gör"
+  ],
+  "lead": "Twitter (X) üzerinde seni kimin takipten çıktığını görmek için bugünkü takipçilerini daha önceki bir listeyle karşılaştırman gerekir, çünkü X takipten çıkma bildirimi göndermez. Ücretsiz bir Chrome eklentisi olan UnfollowX Pro bunu senin yerine yapar: her eksiksiz takipçi kontrolü bir öncekiyle karşılaştırılır ve her değişiklik kendi cihazında listelenir.",
+  "points": [
+    "Seni takipten çıkanlar, Yeni takipçiler ve Geri takip etmediklerin",
+    "Eksik okumalar asla karşılaştırılmaz: yanlış alarm yok",
+    "Anlık görüntüler Chrome eklenti depolama alanında kalır"
+  ],
+  "heroShot": {
+    "alt": "UnfollowX Pro paneli, Takipçiler sayfası: “Seni takipten çıkanlar” (23), “Yeni takipçiler” (12) ve “Geri takip etmediklerin” (48) sekmeleri, üç hesap seçili",
+    "caption": "Takipçiler sayfası: Seni takipten çıkanlar, Yeni takipçiler, Geri takip etmediklerin (örnek hesaplar)"
+  },
+  "how": {
+    "eyebrow": "İzleme nasıl çalışır",
+    "title": "Anlık görüntüler girer, değişiklikler çıkar.",
+    "paragraphs": [
+      "Her taramadan sonra UnfollowX Pro takipçilerini okur ve bir anlık görüntü kaydeder. Bu okuma hiçbir şeyi değiştirmez, kontrollü hızda ilerler ve yarıda kesilirse kaldığı yerden devam edebilir. Bir sonraki kontrolde yeni eksiksiz listeyi bir öncekiyle karşılaştırır.",
+      "Önceden listede olup artık olmayan hesaplar, iki kontrol arasındaki tarihlerle birlikte **Seni takipten çıkanlar** altında görünür. Yeni gelen hesaplar **Yeni takipçiler** altında yer alır. Üçüncü sekme olan **Geri takip etmediklerin** ise senin geri takip etmediğin takipçileri gösterir.",
+      "İlk kontrol başlangıç noktandır; bu yüzden hiç kimseyi takipten çıkan olarak listelemez. Daha ayrıntılı bir açıklama için [X'te yeni ve kaybedilen takipçileri nasıl izleyeceğini](/blog/what-an-x-follower-tracker-can-and-cannot-tell-you) oku."
+    ],
+    "steps": [
+      {
+        "b": "Başlangıç noktası için bir kez tara",
+        "span": "x.com'da “Takip ettiklerimi tara” düğmesine bas. Takipçilerin hemen ardından okunur."
+      },
+      {
+        "b": "Daha sonra yeniden kontrol et",
+        "span": "Yeniden tara ya da paneldeki Takipçiler sayfasında “Şimdi kontrol et” düğmesine bas."
+      },
+      {
+        "b": "Her değişikliği gör",
+        "span": "Seni takipten çıkanlar, Yeni takipçiler ve Geri takip etmediklerin (arama ve CSV dışa aktarma ile)."
+      },
+      {
+        "b": "İstersen harekete geç",
+        "span": "Gidenleri takipten çık ya da yeni takipçilerini geri takip et; hepsi kendi hızında."
+      }
+    ]
+  },
+  "why": {
+    "eyebrow": "Güvenilir olacak şekilde tasarlandı",
+    "title": "Boş yere alarm vermeyen bir izleme aracı.",
+    "cards": [
+      {
+        "title": "Yalnızca eksiksiz okumalar",
+        "text": "X eksik bir takipçi listesi döndürürse hiçbir şey karşılaştırılmaz. Böylece kimse yanlışlıkla “seni takipten çıktı” olarak görünmez."
+      },
+      {
+        "title": "Zaman içindeki büyüme",
+        "text": "Genel bakış, takip ettiklerinin ve takipçilerinin 30 gün, 90 gün ya da tüm zamanlar için grafiğini gösterir. Grafik taramalarından oluşur ve ekran okuyucular için bir tablo görünümü de vardır."
+      },
+      {
+        "title": "Tasarımı gereği gizli",
+        "text": "Anlık görüntüler ve değişiklik kayıtları Chrome eklenti depolama alanında kalır. Takipçi listelerin geliştiriciye yüklenmez."
+      }
+    ]
+  },
+  "act": {
+    "eyebrow": "Geri takip et ve temizle",
+    "title": "Değişikliklerden kararlara.",
+    "paragraphs": [
+      "Yeni takipçilerini seçip geri takip et ya da gidenlerden hâlâ takip ettiklerini seçip takipten çık. Takip etme ve takipten çıkma aynı hız ayarlarını, molaları ve günlük sınırı paylaşır; X'in kendi [takip sınırları](https://help.x.com/en/using-x/x-follow-limit) da yine geçerlidir.",
+      "Kontrol etmek yerine bildirim mi istersin? Yeni takipten çıkanlar için isteğe bağlı masaüstü bildirimlerini aç."
+    ],
+    "shot": {
+      "alt": "Koyu modda UnfollowX Pro açılır penceresi: tarama sonuçları ve “23 kişi seni takipten çıktı · Kim olduklarını gör” mesajı",
+      "caption": "Biri seni takipten çıktığında açılır pencere bunu söyler (koyu mod, örnek hesap)"
+    }
+  },
+  "faq": {
+    "eyebrow": "Sorular",
+    "title": "Takipçi izleme aracı hakkında",
+    "items": [
+      {
+        "id": "past",
+        "q": "İzleme aracı, eklentiyi kurmadan önceki takipten çıkmaları gösterebilir mi?",
+        "a": [
+          "Hiçbir izleme aracı bunu yapamaz. X bir takipten çıkma geçmişi tutmaz; bu yüzden izleme, ilk eksiksiz takipçi anlık görüntünle başlar ve o andan sonraki değişiklikleri gösterir."
+        ]
+      },
+      {
+        "id": "big",
+        "q": "Büyük hesaplarda çalışır mı?",
+        "a": [
+          "Evet. 20.000'den fazla takipçisi olan hesaplarda takipçi kontrolü her taramadan sonra değil, Takipçiler sayfasında “Şimdi kontrol et” düğmesine bastığında çalışır, çünkü çok büyük bir listeyi okumak biraz zaman alır."
+        ]
+      },
+      {
+        "id": "notify",
+        "q": "Biri beni takipten çıktığında bildirim alabilir miyim?",
+        "a": [
+          "Evet, istersen. Masaüstü bildirimleri varsayılan olarak kapalıdır; Ayarlar'dan açtığında Chrome senden izin ister. Bildirimler bilgisayarında gösterilir, hiçbir yere bir şey gönderilmez."
+        ]
+      },
+      {
+        "id": "why",
+        "q": "Biri beni takipten çıkmadığı hâlde neden “seni takipten çıktı” olarak görünüyor?",
+        "a": [
+          "Askıya alınan, devre dışı bırakılan ve silinen hesaplar takipçi listelerinden düşer; seni engelleyen herkes de öyle. İzleme aracı, bir hesabın artık takipçilerin arasında olmadığını bildirir. Nedenini öğrenmen gerekiyorsa profili aç."
+        ]
+      },
+      {
+        "id": "free",
+        "q": "Takipçi izleme ücretsiz mi?",
+        "a": [
+          "Evet. UnfollowX Pro'nun tüm özellikleri sonsuza dek ücretsiz; abonelik ya da premium paket yok."
+        ]
+      }
+    ]
+  },
+  "guides": {
+    "eyebrow": "İlgili rehberler",
+    "title": "Daha fazlasını öğren"
+  },
+  "cta": {
+    "title": "Takipçilerini bugün izlemeye başla.",
+    "text": "İlk anlık görüntünden itibaren her değişiklik. Sonsuza dek ücretsiz, abonelik yok, premium plan yok.",
+    "secondary": "Tüm özellikleri gör"
+  }
+}

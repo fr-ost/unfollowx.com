@@ -1,0 +1,47 @@
+{
+  "_note": "Strings shared by the three tool pages and the localized page frame.",
+  "home": "الرئيسية",
+  "install": "أضِف إلى Chrome، مجاني للأبد",
+  "updated": "آخر تحديث: {date}",
+  "rating": "{rating}/{best} على Chrome Web Store · التقييمات: {count} · المستخدمون: {users}",
+  "keyFacts": {
+    "title": "معلومات أساسية",
+    "caption": "معلومات أساسية عن UnfollowX Pro",
+    "price": [
+      "السعر",
+      "مجاني. بلا باقة مدفوعة ولا اشتراك ولا فترة تجريبية."
+    ],
+    "platform": [
+      "المنصة",
+      "Google Chrome {minChrome} أو أحدث على سطح المكتب"
+    ],
+    "connect": [
+      "طريقة الاتصال",
+      "يعمل داخل جلسة X التي سجّلت الدخول إليها بالفعل في Chrome، ولا يطلب كلمة مرورك أبدًا."
+    ],
+    "data": [
+      "مكان تخزين بياناتك",
+      "في مساحة تخزين إضافات Chrome على حاسوبك، لا على خوادم المطوّر."
+    ],
+    "pacing": [
+      "الوتيرة الافتراضية",
+      "{delay} بين الإجراءات، واستراحة {rest} كل {every} إجراء، وحتى {daily} إجراء خلال آخر 24 ساعة (وضع «متوازن»). وكلها قابلة للتعديل."
+    ],
+    "languages": [
+      "اللغات",
+      "لغات الواجهة ({count}): {list}"
+    ],
+    "version": [
+      "أحدث إصدار",
+      "{version}، حُدِّث في {date}"
+    ],
+    "changelog": "سجل التغييرات"
+  },
+  "presetNames": {
+    "Safe": "آمن",
+    "Balanced": "متوازن",
+    "Fast": "سريع"
+  },
+  "guidesInEnglish": "هذه الأدلة باللغة الإنجليزية.",
+  "moreInLanguage": "المزيد بالعربية"
+}

@@ -1,0 +1,256 @@
+{
+  "meta": {
+    "title": "Unfollow Massal di Twitter (X), Gratis | UnfollowX Pro",
+    "description": "Unfollow massal Twitter (X) gratis: saring yang tidak mengikuti balik dan akun tidak aktif, lalu unfollow dengan jeda aman dan batas harian. Tanpa kata sandi."
+  },
+  "breadcrumb": "Unfollow massal di Twitter",
+  "eyebrow": "Alat unfollow massal gratis untuk Chrome",
+  "h1": [
+    "Unfollow Massal di ",
+    "Twitter (X)"
+  ],
+  "lead": "Dengan UnfollowX Pro, Anda bisa unfollow massal di Twitter (X) secara gratis. Pindai akun yang Anda ikuti, saring yang tidak mengikuti balik dan profil yang tidak aktif, lindungi orang-orang yang penting bagi Anda, lalu unfollow sekaligus dengan kecepatan manusia yang aman. Semuanya tanpa membagikan kata sandi Anda.",
+  "points": [
+    "Gratis selamanya: tanpa langganan, tanpa paket premium",
+    "Jeda acak, istirahat, dan batas harian di setiap proses",
+    "Akun di daftar putih tidak pernah berhenti diikuti, dalam mode apa pun"
+  ],
+  "heroShot": {
+    "alt": "Unfollow massal di Twitter (X) sedang berjalan: popup UnfollowX Pro saat proses bertahap, 127 dari 408 sudah berhenti diikuti, akun berikutnya dalam 12 detik, dengan tombol Jeda dan Hentikan",
+    "caption": "Proses unfollow massal bertahap (antarmuka asli, akun contoh)"
+  },
+  "what": {
+    "eyebrow": "Apa yang dilakukannya",
+    "title": "Alat unfollow massal Twitter yang menampilkan semuanya lebih dulu",
+    "paragraphs": [
+      "Situs web X sendiri hanya memungkinkan Anda berhenti mengikuti akun satu per satu. Untuk beberapa profil saja, itu tidak masalah. Namun, merapikan ratusan akun yang Anda ikuti secara manual berarti membuka setiap profil, mengecek apakah mereka mengikuti Anda balik, lalu menekan tombol Berhenti mengikuti berulang kali.",
+      "UnfollowX Pro adalah ekstensi Chrome gratis yang melakukan pengecekan itu untuk Anda. Satu kali pemindaian hanya-baca menelusuri seluruh daftar akun yang Anda ikuti dan menandai setiap akun sebagai saling ikuti atau tidak mengikuti balik. Setelah itu, Anda menyaring daftarnya, melindungi siapa pun yang ingin Anda pertahankan, lalu memulai proses unfollow massal yang menyelesaikan pilihan Anda dengan sendirinya, sementara Anda mengerjakan hal lain.",
+      "Tidak ada yang berubah di akun Anda sampai Anda memilih tindakan, dan setiap proses memakai pengaturan kecepatan yang bisa Anda lihat dan ubah. Jika Anda hanya ingin tahu siapa yang tidak mengikuti Anda balik, mulailah dengan [alat gratis untuk mengecek siapa yang tidak mengikuti balik](/twitter-non-followers-checker)."
+    ],
+    "shot": {
+      "alt": "Unfollow massal akun Twitter: halaman Mengikuti di UnfollowX Pro dengan tab Tidak mengikuti balik, filter cepat, perisai daftar putih, dan bilah untuk mempertahankan, mengekspor, atau berhenti mengikuti akun yang dipilih",
+      "caption": "Halaman Mengikuti: saring, pilih, dan lindungi sebelum unfollow massal (akun contoh)"
+    }
+  },
+  "steps": {
+    "eyebrow": "Cara kerjanya",
+    "title": "Cara unfollow massal di Twitter (X) dalam 3 langkah",
+    "intro": "Sebagian besar daftar selesai dipindai dalam sekitar satu menit. Proses unfollow-nya sendiri sengaja dibuat lebih lambat. Justru itu intinya.",
+    "items": [
+      {
+        "name": "Pasang UnfollowX Pro dan buka X",
+        "text": "Tambahkan ekstensi gratis ini dari Chrome Web Store, lalu masuk ke x.com (atau twitter.com) di Chrome dengan akun yang ingin Anda rapikan. Tidak ada kata sandi yang dibagikan dan tidak perlu mendaftar."
+      },
+      {
+        "name": "Pindai dan saring siapa yang ingin Anda unfollow",
+        "text": "Klik ikon ekstensi lalu tekan “Pindai yang saya ikuti”. Pemindaian hanya membaca data. Buka Tinjau & pilih untuk menyaring daftar (yang tidak mengikuti balik, akun tidak aktif, tanpa foto profil, bukan biru, sedikit postingan), lalu lindungi siapa pun dengan perisai daftar putih."
+      },
+      {
+        "name": "Mulai proses unfollow massal bertahap",
+        "text": "Tekan “Berhenti mengikuti N yang tidak mengikuti balik” atau berhenti mengikuti akun pilihan Anda. Proses berjalan di latar belakang dengan jeda acak, istirahat, dan batas harian Anda, melewati akun di daftar putih, serta bisa dijeda atau dihentikan kapan saja."
+      }
+    ],
+    "note": "Ingin panduan lengkap dengan setiap tombol dan pengaturan? Baca [panduan penyiapan UnfollowX Pro](/setup) langkah demi langkah.",
+    "howToName": "Cara unfollow massal di Twitter (X) dengan UnfollowX Pro",
+    "howToDescription": "Pindai daftar akun yang Anda ikuti, saring siapa yang ingin Anda unfollow, lindungi akun dengan daftar putih, lalu jalankan unfollow massal bertahap di Twitter (X).",
+    "howToTools": [
+      "Google Chrome {minChrome} atau yang lebih baru (desktop)",
+      "Ekstensi Chrome UnfollowX Pro"
+    ]
+  },
+  "filters": {
+    "eyebrow": "Filter",
+    "title": "Pilih dengan tepat siapa yang ingin Anda unfollow",
+    "intro": "Kebanyakan orang tidak ingin berhenti mengikuti semua yang tidak mengikuti balik. Situs berita, pakar, dan kreator memang jarang mengikuti balik. Filter mengubah daftar yang panjang menjadi daftar pendek yang benar-benar Anda pilih.",
+    "items": [
+      {
+        "title": "Yang tidak mengikuti balik",
+        "text": "Tab Tidak mengikuti balik menampilkan setiap akun yang tidak mengikuti Anda, berdasarkan tanda “mengikuti Anda” dari X sendiri. Akun yang saling mengikuti ada di tab Saling ikuti."
+      },
+      {
+        "title": "Tidak aktif: 30, 90, 180 hari atau 1 tahun",
+        "text": "Saring berdasarkan postingan, balasan, atau repost terbaru yang bisa dibaca ekstensi. Akun yang tanggalnya tidak bisa dibaca dicantumkan sebagai Tidak tersedia, tidak pernah ditebak."
+      },
+      {
+        "title": "Tanpa foto profil",
+        "text": "Satu filter cepat menemukan akun yang masih memakai avatar bawaan. Sering kali itu profil yang sudah ditinggalkan atau akun sekali pakai."
+      },
+      {
+        "title": "Bukan biru (tidak terverifikasi)",
+        "text": "Tab Bukan biru menampilkan akun tanpa centang biru X Premium. Centang lama dan centang organisasi diberi tag, tidak disembunyikan."
+      },
+      {
+        "title": "Sedikit postingan",
+        "text": "Kurang dari 10 postingan, kurang dari 50 pengikut, atau mengikuti 10× lebih banyak akun daripada jumlah pengikutnya. Ini filter cepat untuk akun yang kurang aktif."
+      },
+      {
+        "title": "Dan lainnya",
+        "text": "Rentang jumlah pengikut, rasio mengikuti/pengikut, tanggal bergabung, bio berisi / tidak berisi, sistem penulisan, cari berdasarkan nama atau nama pengguna, dan grup tersimpan."
+      }
+    ]
+  },
+  "pace": {
+    "eyebrow": "Kecepatan aman",
+    "title": "Pengaturan kecepatan bawaan di setiap unfollow massal",
+    "bullets": [
+      "**Jeda acak** di antara tindakan, jadi proses tidak pernah berjalan dengan ritme yang tetap.",
+      "**Istirahat** setelah sejumlah tindakan tertentu.",
+      "**Batas harian** yang dihitung dalam 24 jam terakhir ({defaultDailyLimit} secara default), dan proses otomatis berlanjut begitu batasnya longgar lagi.",
+      "**Beristirahat** saat X meminta ekstensi melambat, dan **berhenti** saat X meminta Anda memverifikasi akun.",
+      "**Berhenti darurat** dengan Alt + Shift + S."
+    ],
+    "table": {
+      "caption": "Preset kecepatan UnfollowX Pro",
+      "preset": "Preset",
+      "between": "Di antara tindakan",
+      "break": "Istirahat",
+      "daily": "Batas harian",
+      "default": "(default)",
+      "every": "{rest} setiap {n}"
+    },
+    "note": "**Terus terang:** X menerapkan batas dan aturannya sendiri pada setiap akun, apa pun alat yang Anda pakai, dan tidak ada alat yang bisa menjamin X tidak akan pernah membatasi sebuah akun. Mulailah dengan Aman atau Seimbang, hindari berhenti mengikuti ribuan akun sekaligus, dan hentikan proses jika X menampilkan peringatan. Selengkapnya di [cara kerja batasan X](/faq#faq-rate-limits)."
+  },
+  "compare": {
+    "eyebrow": "Perbandingan",
+    "title": "Unfollow manual vs UnfollowX Pro",
+    "intro": "Unfollow secara manual itu gratis dan cukup untuk beberapa akun. Jika sudah lebih dari beberapa puluh akun, alat unfollow massal benar-benar menghemat waktu.",
+    "caption": "Perbandingan unfollow manual di X dengan UnfollowX Pro",
+    "headers": [
+      "Tugas",
+      "Manual di X",
+      "Dengan UnfollowX Pro"
+    ],
+    "rows": [
+      [
+        "Melihat siapa yang mengikuti balik",
+        "Buka setiap profil dan cari label “Mengikuti Anda”",
+        "Semua akun ditandai setelah satu kali pemindaian hanya-baca"
+      ],
+      [
+        "Menemukan akun tidak aktif",
+        "Buka setiap profil dan cek postingan terakhirnya",
+        "Filter 30 / 90 / 180 / 365 hari"
+      ],
+      [
+        "Berhenti mengikuti 300 akun",
+        "300 klik terpisah (plus konfirmasinya)",
+        "Pilih satu grup, cukup tekan mulai sekali"
+      ],
+      [
+        "Melindungi akun penting",
+        "Anda harus mengingatnya sendiri",
+        "Daftar putih dan Aturan pertahankan, dicek sebelum setiap unfollow"
+      ],
+      [
+        "Kecepatan",
+        "Tergantung seberapa cepat Anda mengeklik",
+        "Jeda acak, istirahat, dan batas harian"
+      ],
+      [
+        "Catatan perubahan",
+        "Tidak ada",
+        "Riwayat dengan tanggal, ekspor CSV, dan Ikuti lagi"
+      ],
+      [
+        "Bisa di ponsel",
+        "Ya",
+        "Tidak, hanya Chrome desktop {minChrome}+"
+      ],
+      [
+        "Biaya",
+        "Gratis",
+        "Gratis, tanpa langganan atau paket premium"
+      ]
+    ],
+    "note": "Sedang membandingkan alat? Lihat [alat unfollow massal terbaik untuk Twitter (X)](/blog/best-free-x-unfollow-tools-what-to-look-for) atau halaman [alternatif Circleboom gratis](/alternatives/circleboom) kami."
+  },
+  "protect": {
+    "eyebrow": "Perlindungan",
+    "title": "Daftar putih dan Aturan pertahankan",
+    "paragraphs": [
+      "Ketuk perisai di akun mana pun untuk menambahkannya ke **daftar putih** Anda. Akun di daftar putih tidak bisa dipilih dan tidak pernah berhenti diikuti, dalam mode apa pun, termasuk “Berhenti mengikuti semua”. Anda bisa menempelkan beberapa nama pengguna atau tautan profil sekaligus, atau mengimpor daftar putih dari file CSV atau teks dan mengecek siapa saja yang akan ditambahkan sebelum ada yang berubah.",
+      "**Aturan pertahankan** melindungi seluruh kelompok: akun terverifikasi, akun privat, akun dengan pengikut di atas jumlah tertentu, siapa pun yang nama, nama pengguna, atau bionya cocok dengan kata kunci, dan akun yang Anda ikuti dalam N hari terakhir. Keduanya dicek ulang sebelum setiap unfollow, bahkan di tengah proses. Panduan: [cara memasukkan akun ke daftar putih sebelum unfollow](/blog/how-to-whitelist-accounts-before-unfollowing-on-x)."
+    ],
+    "shot": {
+      "alt": "Alat unfollow Twitter: Aturan pertahankan di Pengaturan UnfollowX Pro, untuk mempertahankan akun terverifikasi, akun privat, akun di atas jumlah pengikut tertentu, akun yang baru diikuti, dan yang cocok dengan kata kunci",
+      "caption": "Aturan pertahankan di Pengaturan (antarmuka asli)"
+    }
+  },
+  "privacy": {
+    "eyebrow": "Privasi",
+    "title": "Tanpa kata sandi. Daftar Anda tetap di komputer Anda.",
+    "text": "UnfollowX Pro bekerja di dalam sesi X yang sudah Anda gunakan di Chrome, jadi ekstensi ini tidak pernah meminta kata sandi Anda dan tidak pernah masuk atas nama Anda. Hasil pindaian, snapshot pengikut, daftar putih, pengaturan, dan riwayat Anda disimpan di penyimpanan ekstensi Chrome di perangkat Anda, tidak diunggah ke pengembang. Statistik penggunaan anonim bisa dimatikan di Pengaturan, dan satu tombol menghapus semua data ekstensi. Detail lengkapnya ada di [kebijakan privasi](/privacy)."
+  },
+  "faq": {
+    "eyebrow": "Pertanyaan",
+    "title": "Unfollow massal di Twitter: FAQ",
+    "items": [
+      {
+        "id": "free",
+        "q": "Apakah UnfollowX Pro gratis?",
+        "a": [
+          "Ya. Semua fitur gratis, termasuk unfollow massal, filter, daftar putih, Aturan pertahankan, riwayat, dan CSV. Tidak ada masa uji coba, tidak ada langganan, tidak ada paket premium, dan tidak perlu memasukkan data pembayaran."
+        ]
+      },
+      {
+        "id": "allowed",
+        "q": "Apakah unfollow massal diizinkan di Twitter / X?",
+        "a": [
+          "Berhenti mengikuti akun adalah bagian biasa dari memakai X, dan merapikan daftar akun yang Anda ikuti diperbolehkan. Namun, aturan X memang menyasar aktivitas mengikuti dan berhenti mengikuti yang agresif, massal, atau sembarangan, serta “follow churn” (mengikuti lalu berhenti mengikuti untuk menambah pengikut), dan X yang menentukan apa yang dianggap agresif. Baca [aturan otomatisasi X](https://help.x.com/en/rules-and-policies/x-automation) (dicek Desember 2026) dan lakukan pembersihan dengan kecepatan yang wajar."
+        ]
+      },
+      {
+        "id": "safe",
+        "q": "Apakah aman melakukan unfollow massal di X?",
+        "a": [
+          "UnfollowX Pro dirancang agar tindakan Anda tetap terukur: jeda acak di antara tindakan, istirahat rutin, batas harian bergulir, berhenti sejenak saat X meminta ekstensi melambat, dan berhenti total saat X meminta Anda memverifikasi akun. Tidak ada alat yang bisa menjamin X tidak akan pernah membatasi sebuah akun, jadi mulailah dengan preset Aman atau Seimbang dan hentikan proses jika X menampilkan peringatan."
+        ]
+      },
+      {
+        "id": "per-day",
+        "q": "Berapa banyak akun yang bisa saya unfollow per hari?",
+        "a": [
+          "UnfollowX Pro tidak menetapkan batas sendiri. Batas harian di Pengaturan adalah pengatur kecepatan yang Anda kendalikan: {presetList} dalam 24 jam terakhir (default-nya Seimbang, {defaultDailyLimit}), bisa diubah atau dimatikan. Saat batas tercapai, proses menunggu lalu berlanjut otomatis. Pusat Bantuan X menyebutkan [batas teknis mengikuti 400 akun per hari](https://help.x.com/en/using-x/x-follow-limit) (dicek Desember 2026) dan tidak memberikan angka harian terpisah untuk unfollow. Selengkapnya: [batas unfollow Twitter (X) per hari](/blog/x-twitter-unfollow-limit-per-day)."
+        ]
+      },
+      {
+        "id": "password",
+        "q": "Apakah perlu kata sandi Twitter / X saya?",
+        "a": [
+          "Tidak. Ekstensi ini bekerja di dalam sesi X tempat Anda sudah masuk di Chrome. Ekstensi ini tidak pernah meminta, menyimpan, atau mengirim kata sandi Anda, dan tidak punya sistem akun sendiri."
+        ]
+      },
+      {
+        "id": "domains",
+        "q": "Apakah bisa dipakai di twitter.com dan x.com?",
+        "a": [
+          "Ya. UnfollowX Pro berfungsi di x.com maupun twitter.com, di tampilan web X yang baru maupun yang klasik. Ekstensi ini berjalan di Chrome desktop {minChrome} atau yang lebih baru. Chrome di ponsel tidak mendukung ekstensi."
+        ]
+      },
+      {
+        "id": "undo",
+        "q": "Bisakah saya membatalkan unfollow massal?",
+        "a": [
+          "Anda bisa mengikuti ulang. Riwayat menyimpan setiap akun yang pernah berhenti diikuti lewat ekstensi, lengkap dengan tanggalnya. Pilih akun yang ingin Anda ikuti kembali, lalu tekan Ikuti lagi. Mengikuti ulang hanya memulihkan status mengikuti, bukan hal lain dari koneksi lama, dan akun privat akan menerima permintaan mengikuti yang baru."
+        ]
+      },
+      {
+        "id": "stop",
+        "q": "Bisakah saya menjeda atau menghentikan proses di tengah jalan?",
+        "a": [
+          "Bisa. Jeda, lanjutkan, atau hentikan dari popup atau dasbor, atau tekan Alt + Shift + S untuk berhenti darurat. Proses tetap berjalan di latar belakang meskipun Anda berpindah tab atau menutup popup."
+        ]
+      }
+    ]
+  },
+  "guides": {
+    "eyebrow": "Panduan terkait",
+    "title": "Pelajari dulu sebelum bersih-bersih besar",
+    "note": "Juga berguna: [unfollow semua akun sekaligus](/blog/how-to-unfollow-everyone-on-x), [temukan akun tidak aktif](/blog/how-to-find-inactive-accounts-on-x), dan [lihat siapa yang berhenti mengikuti Anda](/x-follower-tracker)."
+  },
+  "cta": {
+    "title": "Unfollow massal di Twitter (X), sesuai kecepatan Anda.",
+    "text": "Gratis selamanya. Pemindaian hanya-baca lebih dulu, daftar putih selalu dihormati, tanpa kata sandi.",
+    "secondary": "Lihat semua fitur"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "_note": "Strings shared by the three tool pages and the localized page frame.",
+  "home": "Beranda",
+  "install": "Tambahkan ke Chrome, gratis selamanya",
+  "updated": "Diperbarui {date}",
+  "rating": "{rating}/{best} · {count} rating · {users} pengguna di Chrome Web Store",
+  "keyFacts": {
+    "title": "Fakta utama",
+    "caption": "Fakta utama tentang UnfollowX Pro",
+    "price": [
+      "Harga",
+      "Gratis. Tanpa paket berbayar, langganan, atau masa uji coba."
+    ],
+    "platform": [
+      "Platform",
+      "Google Chrome {minChrome} atau yang lebih baru di desktop"
+    ],
+    "connect": [
+      "Cara terhubung",
+      "Bekerja di dalam sesi X tempat Anda sudah masuk di Chrome. Tidak pernah meminta kata sandi Anda."
+    ],
+    "data": [
+      "Tempat data Anda disimpan",
+      "Di penyimpanan ekstensi Chrome di komputer Anda, bukan di server pengembang."
+    ],
+    "pacing": [
+      "Pengaturan kecepatan default",
+      "Jeda {delay} di antara tindakan, istirahat {rest} setiap {every} tindakan, dan maksimal {daily} tindakan dalam 24 jam terakhir (preset Seimbang). Semuanya bisa diubah."
+    ],
+    "languages": [
+      "Bahasa",
+      "{count} bahasa antarmuka: {list}"
+    ],
+    "version": [
+      "Versi terbaru",
+      "{version}, diperbarui {date}"
+    ],
+    "changelog": "catatan perubahan"
+  },
+  "presetNames": {
+    "Safe": "Aman",
+    "Balanced": "Seimbang",
+    "Fast": "Cepat"
+  },
+  "guidesInEnglish": "Panduan ini dalam bahasa Inggris.",
+  "moreInLanguage": "Lainnya dalam bahasa Indonesia"
+}

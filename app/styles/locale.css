@@ -36,3 +36,9 @@
 @media (max-width: 900px) {
   .locale-how, .locale-split, .locale-cards, .locale-checks { grid-template-columns: 1fr; }
 }
+
+/* Localized tool pages (html[lang]): Devanagari needs room for vowel signs and
+   Arabic must not get letter-spacing (it breaks the joining of letters). */
+html[lang='hi'] :is(h1, h2, h3), html[lang='ar'] :is(h1, h2, h3) { letter-spacing: 0; line-height: 1.3; }
+html[lang='hi'] :is(h1, h2, h3) { font-family: var(--font-sans); }
+html[lang='hi'] .eyebrow, html[lang='ar'] .eyebrow { letter-spacing: 0; text-transform: none; }

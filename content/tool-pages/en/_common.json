@@ -1,0 +1,47 @@
+{
+  "_note": "Strings shared by the three tool pages and the localized page frame.",
+  "home": "Home",
+  "install": "Add to Chrome — Free Forever",
+  "updated": "Updated {date}",
+  "rating": "{rating}/{best} · {count} ratings · {users} users on the Chrome Web Store",
+  "keyFacts": {
+    "title": "Key facts",
+    "caption": "Key facts about UnfollowX Pro",
+    "price": [
+      "Price",
+      "Free. No paid tier, subscription or trial."
+    ],
+    "platform": [
+      "Platform",
+      "Google Chrome {minChrome} or later on desktop"
+    ],
+    "connect": [
+      "How it connects",
+      "Works inside the X session you are already signed in to in Chrome. It never asks for your password."
+    ],
+    "data": [
+      "Where your data is stored",
+      "In Chrome extension storage on your computer, not on the developer’s servers."
+    ],
+    "pacing": [
+      "Pacing defaults",
+      "{delay} between actions, a {rest} break every {every} actions, and up to {daily} actions per rolling 24 hours (Balanced preset). All adjustable."
+    ],
+    "languages": [
+      "Languages",
+      "{count} interface languages: {list}"
+    ],
+    "version": [
+      "Latest version",
+      "{version}, updated {date}"
+    ],
+    "changelog": "changelog"
+  },
+  "presetNames": {
+    "Safe": "Safe",
+    "Balanced": "Balanced",
+    "Fast": "Fast"
+  },
+  "guidesInEnglish": "These guides are in English.",
+  "moreInLanguage": "More in English"
+}

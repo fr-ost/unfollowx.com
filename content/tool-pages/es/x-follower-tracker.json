@@ -1,0 +1,132 @@
+{
+  "meta": {
+    "title": "Mira quién te dejó de seguir en Twitter (X) | UnfollowX Pro",
+    "description": "Mira quién te dejó de seguir en Twitter (X) con un rastreador gratis para Chrome: instantáneas sin falsas alarmas, seguir de vuelta y datos en tu dispositivo."
+  },
+  "breadcrumbs": [
+    "Funciones",
+    "Rastreador de seguidores"
+  ],
+  "eyebrow": "Rastreador de seguidores de X / Twitter",
+  "h1": [
+    "Mira quién te dejó de seguir en ",
+    "Twitter (X)"
+  ],
+  "lead": "Para ver quién te dejó de seguir en Twitter (X), tienes que comparar tus seguidores de hoy con una lista anterior, porque X no te avisa cuando alguien te deja de seguir. UnfollowX Pro, una extensión gratuita de Chrome, lo hace por ti: cada comprobación completa de seguidores se compara con la anterior, y cada cambio queda registrado en tu propio dispositivo.",
+  "points": [
+    "Te dejaron de seguir, Nuevos seguidores y No los sigues",
+    "Las lecturas parciales nunca se comparan: sin falsas alarmas",
+    "Las instantáneas se quedan en el almacenamiento de extensiones de Chrome"
+  ],
+  "heroShot": {
+    "alt": "Página Seguidores del panel de UnfollowX Pro con las pestañas Te dejaron de seguir (23), Nuevos seguidores (12) y No los sigues (48), y tres cuentas seleccionadas",
+    "caption": "Página Seguidores: Te dejaron de seguir, Nuevos seguidores, No los sigues (cuentas de ejemplo)"
+  },
+  "how": {
+    "eyebrow": "Cómo funciona el rastreador",
+    "title": "Entran instantáneas, salen cambios.",
+    "paragraphs": [
+      "Tras cada escaneo, UnfollowX Pro lee tus seguidores (en modo de solo lectura, a ritmo controlado y pudiendo retomar la lectura si se interrumpe) y guarda una instantánea. En la siguiente comprobación, compara la nueva lista completa con la anterior.",
+      "Las cuentas que estaban antes y ya no están aparecen en **Te dejaron de seguir**, con las fechas entre las dos comprobaciones. Las cuentas nuevas aparecen en **Nuevos seguidores**. Una tercera pestaña, **No los sigues**, muestra a los seguidores que no sigues de vuelta.",
+      "La primera comprobación es tu punto de partida, así que nunca muestra a nadie que te haya dejado de seguir. Para una explicación más detallada, lee [cómo controlar los seguidores que ganas y pierdes en X](/blog/what-an-x-follower-tracker-can-and-cannot-tell-you)."
+    ],
+    "steps": [
+      {
+        "b": "Escanea una vez para guardar un punto de partida",
+        "span": "Pulsa «Escanear mis seguidos» en x.com. Justo después se leen tus seguidores."
+      },
+      {
+        "b": "Vuelve a comprobar más tarde",
+        "span": "Vuelve a escanear o pulsa Comprobar ahora en la página Seguidores del panel."
+      },
+      {
+        "b": "Mira todos los cambios",
+        "span": "Te dejaron de seguir, Nuevos seguidores y No los sigues, con búsqueda y exportación a CSV."
+      },
+      {
+        "b": "Actúa si quieres",
+        "span": "Deja de seguir a quien se fue o sigue de vuelta a tus nuevos seguidores, a tu ritmo."
+      }
+    ]
+  },
+  "why": {
+    "eyebrow": "Pensado para ser fiable",
+    "title": "Un rastreador que no da falsas alarmas.",
+    "cards": [
+      {
+        "title": "Solo lecturas completas",
+        "text": "Si X devuelve una lista de seguidores incompleta, no se compara nada, así que nadie aparece por error como «te dejó de seguir»."
+      },
+      {
+        "title": "Crecimiento a lo largo del tiempo",
+        "text": "La página Resumen muestra en un gráfico tus seguidos y seguidores de los últimos 30 días, 90 días o desde el principio, a partir de tus escaneos, con una vista de tabla para lectores de pantalla."
+      },
+      {
+        "title": "Privado desde el diseño",
+        "text": "Las instantáneas y los registros de cambios se quedan en el almacenamiento de extensiones de Chrome. Tus listas de seguidores no se envían al desarrollador."
+      }
+    ]
+  },
+  "act": {
+    "eyebrow": "Sigue de vuelta y limpia",
+    "title": "De los cambios a las decisiones.",
+    "paragraphs": [
+      "Selecciona a tus nuevos seguidores y síguelos de vuelta, o selecciona a quienes se fueron y todavía sigues, y deja de seguirlos. Seguir y dejar de seguir comparten el mismo ritmo, las mismas pausas y el mismo límite diario, y además se aplican los propios [límites de seguimiento](https://help.x.com/en/using-x/x-follow-limit) de X.",
+      "¿Prefieres un aviso a tener que comprobarlo tú? Activa las notificaciones de escritorio opcionales para enterarte cuando alguien te deje de seguir."
+    ],
+    "shot": {
+      "alt": "Ventana emergente de UnfollowX Pro en modo oscuro con los resultados del escaneo y «23 personas te dejaron de seguir · Ver quiénes»",
+      "caption": "La ventana emergente te avisa cuando alguien te deja de seguir (modo oscuro, cuenta de ejemplo)"
+    }
+  },
+  "faq": {
+    "eyebrow": "Preguntas",
+    "title": "Sobre el rastreador de seguidores",
+    "items": [
+      {
+        "id": "past",
+        "q": "¿El rastreador puede mostrar quién me dejó de seguir antes de instalarlo?",
+        "a": [
+          "Ningún rastreador puede hacerlo. X no guarda un historial de quién deja de seguirte, así que el rastreo empieza con tu primera instantánea completa de seguidores y muestra los cambios a partir de ese momento."
+        ]
+      },
+      {
+        "id": "big",
+        "q": "¿Funciona con cuentas grandes?",
+        "a": [
+          "Sí. En cuentas con más de 20.000 seguidores, la comprobación de seguidores se ejecuta cuando pulsas Comprobar ahora en la página Seguidores, y no después de cada escaneo, porque leer una lista muy grande lleva un tiempo."
+        ]
+      },
+      {
+        "id": "notify",
+        "q": "¿Puede avisarme cuando alguien me deje de seguir?",
+        "a": [
+          "Sí, de forma opcional. Las notificaciones de escritorio están desactivadas por defecto; actívalas en Ajustes y Chrome te pedirá permiso. Las notificaciones se muestran en tu equipo: no se envía nada a ningún sitio."
+        ]
+      },
+      {
+        "id": "why",
+        "q": "¿Por qué alguien aparece como «te dejó de seguir» si no lo hizo?",
+        "a": [
+          "Las cuentas suspendidas, desactivadas y eliminadas desaparecen de las listas de seguidores, igual que cualquiera que te bloquee. El rastreador indica que una cuenta ya no está entre tus seguidores; abre el perfil si necesitas saber por qué."
+        ]
+      },
+      {
+        "id": "free",
+        "q": "¿El rastreo de seguidores es gratis?",
+        "a": [
+          "Sí. Todas las funciones de UnfollowX Pro son gratis para siempre, sin suscripción ni nivel premium."
+        ]
+      }
+    ]
+  },
+  "guides": {
+    "eyebrow": "Guías relacionadas",
+    "title": "Más información"
+  },
+  "cta": {
+    "title": "Empieza hoy a controlar tus seguidores.",
+    "text": "Todos los cambios desde tu primera instantánea. Gratis para siempre, sin suscripción y sin plan premium.",
+    "secondary": "Ver todas las funciones"
+  }
+}

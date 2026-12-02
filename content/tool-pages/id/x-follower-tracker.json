@@ -1,0 +1,132 @@
+{
+  "meta": {
+    "title": "Lihat Siapa yang Unfollow Anda di Twitter (X) | UnfollowX Pro",
+    "description": "Lihat siapa yang unfollow Anda di Twitter (X) dengan pelacak pengikut Chrome gratis. Perbandingan snapshot tanpa alarm palsu, ikuti balik, data di perangkat."
+  },
+  "breadcrumbs": [
+    "Fitur",
+    "Pelacak pengikut"
+  ],
+  "eyebrow": "Pelacak pengikut X / Twitter",
+  "h1": [
+    "Lihat Siapa yang Berhenti Mengikuti Anda di ",
+    "Twitter (X)"
+  ],
+  "lead": "Untuk melihat siapa yang berhenti mengikuti Anda di Twitter (X), Anda perlu membandingkan pengikut Anda hari ini dengan daftar sebelumnya, karena X tidak mengirim notifikasi unfollow. UnfollowX Pro, ekstensi Chrome gratis, melakukannya untuk Anda: setiap pemeriksaan pengikut yang lengkap dibandingkan dengan pemeriksaan sebelumnya, dan setiap perubahan dicantumkan di perangkat Anda sendiri.",
+  "points": [
+    "Berhenti mengikuti Anda, Pengikut baru, dan Tidak Anda ikuti balik",
+    "Pembacaan sebagian tidak pernah dibandingkan, jadi tidak ada alarm palsu",
+    "Snapshot tetap di penyimpanan ekstensi Chrome"
+  ],
+  "heroShot": {
+    "alt": "Halaman Pengikut di dasbor UnfollowX Pro dengan tab Berhenti mengikuti Anda (23), Pengikut baru (12), dan Tidak Anda ikuti balik (48), tiga akun dipilih",
+    "caption": "Halaman Pengikut: Berhenti mengikuti Anda, Pengikut baru, Tidak Anda ikuti balik (akun contoh)"
+  },
+  "how": {
+    "eyebrow": "Cara kerja pelacakan",
+    "title": "Simpan snapshot, lihat perubahannya.",
+    "paragraphs": [
+      "Setelah setiap pemindaian, UnfollowX Pro membaca pengikut Anda (hanya membaca, bertahap, dan bisa dilanjutkan jika terputus) lalu menyimpan snapshot. Pada pemeriksaan berikutnya, daftar lengkap yang baru dibandingkan dengan daftar sebelumnya.",
+      "Akun yang sebelumnya ada tetapi sekarang tidak ada lagi akan muncul di **Berhenti mengikuti Anda**, dengan tanggal di antara kedua pemeriksaan. Akun yang baru muncul di **Pengikut baru**. Tab ketiga menampilkan pengikut yang **tidak Anda ikuti balik**.",
+      "Pemeriksaan pertama menjadi acuan awal Anda, jadi pemeriksaan ini tidak pernah menampilkan siapa pun yang berhenti mengikuti. Untuk penjelasan lebih dalam, baca [cara melacak pengikut baru dan yang hilang di X](/blog/what-an-x-follower-tracker-can-and-cannot-tell-you)."
+    ],
+    "steps": [
+      {
+        "b": "Pindai sekali untuk menyimpan acuan awal",
+        "span": "Tekan “Pindai yang saya ikuti” di x.com. Pengikut Anda dibaca tepat setelahnya."
+      },
+      {
+        "b": "Periksa lagi nanti",
+        "span": "Pindai ulang, atau tekan Periksa sekarang di halaman Pengikut pada dasbor."
+      },
+      {
+        "b": "Lihat setiap perubahan",
+        "span": "Berhenti mengikuti Anda, Pengikut baru, dan Tidak Anda ikuti balik, lengkap dengan pencarian dan ekspor CSV."
+      },
+      {
+        "b": "Bertindak jika Anda mau",
+        "span": "Berhenti mengikuti orang yang sudah pergi, atau ikuti balik pengikut baru, sesuai kecepatan Anda."
+      }
+    ]
+  },
+  "why": {
+    "eyebrow": "Dibuat agar bisa dipercaya",
+    "title": "Pelacak yang tidak memberi alarm palsu.",
+    "cards": [
+      {
+        "title": "Hanya pembacaan lengkap",
+        "text": "Jika X mengembalikan daftar pengikut yang tidak lengkap, tidak ada yang dibandingkan. Jadi, tidak ada orang yang muncul sebagai “berhenti mengikuti Anda” karena kesalahan."
+      },
+      {
+        "title": "Pertumbuhan dari waktu ke waktu",
+        "text": "Halaman Ringkasan menampilkan grafik jumlah yang Anda ikuti dan pengikut selama 30 hari, 90 hari, atau sepanjang waktu, yang disusun dari hasil pindaian Anda, dengan tampilan tabel untuk pembaca layar."
+      },
+      {
+        "title": "Privasi sejak awal",
+        "text": "Snapshot dan catatan perubahan tetap di penyimpanan ekstensi Chrome. Daftar pengikut Anda tidak diunggah ke pengembang."
+      }
+    ]
+  },
+  "act": {
+    "eyebrow": "Ikuti balik & rapikan",
+    "title": "Dari perubahan menjadi keputusan.",
+    "paragraphs": [
+      "Pilih pengikut baru dan ikuti mereka balik, atau pilih orang yang sudah pergi tetapi masih Anda ikuti, lalu berhenti mengikuti mereka. Mengikuti dan berhenti mengikuti memakai kecepatan, istirahat, dan batas harian yang sama, dan [batas mengikuti](https://help.x.com/en/using-x/x-follow-limit) dari X sendiri tetap berlaku.",
+      "Ingin diberi tahu tanpa harus mengecek? Aktifkan notifikasi desktop opsional untuk akun yang baru berhenti mengikuti Anda."
+    ],
+    "shot": {
+      "alt": "Popup UnfollowX Pro dalam mode gelap yang menampilkan hasil pemindaian dan “23 orang berhenti mengikuti Anda · Lihat siapa”",
+      "caption": "Popup memberi tahu Anda saat ada yang berhenti mengikuti Anda (mode gelap, akun contoh)"
+    }
+  },
+  "faq": {
+    "eyebrow": "Pertanyaan",
+    "title": "Tentang pelacak pengikut",
+    "items": [
+      {
+        "id": "past",
+        "q": "Bisakah pelacak menampilkan unfollow dari sebelum saya memasangnya?",
+        "a": [
+          "Tidak ada pelacak yang bisa. X tidak menyimpan riwayat unfollow, jadi pelacakan dimulai dari snapshot pengikut lengkap pertama Anda dan menampilkan perubahan sejak saat itu."
+        ]
+      },
+      {
+        "id": "big",
+        "q": "Apakah bisa dipakai untuk akun besar?",
+        "a": [
+          "Ya. Untuk akun dengan lebih dari 20.000 pengikut, pemeriksaan pengikut berjalan saat Anda menekan Periksa sekarang di halaman Pengikut, bukan setelah setiap pemindaian, karena membaca daftar yang sangat besar butuh waktu."
+        ]
+      },
+      {
+        "id": "notify",
+        "q": "Bisakah saya diberi tahu saat seseorang berhenti mengikuti saya?",
+        "a": [
+          "Ya, secara opsional. Notifikasi desktop mati secara default. Aktifkan di Pengaturan, lalu Chrome akan meminta izin. Notifikasi ditampilkan di komputer Anda, dan tidak ada yang dikirim ke mana pun."
+        ]
+      },
+      {
+        "id": "why",
+        "q": "Kenapa seseorang muncul sebagai “berhenti mengikuti Anda” padahal tidak?",
+        "a": [
+          "Akun yang ditangguhkan, dinonaktifkan, dan dihapus akan hilang dari daftar pengikut, begitu juga siapa pun yang memblokir Anda. Pelacak melaporkan bahwa sebuah akun tidak lagi ada di pengikut Anda. Buka profilnya jika Anda perlu tahu alasannya."
+        ]
+      },
+      {
+        "id": "free",
+        "q": "Apakah pelacakan pengikut gratis?",
+        "a": [
+          "Ya. Semua fitur UnfollowX Pro gratis selamanya, tanpa langganan atau paket premium."
+        ]
+      }
+    ]
+  },
+  "guides": {
+    "eyebrow": "Panduan terkait",
+    "title": "Pelajari lebih lanjut"
+  },
+  "cta": {
+    "title": "Mulai lacak pengikut Anda hari ini.",
+    "text": "Setiap perubahan sejak snapshot pertama Anda. Gratis selamanya, tanpa langganan, tanpa paket premium.",
+    "secondary": "Lihat semua fitur"
+  }
+}

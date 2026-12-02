@@ -1,0 +1,145 @@
+{
+  "meta": {
+    "title": "Deixe de seguir quem não segue você no Twitter (X) | UnfollowX Pro",
+    "description": "Encontre quem não segue você no Twitter (X) com uma extensão grátis do Chrome: verificação somente leitura e, depois, unfollow em massa em ritmo controlado."
+  },
+  "breadcrumbs": [
+    "Recursos",
+    "Verificador de quem não segue de volta"
+  ],
+  "eyebrow": "Verificador de quem não segue de volta no Twitter / X",
+  "h1": [
+    "Deixe de seguir quem não segue você no Twitter (X) – ",
+    "verificador grátis"
+  ],
+  "lead": "O UnfollowX Pro, uma extensão grátis para o Chrome, mostra quem não segue você de volta no Twitter (X) depois de um único escaneamento somente leitura das contas que você segue. Você revisa a lista, protege quem quer manter e deixa de seguir o resto em massa, em um ritmo seguro. Sem senha e sem cadastro.",
+  "points": [
+    "Usa o indicador “Segue você” do próprio X em cada conta",
+    "Escaneia em segundo plano, em cerca de um minuto na maioria das listas",
+    "Os resultados ficam no armazenamento da extensão no Chrome, no seu computador"
+  ],
+  "heroShot": {
+    "alt": "Verificador de quem não segue de volta no Twitter: o pop-up do UnfollowX Pro depois de um escaneamento, mostrando 432 contas que não seguem você de volta e o botão “Deixar de seguir quem não segue você”",
+    "caption": "O pop-up logo depois de um escaneamento (interface real, conta de exemplo)"
+  },
+  "how": {
+    "eyebrow": "Como a verificação funciona",
+    "title": "Três números e depois uma lista que você pode usar.",
+    "paragraphs": [
+      "Um verificador de quem não segue de volta compara os dois lados de cada relação: as contas que você segue e se cada uma delas segue você. O UnfollowX Pro lê a lista de quem você segue, página por página, pela própria lista Seguindo do X, que traz o indicador “Segue você” de cada conta. Assim, não há adivinhação nem uma segunda lista para cruzar.",
+      "Quando o escaneamento termina, o pop-up mostra **Seguindo**, **Não seguem você** e **Mútuos**. **Revisar e escolher** abre a lista completa no painel."
+    ],
+    "steps": [
+      {
+        "b": "Abra o x.com no Chrome",
+        "span": "Conectado à conta que você quer verificar. Nenhuma senha é compartilhada."
+      },
+      {
+        "b": "Clique em “Escanear quem eu sigo”",
+        "span": "No pop-up do UnfollowX Pro. O escaneamento só lê."
+      },
+      {
+        "b": "Revise “Não seguem você”",
+        "span": "Pesquise, filtre e ordene. Proteja quem quiser com o escudo."
+      },
+      {
+        "b": "Decida",
+        "span": "Mantenha, exporte para CSV ou deixe de seguir as contas selecionadas no seu ritmo."
+      }
+    ]
+  },
+  "refine": {
+    "eyebrow": "Mais do que uma lista bruta",
+    "title": "Transforme centenas de contas que não seguem você em uma lista curta e que faz sentido.",
+    "intro": "A maioria das pessoas não quer deixar de seguir todas as contas que não seguem de volta. Perfis de notícias, especialistas e criadores raramente seguem alguém de volta. Estas ferramentas ajudam a encontrar as que você quer mesmo deixar de seguir.",
+    "cards": [
+      {
+        "title": "Filtros que importam",
+        "text": "Sem foto de perfil, menos de 10 posts, menos de 50 seguidores, segue 10× mais contas do que tem de seguidores, verificadas, privadas. E também faixa de seguidores, proporção seguindo/seguidores, data de entrada, palavras-chave na bio e sistema de escrita."
+      },
+      {
+        "title": "Inativas e sem azul",
+        "text": "Veja quando cada conta que não segue você postou pela última vez (30, 90, 180 dias ou um ano) e quem não tem selo azul. Quando não dá para ler uma conta, ela fica em uma lista separada, sem palpites."
+      },
+      {
+        "title": "Proteção em primeiro lugar",
+        "text": "Contas na lista branca ou protegidas pelas Regras para manter (verificadas, privadas, contas grandes, palavras-chave, seguidas recentemente) não podem ser selecionadas e nunca deixam de ser seguidas, em nenhum modo."
+      }
+    ]
+  },
+  "methods": {
+    "eyebrow": "Suas opções",
+    "title": "Verificador vs. verificação manual",
+    "paragraphs": [
+      "Você sempre pode conferir a etiqueta **Segue você** em cada perfil, ou comparar as listas de quem você segue e de seguidores no [arquivo de dados do X](https://help.x.com/en/managing-your-account/accessing-your-x-data). As duas opções são grátis e precisas, mas ficam lentas depois de umas cem contas, e nenhuma é fácil de repetir.",
+      "Um verificador faz a mesma comparação em um minuto e permite que você aja com base no resultado. Nosso guia passo a passo explica os três métodos: [como ver quem não segue você de volta no X](/blog/how-to-see-who-doesnt-follow-you-back-on-x)."
+    ],
+    "shot": {
+      "alt": "Página Seguindo do painel do UnfollowX Pro: aba “Não seguem você”, filtros rápidos, lista de contas com seguidores, posts e data de entrada, escudos da lista branca e uma barra para salvar, manter, exportar ou deixar de seguir as contas selecionadas",
+      "caption": "Página Seguindo: aba “Não seguem você”, filtros e seleção (contas de exemplo)"
+    }
+  },
+  "bulk": {
+    "eyebrow": "Próximo passo",
+    "title": "Deixe de seguir em massa",
+    "paragraphs": [
+      "Quando a lista estiver certa, clique em **Deixar de seguir N que não seguem você** no pop-up, ou selecione contas específicas no painel e deixe de seguir só elas. Contas na lista branca e qualquer conta coberta pelas Regras para manter são puladas automaticamente.",
+      "A tarefa roda em segundo plano com intervalos aleatórios, pausas e um limite diário ({defaultDailyLimit} por padrão). Ela descansa se o X pedir para ir mais devagar e para totalmente se o X pedir que você verifique a conta, e você pode pausar ou parar a qualquer momento. Veja como funciona na [página de unfollow em massa no Twitter](/mass-unfollow-twitter) ou leia o [guia passo a passo de unfollow em massa](/blog/how-to-mass-unfollow-accounts-on-x) antes de uma tarefa grande."
+    ],
+    "shot": {
+      "alt": "Deixar de seguir em massa quem não segue você no Twitter (X): o pop-up do UnfollowX Pro durante uma tarefa em ritmo controlado, com 127 de 408 contas deixadas de seguir e os botões Pausar e Parar",
+      "caption": "Uma tarefa em ritmo controlado deixando de seguir quem não segue você (interface real, conta de exemplo)"
+    },
+    "warning": "O X aplica seus próprios limites e regras a todas as contas, então nenhuma ferramenta pode garantir que o X nunca vai limitar uma conta. Comece com a predefinição Segura ou Equilibrada e pare se o X mostrar um aviso."
+  },
+  "faq": {
+    "eyebrow": "Perguntas",
+    "title": "Sobre o verificador de quem não segue de volta",
+    "items": [
+      {
+        "id": "accurate",
+        "q": "A verificação de quem não segue de volta é precisa?",
+        "a": [
+          "Ela usa o próprio indicador “Segue você” do X para cada conta da lista de quem você segue, lido pela mesma lista Seguindo que o site do X usa. Se o X devolver uma lista incompleta, escaneie de novo antes de agir. Os resultados são um retrato do momento em que você escaneou."
+        ]
+      },
+      {
+        "id": "read-only",
+        "q": "A verificação deixa de seguir alguém?",
+        "a": [
+          "Não. O escaneamento é somente leitura. Nada muda na sua conta até você mesmo selecionar contas e iniciar uma ação."
+        ]
+      },
+      {
+        "id": "size",
+        "q": "Funciona se eu sigo muitas contas?",
+        "a": [
+          "Sim. O UnfollowX Pro não limita o tamanho da lista. Listas muito grandes só levam mais tempo para ser lidas, e a disponibilidade do próprio X pode afetar a velocidade das respostas."
+        ]
+      },
+      {
+        "id": "free",
+        "q": "O verificador é grátis?",
+        "a": [
+          "Sim, como todos os recursos do UnfollowX Pro. Sem assinatura, sem plano premium e sem taxa por verificação."
+        ]
+      },
+      {
+        "id": "mobile",
+        "q": "Posso ver quem não segue de volta pelo celular?",
+        "a": [
+          "Não com o UnfollowX Pro: ele é uma extensão do Chrome para computador. Os resultados valem para a sua conta em qualquer lugar, então você pode revisar no computador e continuar usando o X no celular."
+        ]
+      }
+    ]
+  },
+  "guides": {
+    "eyebrow": "Guias relacionados",
+    "title": "Saiba mais"
+  },
+  "cta": {
+    "title": "Descubra quem não segue você de volta.",
+    "text": "Grátis para sempre. Escaneamento somente leitura. Sem senha, sem assinatura e sem recursos premium para desbloquear.",
+    "secondary": "Ver todos os recursos"
+  }
+}

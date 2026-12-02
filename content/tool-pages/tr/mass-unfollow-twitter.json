@@ -1,0 +1,256 @@
+{
+  "meta": {
+    "title": "Twitter (X) Toplu Takipten Çıkma – Ücretsiz | UnfollowX Pro",
+    "description": "Twitter (X) üzerinde ücretsiz toplu takipten çık: takip etmeyenleri ve pasif hesapları filtrele, molalar ve günlük sınırla güvenli hızda temizle. Şifre yok."
+  },
+  "breadcrumb": "Twitter'da toplu takipten çıkma",
+  "eyebrow": "Chrome için ücretsiz toplu takipten çıkma aracı",
+  "h1": [
+    "Twitter (X) ",
+    "Toplu Takipten Çıkma"
+  ],
+  "lead": "UnfollowX Pro ile Twitter (X) üzerinde ücretsiz olarak toplu takipten çıkabilirsin. Takip ettiğin hesapları tara, takip etmeyenleri ve pasif profilleri filtrele, önemsediğin kişileri koru. Sonra şifreni paylaşmadan, güvenli ve insan hızında toplu takipten çık.",
+  "points": [
+    "Sonsuza dek ücretsiz: abonelik yok, premium paket yok",
+    "Her takipten çıkma işleminde rastgele beklemeler, molalar ve günlük sınır",
+    "Beyaz listedeki hesaplar hiçbir modda takipten çıkarılmaz"
+  ],
+  "heroShot": {
+    "alt": "Twitter (X) üzerinde toplu takipten çıkma sürüyor: kontrollü hızdaki bir işlem sırasında UnfollowX Pro açılır penceresi. 408 hesaptan 127'si takipten çıkarılmış, sıradaki hesap 12 saniye sonra; Duraklat ve Durdur düğmeleri görünüyor",
+    "caption": "Kontrollü hızda bir toplu takipten çıkma işlemi (gerçek arayüz, örnek hesap)"
+  },
+  "what": {
+    "eyebrow": "Ne yapar",
+    "title": "Önce her şeyi gösteren bir Twitter toplu takipten çıkma aracı",
+    "paragraphs": [
+      "X'in kendi sitesi, aynı anda yalnızca bir hesabı takipten çıkmana izin verir. Birkaç profil için bu sorun değil. Ama yüzlerce takibi elle temizlemek için profilleri tek tek açman, seni geri takip edip etmediklerine bakman ve “Takibi bırak” düğmesine defalarca tıklaman gerekir.",
+      "UnfollowX Pro, bu kontrolü senin yerine yapan ücretsiz bir Chrome eklentisi. Yalnızca okuyan tek bir tarama, takip listenin tamamını gözden geçirir ve her hesabı karşılıklı takipleştiğin biri ya da seni takip etmeyen biri olarak işaretler. Ardından listeyi filtreleyip tutmak istediklerini korursun ve seçtiğin hesapları kendi kendine işleyen bir toplu takipten çıkma işlemi başlatırsın. Bu sırada sen başka işlerle uğraşabilirsin.",
+      "Sen bir işlem seçene kadar hesabında hiçbir şey değişmez. Her takipten çıkma işlemi de görüp ayarlayabileceğin hız ayarlarıyla çalışır. Yalnızca seni kimin geri takip etmediğini öğrenmek istiyorsan [ücretsiz takip etmeyenleri bulma aracıyla](/twitter-non-followers-checker) başla."
+    ],
+    "shot": {
+      "alt": "Twitter'da hesapları toplu takipten çıkma: UnfollowX Pro Takip edilenler sayfasında “Seni takip etmeyenler” sekmesi, hızlı filtreler, beyaz liste kalkanları ve seçili hesapları tutmak, dışa aktarmak ya da takipten çıkmak için bir çubuk",
+      "caption": "Takip edilenler sayfası: toplu takipten çıkmadan önce filtrele, seç ve koru (örnek hesaplar)"
+    }
+  },
+  "steps": {
+    "eyebrow": "Nasıl çalışır",
+    "title": "Twitter (X) üzerinde 3 adımda toplu takipten çıkma",
+    "intro": "Çoğu listeyi taramak yaklaşık bir dakika sürer. Takipten çıkma işlemi ise bilerek daha yavaş ilerler. Amaç da bu.",
+    "items": [
+      {
+        "name": "UnfollowX Pro'yu kur ve X'i aç",
+        "text": "Ücretsiz eklentiyi Chrome Web Store'dan ekle. Ardından temizlemek istediğin hesapla giriş yapmışken Chrome'da x.com'u (ya da twitter.com'u) aç. Şifre paylaşılmaz, kayıt da gerekmez."
+      },
+      {
+        "name": "Tara ve kimi takipten çıkacağını filtrele",
+        "text": "Eklenti simgesine tıkla ve “Takip ettiklerimi tara” düğmesine bas. Tarama yalnızca okur. “İncele ve seç” ile listeyi açıp filtrele (takip etmeyenler, pasif hesaplar, profil fotoğrafı olmayanlar, mavi tiki olmayanlar, az gönderisi olanlar) ve dilediğin hesabı beyaz liste kalkanıyla koru."
+      },
+      {
+        "name": "Kontrollü hızda toplu takipten çıkmayı başlat",
+        "text": "“Takip etmeyen N hesabı takipten çık” düğmesine bas ya da seçtiğin hesapları takipten çık. İşlem arka planda rastgele beklemeler, molalar ve günlük sınırınla çalışır. Beyaz listedeki hesapları atlar ve istediğin an duraklatılabilir ya da durdurulabilir."
+      }
+    ],
+    "note": "Her düğmeyi ve ayarı tek tek gösteren bir anlatım mı istersin? Adım adım [UnfollowX Pro kurulum rehberini](/setup) oku.",
+    "howToName": "UnfollowX Pro ile Twitter (X) üzerinde toplu takipten nasıl çıkılır",
+    "howToDescription": "Takip listeni tara, kimi takipten çıkacağını filtrele, hesapları beyaz listeyle koru ve Twitter (X) üzerinde kontrollü hızda toplu takipten çık.",
+    "howToTools": [
+      "Google Chrome {minChrome} veya üzeri (masaüstü)",
+      "UnfollowX Pro Chrome eklentisi"
+    ]
+  },
+  "filters": {
+    "eyebrow": "Filtreler",
+    "title": "Kimi toplu takipten çıkacağını tam olarak sen seç",
+    "intro": "Çoğu kişi, takip etmeyen herkesi takipten çıkmak istemez. Haber siteleri, uzmanlar ve içerik üreticileri nadiren geri takip eder. Filtreler uzun bir listeyi kısa ve bilinçli bir listeye dönüştürür.",
+    "items": [
+      {
+        "title": "Takip etmeyenler",
+        "text": "“Seni takip etmeyenler” sekmesi, X'in kendi “seni takip ediyor” işaretini kullanarak seni takip etmeyen her hesabı listeler. Karşılıklı takipleştiğin hesaplar ise ayrı bir sekmede (“Karşılıklı”) durur."
+      },
+      {
+        "title": "Pasif: 30, 90, 180 gün veya 1 yıl",
+        "text": "Eklentinin okuyabildiği en yeni gönderi, yanıt ya da yeniden gönderiye göre filtrele. Tarihi okunamayan hesaplar “Erişilemeyen” olarak listelenir; tarih asla tahmin edilmez."
+      },
+      {
+        "title": "Profil fotoğrafı yok",
+        "text": "Tek bir hızlı filtre, hâlâ varsayılan profil fotoğrafını kullanan hesapları bulur. Bunlar çoğu zaman terk edilmiş ya da tek kullanımlık profillerdir."
+      },
+      {
+        "title": "Mavi değil (onaysız)",
+        "text": "“Mavi değil” sekmesi, X Premium mavi tiki olmayan hesapları gösterir. Eski ve kurum onayları gizlenmez, etiketlenir."
+      },
+      {
+        "title": "Az gönderi",
+        "text": "Düşük etkinlikli hesaplar için hızlı filtreler: 10'dan az gönderi, 50'den az takipçi ve takipçisinin 10× fazlası kadar hesabı takip edenler."
+      },
+      {
+        "title": "Ve daha fazlası",
+        "text": "Takipçi aralığı, takip oranı, katılma tarihi, biyografi içeriyor / içermiyor, yazı sistemi, isme ya da kullanıcı adına göre arama ve kayıtlı gruplar."
+      }
+    ]
+  },
+  "pace": {
+    "eyebrow": "Güvenli hız",
+    "title": "Her toplu takipten çıkmada yerleşik hız kontrolü",
+    "bullets": [
+      "İşlemler arasında **rastgele aralıklar**, böylece işlem hiçbir zaman sabit bir ritimle ilerlemez.",
+      "Belirli sayıda işlemden sonra **molalar**.",
+      "Son 24 saate göre işleyen bir **günlük sınır** (varsayılan olarak {defaultDailyLimit}). Sınırda yer açılınca işlem kendiliğinden devam eder.",
+      "X eklentiden yavaşlamasını istediğinde **dinlenme**, hesabını doğrulamanı istediğinde **durma**.",
+      "Alt + Shift + S ile **acil durdurma**."
+    ],
+    "table": {
+      "caption": "UnfollowX Pro hız ön ayarları",
+      "preset": "Ön ayar",
+      "between": "İşlemler arası",
+      "break": "Mola",
+      "daily": "Günlük sınır",
+      "default": "(varsayılan)",
+      "every": "her {n} işlemde {rest}"
+    },
+    "note": "**Dürüst bir not:** Hangi aracı kullanırsan kullan, X her hesaba kendi sınırlarını ve kurallarını uygular. Hiçbir araç X'in bir hesabı asla kısıtlamayacağını garanti edemez. Güvenli ya da Dengeli ile başla, binlerce hesabı tek seferde takipten çıkmaktan kaçın ve X bir uyarı gösterirse dur. Ayrıntılar için [X sınırlarının nasıl işlediğine](/faq#faq-rate-limits) göz at."
+  },
+  "compare": {
+    "eyebrow": "Karşılaştırma",
+    "title": "Elle takipten çıkma mı, UnfollowX Pro mu?",
+    "intro": "Elle takipten çıkmak ücretsizdir ve birkaç hesap için yeterlidir. Birkaç düzineyi geçince bir toplu takipten çıkma aracı gerçekten zaman kazandırır.",
+    "caption": "X'te elle takipten çıkma ile UnfollowX Pro'nun karşılaştırması",
+    "headers": [
+      "Görev",
+      "X'te elle",
+      "UnfollowX Pro ile"
+    ],
+    "rows": [
+      [
+        "Kimin geri takip ettiğini görmek",
+        "Her profili açıp “Seni takip ediyor” etiketini aramak",
+        "Yalnızca okuyan tek bir taramayla her hesap işaretlenir"
+      ],
+      [
+        "Pasif hesapları bulmak",
+        "Her profili açıp son gönderiye bakmak",
+        "30 / 90 / 180 / 365 günlük filtreler"
+      ],
+      [
+        "300 hesabı takipten çıkmak",
+        "300 ayrı tıklama (ve onaylar)",
+        "Bir grup seç, bir kez başlat"
+      ],
+      [
+        "Önemli hesapları korumak",
+        "Hepsini aklında tutman gerekir",
+        "Beyaz liste ve Tutma kuralları, her takipten çıkmadan önce kontrol edilir"
+      ],
+      [
+        "Hız",
+        "Ne kadar hızlı tıklarsan o kadar",
+        "Rastgele beklemeler, molalar ve günlük sınır"
+      ],
+      [
+        "Değişikliklerin kaydı",
+        "Yok",
+        "Tarihleriyle Geçmiş, CSV dışa aktarma ve “Yeniden takip et”"
+      ],
+      [
+        "Telefonda çalışır mı?",
+        "Evet",
+        "Hayır, yalnızca masaüstü Chrome {minChrome}+"
+      ],
+      [
+        "Ücret",
+        "Ücretsiz",
+        "Ücretsiz: abonelik ya da premium paket yok"
+      ]
+    ],
+    "note": "Araçları mı karşılaştırıyorsun? [Twitter (X) için en iyi toplu takipten çıkma araçlarına](/blog/best-free-x-unfollow-tools-what-to-look-for) ya da [ücretsiz Circleboom alternatifi](/alternatives/circleboom) sayfamıza göz at."
+  },
+  "protect": {
+    "eyebrow": "Koruma",
+    "title": "Beyaz liste ve Tutma kuralları",
+    "paragraphs": [
+      "Bir hesabı **beyaz listene** eklemek için yanındaki kalkana dokun. Beyaz listedeki hesaplar seçilemez ve “Hepsini takipten çık” dahil hiçbir modda takipten çıkarılmaz. Birden fazla kullanıcı adını ya da profil bağlantısını tek seferde yapıştırabilirsin. Beyaz listeni bir CSV veya metin dosyasından içe aktarabilir, bir şey değişmeden önce kimlerin ekleneceğini kontrol edebilirsin.",
+      "**Tutma kuralları** bütün grupları korur: onaylı hesaplar, gizli hesaplar, belirli bir takipçi sayısının üstündeki hesaplar, adı, kullanıcı adı ya da biyografisi bir anahtar kelimeyle eşleşen herkes ve son N gün içinde takip ettiğin hesaplar. İkisi de her bir takipten çıkmadan önce, işlemin ortasında bile yeniden kontrol edilir. Rehber: [takipten çıkmadan önce hesapları beyaz listeye ekleme](/blog/how-to-whitelist-accounts-before-unfollowing-on-x)."
+    ],
+    "shot": {
+      "alt": "Twitter takipten çıkma aracı UnfollowX Pro'da Ayarlar'daki Tutma kuralları: onaylı hesapları, gizli hesapları, belirli bir takipçi sayısının üstündeki hesapları, yakın zamanda takip edilenleri ve anahtar kelime eşleşmelerini tut",
+      "caption": "Ayarlar'daki Tutma kuralları (gerçek arayüz)"
+    }
+  },
+  "privacy": {
+    "eyebrow": "Gizlilik",
+    "title": "Şifre yok. Listelerin bilgisayarında kalır.",
+    "text": "UnfollowX Pro, Chrome'da zaten kullandığın X oturumunun içinde çalışır. Bu yüzden şifreni asla istemez ve senin yerine giriş yapmaz. Taramalar, takipçi anlık görüntüleri, beyaz listen, ayarların ve geçmişin cihazındaki Chrome eklenti depolama alanında tutulur; geliştiriciye yüklenmez. Anonim kullanım istatistiklerini Ayarlar'dan kapatabilirsin. Tek bir düğme de tüm eklenti verilerini siler. Tüm ayrıntılar [gizlilik politikasında](/privacy)."
+  },
+  "faq": {
+    "eyebrow": "Sorular",
+    "title": "Twitter'da toplu takipten çıkma: SSS",
+    "items": [
+      {
+        "id": "free",
+        "q": "UnfollowX Pro ücretsiz mi?",
+        "a": [
+          "Evet. Toplu takipten çıkma, filtreler, beyaz liste, Tutma kuralları, geçmiş ve CSV dahil her özellik ücretsizdir. Deneme süresi, abonelik ya da premium paket yoktur; ödeme bilgisi girmen de gerekmez."
+        ]
+      },
+      {
+        "id": "allowed",
+        "q": "Twitter / X'te toplu takipten çıkmaya izin veriliyor mu?",
+        "a": [
+          "Hesapları takipten çıkmak X kullanmanın olağan bir parçasıdır ve takip listeni düzenlemene izin verilir. Ancak X'in kuralları agresif, toplu ya da gelişigüzel takip etmeyi ve takipten çıkmayı, ayrıca “takip döngüsü” denen davranışı (takipçi kazanmak için takip edip sonra takipten çıkmak) hedef alır. Neyin agresif sayılacağına da X karar verir. [X'in otomasyon kurallarını](https://help.x.com/en/rules-and-policies/x-automation) oku (Aralık 2026'da kontrol edildi) ve temizliği ölçülü bir hızda yap."
+        ]
+      },
+      {
+        "id": "safe",
+        "q": "X'te toplu takipten çıkmak güvenli mi?",
+        "a": [
+          "UnfollowX Pro, ölçülü bir hızda kalman için tasarlandı: işlemler arasında rastgele aralıklar, düzenli molalar, son 24 saate göre işleyen bir günlük sınır, X yavaşlamasını istediğinde dinlenme ve X hesabını doğrulamanı istediğinde tamamen durma. Hiçbir araç X'in bir hesabı asla kısıtlamayacağını garanti edemez. Bu yüzden Güvenli ya da Dengeli ön ayarıyla başla ve X bir uyarı gösterirse dur."
+        ]
+      },
+      {
+        "id": "per-day",
+        "q": "Günde kaç hesabı takipten çıkabilirim?",
+        "a": [
+          "UnfollowX Pro'nun kendine ait bir üst sınırı yok. Ayarlar'daki günlük sınır, kontrolü sende olan bir hız ayarıdır: son 24 saat için {presetList} (varsayılan: Dengeli, {defaultDailyLimit}). Bu sınırı değiştirebilir ya da kapatabilirsin. Sınıra ulaşıldığında işlem bekler ve kendiliğinden devam eder. X'in yardım merkezi [günde 400 takiplik teknik bir sınırı](https://help.x.com/en/using-x/x-follow-limit) anlatır (Aralık 2026'da kontrol edildi) ve takipten çıkmalar için ayrı bir günlük sayı vermez. Daha fazla ayrıntı: [Twitter (X) günlük takipten çıkma sınırı](/blog/x-twitter-unfollow-limit-per-day)."
+        ]
+      },
+      {
+        "id": "password",
+        "q": "Twitter / X şifremi istiyor mu?",
+        "a": [
+          "Hayır. Eklenti, Chrome'da zaten giriş yaptığın X oturumunun içinde çalışır. Şifreni asla istemez, saklamaz ya da göndermez; kendine ait bir hesap sistemi de yoktur."
+        ]
+      },
+      {
+        "id": "domains",
+        "q": "Hem twitter.com hem de x.com'da çalışıyor mu?",
+        "a": [
+          "Evet. UnfollowX Pro hem x.com'da hem de twitter.com'da, X'in yeni ve klasik web tasarımlarında çalışır. Masaüstünde Chrome {minChrome} veya üzeri sürümlerle kullanılır; telefonlardaki Chrome eklentileri desteklemez."
+        ]
+      },
+      {
+        "id": "undo",
+        "q": "Toplu takipten çıkmayı geri alabilir miyim?",
+        "a": [
+          "Yeniden takip edebilirsin. Geçmiş sayfası, eklentinin takipten çıktığı her hesabı tarihleriyle birlikte tutar; geri istediklerini seç ve “Yeniden takip et” düğmesine bas. Yeniden takip etmek yalnızca takibin kendisini geri getirir, eski bağlantıya dair başka hiçbir şeyi değil. Gizli hesaplara ise yeni bir takip isteği gider."
+        ]
+      },
+      {
+        "id": "stop",
+        "q": "Bir işlemi yarıda duraklatabilir ya da durdurabilir miyim?",
+        "a": [
+          "Evet. Açılır pencereden ya da panelden duraklat, devam ettir veya durdur; acil durdurma için Alt + Shift + S'ye bas. Sekme değiştirsen ya da açılır pencereyi kapatsan da işlemler arka planda devam eder."
+        ]
+      }
+    ]
+  },
+  "guides": {
+    "eyebrow": "İlgili rehberler",
+    "title": "Büyük bir temizlikten önce daha fazlasını öğren",
+    "note": "Şunlar da işine yarayabilir: [herkesi tek seferde takipten çık](/blog/how-to-unfollow-everyone-on-x), [pasif hesapları bul](/blog/how-to-find-inactive-accounts-on-x) ve [seni kimlerin takipten çıktığını gör](/x-follower-tracker)."
+  },
+  "cta": {
+    "title": "Twitter (X) üzerinde kendi hızında toplu takipten çık.",
+    "text": "Sonsuza dek ücretsiz. Önce yalnızca okuyan bir tarama yapılır, beyaz listeye her zaman uyulur ve şifre gerekmez.",
+    "secondary": "Tüm özellikleri gör"
+  }
+}

@@ -1,0 +1,132 @@
+{
+  "meta": {
+    "title": "See Who Unfollowed You on Twitter (X) | UnfollowX Pro",
+    "description": "See who unfollowed you on Twitter (X) with a free follower tracker for Chrome. Snapshot comparison without false alarms, follow-back, data on your device."
+  },
+  "breadcrumbs": [
+    "Features",
+    "Follower tracker"
+  ],
+  "eyebrow": "X / Twitter follower tracker",
+  "h1": [
+    "See Who Unfollowed You on ",
+    "Twitter (X)"
+  ],
+  "lead": "To see who unfollowed you on Twitter (X), you compare your followers today with an earlier list, because X doesn’t send unfollow notifications. UnfollowX Pro, a free Chrome extension, does this for you: each complete followers check is compared with the last one, and every change is listed on your own device.",
+  "points": [
+    "Unfollowed you, New followers and You don’t follow back",
+    "Partial reads are never compared — no false alarms",
+    "Snapshots stay in Chrome extension storage"
+  ],
+  "heroShot": {
+    "alt": "UnfollowX Pro dashboard Followers page with tabs for Unfollowed you (23), New followers (12) and You don’t follow back (48), three accounts selected",
+    "caption": "Followers page: Unfollowed you, New followers, You don’t follow back (sample accounts)"
+  },
+  "how": {
+    "eyebrow": "How tracking works",
+    "title": "Snapshots in, changes out.",
+    "paragraphs": [
+      "After each scan, UnfollowX Pro reads your followers — read-only, paced, and able to resume if it’s interrupted — and saves a snapshot. On the next check it compares the new complete list with the previous one.",
+      "Accounts that were there before and aren’t now appear under **Unfollowed you**, with the dates between the two checks. Accounts that are new appear under **New followers**. A third tab shows followers **you don’t follow back**.",
+      "The first check is your baseline, so it never lists unfollowers. For a deeper explanation, read [how to track new and lost followers on X](/blog/what-an-x-follower-tracker-can-and-cannot-tell-you)."
+    ],
+    "steps": [
+      {
+        "b": "Scan once to save a baseline",
+        "span": "Press “Scan my following” on x.com. Your followers are read right after."
+      },
+      {
+        "b": "Check again later",
+        "span": "Rescan, or press Check now on the dashboard’s Followers page."
+      },
+      {
+        "b": "See every change",
+        "span": "Unfollowed you, New followers and You don’t follow back — with search and CSV export."
+      },
+      {
+        "b": "Act if you want to",
+        "span": "Unfollow people who left, or follow back new followers, at your own pace."
+      }
+    ]
+  },
+  "why": {
+    "eyebrow": "Built to be trustworthy",
+    "title": "A tracker that doesn’t cry wolf.",
+    "cards": [
+      {
+        "title": "Complete reads only",
+        "text": "If X returns an incomplete followers list, nothing is compared — so nobody shows up as “unfollowed you” by mistake."
+      },
+      {
+        "title": "Growth over time",
+        "text": "The Overview charts following and followers over 30 days, 90 days or all time, built from your scans, with a table view for screen readers."
+      },
+      {
+        "title": "Private by design",
+        "text": "Snapshots and change records stay in Chrome extension storage. Your follower lists aren’t uploaded to the developer."
+      }
+    ]
+  },
+  "act": {
+    "eyebrow": "Follow back & clean up",
+    "title": "From changes to decisions.",
+    "paragraphs": [
+      "Select new followers and follow them back, or select people who left that you still follow and unfollow them. Follows and unfollows share the same pacing, breaks and daily limit, and X’s own [follow limits](https://help.x.com/en/using-x/x-follow-limit) still apply.",
+      "Want an alert instead of checking? Turn on optional desktop notifications for new unfollowers."
+    ],
+    "shot": {
+      "alt": "UnfollowX Pro popup in dark mode showing scan results and “23 people unfollowed you · See who”",
+      "caption": "The popup tells you when people unfollow you (dark mode, sample account)"
+    }
+  },
+  "faq": {
+    "eyebrow": "Questions",
+    "title": "About the follower tracker",
+    "items": [
+      {
+        "id": "past",
+        "q": "Can the tracker show unfollows from before I installed it?",
+        "a": [
+          "No tracker can. X doesn’t keep an unfollow history, so tracking starts with your first complete followers snapshot and shows changes from then on."
+        ]
+      },
+      {
+        "id": "big",
+        "q": "Does it work for large accounts?",
+        "a": [
+          "Yes. For accounts with more than 20,000 followers, the followers check runs when you press Check now on the Followers page instead of after every scan, because reading a very large list takes a while."
+        ]
+      },
+      {
+        "id": "notify",
+        "q": "Can it notify me when someone unfollows me?",
+        "a": [
+          "Yes, optionally. Desktop notifications are off by default; turn them on in Settings and Chrome asks for permission. Notifications are shown on your computer — nothing is sent anywhere."
+        ]
+      },
+      {
+        "id": "why",
+        "q": "Why does someone appear as “unfollowed you” when they didn’t?",
+        "a": [
+          "Suspended, deactivated and deleted accounts drop out of follower lists, and so does anyone who blocks you. The tracker reports that an account is no longer in your followers; open the profile if you need to know why."
+        ]
+      },
+      {
+        "id": "free",
+        "q": "Is follower tracking free?",
+        "a": [
+          "Yes. Every UnfollowX Pro feature is free forever, with no subscription or premium tier."
+        ]
+      }
+    ]
+  },
+  "guides": {
+    "eyebrow": "Related guides",
+    "title": "Learn more"
+  },
+  "cta": {
+    "title": "Start tracking your followers today.",
+    "text": "Every change from your first snapshot onward. Free forever, no subscription, no premium plan.",
+    "secondary": "See all features"
+  }
+}

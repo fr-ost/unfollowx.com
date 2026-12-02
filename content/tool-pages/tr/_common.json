@@ -1,0 +1,47 @@
+{
+  "_note": "Strings shared by the three tool pages and the localized page frame.",
+  "home": "Ana sayfa",
+  "install": "Chrome'a ekle, sonsuza dek ücretsiz",
+  "updated": "Son güncelleme: {date}",
+  "rating": "{rating}/{best} · {count} değerlendirme · Chrome Web Store'da {users} kullanıcı",
+  "keyFacts": {
+    "title": "Temel bilgiler",
+    "caption": "UnfollowX Pro hakkında temel bilgiler",
+    "price": [
+      "Fiyat",
+      "Ücretsiz. Ücretli paket, abonelik ya da deneme süresi yok."
+    ],
+    "platform": [
+      "Platform",
+      "Masaüstünde Google Chrome {minChrome} veya üzeri"
+    ],
+    "connect": [
+      "Nasıl bağlanır",
+      "Chrome'da zaten giriş yaptığın X oturumunun içinde çalışır. Şifreni asla istemez."
+    ],
+    "data": [
+      "Verilerin nerede saklanır",
+      "Bilgisayarındaki Chrome eklenti depolama alanında; geliştiricinin sunucularında değil."
+    ],
+    "pacing": [
+      "Varsayılan hız ayarları",
+      "İşlemler arasında {delay}, her {every} işlemde {rest} mola ve son 24 saatte en fazla {daily} işlem (Dengeli ön ayarı). Hepsi değiştirilebilir."
+    ],
+    "languages": [
+      "Diller",
+      "{count} arayüz dili: {list}"
+    ],
+    "version": [
+      "Güncel sürüm",
+      "{version}, {date} tarihinde güncellendi"
+    ],
+    "changelog": "sürüm notları"
+  },
+  "presetNames": {
+    "Safe": "Güvenli",
+    "Balanced": "Dengeli",
+    "Fast": "Hızlı"
+  },
+  "guidesInEnglish": "Bu rehberler İngilizce.",
+  "moreInLanguage": "Türkçe diğer sayfalar"
+}

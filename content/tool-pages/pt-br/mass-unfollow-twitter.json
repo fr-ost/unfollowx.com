@@ -1,0 +1,256 @@
+{
+  "meta": {
+    "title": "Unfollow em massa no Twitter (X), grátis | UnfollowX Pro",
+    "description": "Unfollow em massa no Twitter (X), grátis: filtre quem não segue você e os inativos, e deixe de seguir em ritmo seguro, com pausas e limite diário. Sem senha."
+  },
+  "breadcrumb": "Unfollow em massa no Twitter",
+  "eyebrow": "Ferramenta grátis de unfollow em massa para o Chrome",
+  "h1": [
+    "Unfollow em massa no ",
+    "Twitter (X)"
+  ],
+  "lead": "Com o UnfollowX Pro, você deixa de seguir em massa no Twitter (X), de graça. Escaneie as contas que você segue, filtre quem não segue você de volta e os perfis inativos e proteja as pessoas importantes. Depois, deixe de seguir em massa em um ritmo seguro e humano, sem compartilhar sua senha.",
+  "points": [
+    "Grátis para sempre, sem assinatura e sem plano premium",
+    "Intervalos aleatórios, pausas e limite diário em todas as tarefas",
+    "Contas na lista branca nunca deixam de ser seguidas, em nenhum modo"
+  ],
+  "heroShot": {
+    "alt": "Unfollow em massa no Twitter (X) em andamento: o pop-up do UnfollowX Pro durante uma tarefa em ritmo controlado, com 127 de 408 contas deixadas de seguir, a próxima conta em 12 segundos e os botões Pausar e Parar",
+    "caption": "Uma tarefa de unfollow em massa em ritmo controlado (interface real, conta de exemplo)"
+  },
+  "what": {
+    "eyebrow": "O que ele faz",
+    "title": "Uma ferramenta de unfollow em massa para o Twitter que primeiro mostra tudo a você",
+    "paragraphs": [
+      "O site do X só permite deixar de seguir uma conta por vez. Para alguns perfis, tudo bem. Mas limpar centenas de contas na mão significa abrir perfis, conferir se elas seguem você de volta e clicar em “Deixar de seguir” várias e várias vezes.",
+      "O UnfollowX Pro é uma extensão grátis para o Chrome que faz essa leitura por você. Um único escaneamento somente leitura percorre toda a lista de quem você segue e marca cada conta como mútua ou como conta que não segue você. Depois, você filtra a lista, protege quem quer manter e inicia uma tarefa de unfollow em massa que avança sozinha pela sua seleção, enquanto você faz outra coisa.",
+      "Nada muda na sua conta até você escolher uma ação, e toda tarefa usa controles de ritmo que você pode ver e ajustar. Se você só quer saber quem não segue você de volta, comece pelo [verificador grátis de quem não segue de volta](/twitter-non-followers-checker)."
+    ],
+    "shot": {
+      "alt": "Deixar de seguir contas do Twitter em massa: página Seguindo do UnfollowX Pro com a aba “Não seguem você”, filtros rápidos, escudos da lista branca e uma barra para manter, exportar ou deixar de seguir as contas selecionadas",
+      "caption": "Página Seguindo: filtre, selecione e proteja antes de um unfollow em massa (contas de exemplo)"
+    }
+  },
+  "steps": {
+    "eyebrow": "Como funciona",
+    "title": "Como deixar de seguir em massa no Twitter (X) em 3 passos",
+    "intro": "A maioria das listas é escaneada em cerca de um minuto. Já a tarefa de unfollow é mais lenta de propósito. A ideia é justamente essa.",
+    "items": [
+      {
+        "name": "Instale o UnfollowX Pro e abra o X",
+        "text": "Adicione a extensão grátis pela Chrome Web Store e abra o x.com (ou twitter.com) no Chrome, conectado à conta que você quer limpar. Nenhuma senha é compartilhada e não há cadastro."
+      },
+      {
+        "name": "Escaneie e filtre quem deixar de seguir",
+        "text": "Clique no ícone da extensão e em “Escanear quem eu sigo”. O escaneamento só lê. Abra “Revisar e escolher” para filtrar a lista (quem não segue você, contas inativas, sem foto de perfil, sem azul, poucos posts) e proteja quem quiser com o escudo da lista branca."
+      },
+      {
+        "name": "Inicie uma tarefa de unfollow em massa em ritmo controlado",
+        "text": "Clique em “Deixar de seguir N que não seguem você” ou deixe de seguir só a sua seleção. A tarefa roda em segundo plano com intervalos aleatórios, pausas e o seu limite diário, pula as contas da lista branca e pode ser pausada ou interrompida a qualquer momento."
+      }
+    ],
+    "note": "Prefere um tutorial completo, com cada botão e configuração? Leia o [guia de configuração passo a passo do UnfollowX Pro](/setup).",
+    "howToName": "Como deixar de seguir em massa no Twitter (X) com o UnfollowX Pro",
+    "howToDescription": "Escaneie a lista de quem você segue, filtre quem deixar de seguir, proteja contas com uma lista branca e faça um unfollow em massa em ritmo controlado no Twitter (X).",
+    "howToTools": [
+      "Google Chrome {minChrome} ou mais recente (computador)",
+      "Extensão UnfollowX Pro para Chrome"
+    ]
+  },
+  "filters": {
+    "eyebrow": "Filtros",
+    "title": "Escolha exatamente quem sai no unfollow em massa",
+    "intro": "A maioria das pessoas não quer deixar de seguir todas as contas que não seguem de volta. Sites de notícias, especialistas e criadores raramente seguem alguém de volta. Os filtros transformam uma lista longa em uma lista curta e escolhida com cuidado.",
+    "items": [
+      {
+        "title": "Quem não segue você",
+        "text": "A aba “Não seguem você” lista todas as contas que não seguem você de volta, com base no indicador “Segue você” do próprio X. Os mútuos têm uma aba própria."
+      },
+      {
+        "title": "Inativas: 30, 90, 180 dias ou 1 ano",
+        "text": "Filtre pelo post, resposta ou repost mais recente que a extensão consegue ler. Contas cuja data não dá para ler ficam em “Indisponíveis”. A extensão nunca tenta adivinhar."
+      },
+      {
+        "title": "Sem foto de perfil",
+        "text": "Um filtro rápido encontra contas que ainda usam o avatar padrão, muitas vezes perfis abandonados ou descartáveis."
+      },
+      {
+        "title": "Sem azul (não verificadas)",
+        "text": "A aba “Sem azul” mostra contas sem o selo azul do X Premium. Selos legados e de organizações aparecem marcados, não ocultos."
+      },
+      {
+        "title": "Poucos posts",
+        "text": "Menos de 10 posts, menos de 50 seguidores ou contas que seguem 10× mais pessoas do que têm de seguidores: filtros rápidos para contas pouco ativas."
+      },
+      {
+        "title": "E mais",
+        "text": "Faixa de seguidores, proporção seguindo/seguidores, data de entrada, bio contém / não contém, sistema de escrita, busca por nome ou nome de usuário e grupos salvos."
+      }
+    ]
+  },
+  "pace": {
+    "eyebrow": "Ritmo seguro",
+    "title": "Controle de ritmo integrado em todo unfollow em massa",
+    "bullets": [
+      "**Intervalos aleatórios** entre as ações, para que a tarefa nunca siga um ritmo fixo.",
+      "**Pausas** depois de um número definido de ações.",
+      "**Um limite diário** válido para qualquer período de 24 horas ({defaultDailyLimit} por padrão). Quando abre espaço, a tarefa continua sozinha.",
+      "**Descansa** quando o X pede que a extensão vá mais devagar, e **para** quando o X pede que você verifique sua conta.",
+      "**Parada de emergência** com Alt + Shift + S."
+    ],
+    "table": {
+      "caption": "Predefinições de velocidade do UnfollowX Pro",
+      "preset": "Predefinição",
+      "between": "Entre ações",
+      "break": "Pausa",
+      "daily": "Limite diário",
+      "default": "(padrão)",
+      "every": "{rest} a cada {n}"
+    },
+    "note": "**Com sinceridade:** o X aplica seus próprios limites e regras a todas as contas, seja qual for a ferramenta, e nenhuma ferramenta pode garantir que o X nunca vai limitar uma conta. Comece com Segura ou Equilibrada, evite deixar de seguir milhares de contas de uma vez e pare se o X mostrar um aviso. Saiba mais em [como funcionam os limites do X](/faq#faq-rate-limits)."
+  },
+  "compare": {
+    "eyebrow": "Comparação",
+    "title": "Unfollow manual vs. UnfollowX Pro",
+    "intro": "Deixar de seguir na mão é grátis e funciona bem para poucas contas. Passando de algumas dezenas, uma ferramenta de unfollow em massa economiza tempo de verdade.",
+    "caption": "Deixar de seguir manualmente no X comparado ao UnfollowX Pro",
+    "headers": [
+      "Tarefa",
+      "Na mão, no X",
+      "Com o UnfollowX Pro"
+    ],
+    "rows": [
+      [
+        "Ver quem segue de volta",
+        "Abrir cada perfil e procurar “Segue você”",
+        "Todas as contas marcadas após um único escaneamento somente leitura"
+      ],
+      [
+        "Encontrar contas inativas",
+        "Abrir cada perfil e conferir o último post",
+        "Filtros de 30 / 90 / 180 / 365 dias"
+      ],
+      [
+        "Deixar de seguir 300 contas",
+        "300 cliques separados (e confirmações)",
+        "Selecionar um grupo e clicar em iniciar uma vez"
+      ],
+      [
+        "Proteger contas importantes",
+        "Você precisa lembrar de cada uma",
+        "Lista branca e Regras para manter, conferidas antes de cada unfollow"
+      ],
+      [
+        "Ritmo",
+        "Tão rápido quanto você clicar",
+        "Intervalos aleatórios, pausas e limite diário"
+      ],
+      [
+        "Registro do que mudou",
+        "Nenhum",
+        "Histórico com datas, exportação em CSV e “Seguir de novo”"
+      ],
+      [
+        "Funciona no celular",
+        "Sim",
+        "Não, só no Chrome {minChrome}+ para computador"
+      ],
+      [
+        "Custo",
+        "Grátis",
+        "Grátis, sem assinatura nem plano premium"
+      ]
+    ],
+    "note": "Comparando ferramentas? Veja [as melhores ferramentas de unfollow em massa para Twitter (X)](/blog/best-free-x-unfollow-tools-what-to-look-for) ou nossa página sobre a [alternativa grátis ao Circleboom](/alternatives/circleboom)."
+  },
+  "protect": {
+    "eyebrow": "Proteção",
+    "title": "Lista branca e Regras para manter",
+    "paragraphs": [
+      "Clique no escudo de qualquer conta para adicioná-la à sua **lista branca**. Contas na lista branca não podem ser selecionadas e nunca deixam de ser seguidas, em nenhum modo, nem mesmo em “Deixar de seguir todos”. Você pode colar vários nomes de usuário ou links de perfil de uma vez, ou importar uma lista branca de um arquivo CSV ou de texto e conferir quem será adicionado antes de qualquer mudança.",
+      "As **Regras para manter** protegem grupos inteiros: contas verificadas, contas privadas, contas acima de um número de seguidores, qualquer pessoa cujo nome, nome de usuário ou bio tenha uma palavra-chave e contas que você seguiu nos últimos N dias. A lista branca e as regras são conferidas de novo antes de cada unfollow, mesmo no meio de uma tarefa. Guia: [como colocar contas na lista branca antes de deixar de seguir](/blog/how-to-whitelist-accounts-before-unfollowing-on-x)."
+    ],
+    "shot": {
+      "alt": "Regras para manter da ferramenta de unfollow para Twitter, nas Configurações do UnfollowX Pro: manter contas verificadas, contas privadas, contas acima de um número de seguidores, contas seguidas recentemente e contas com palavras-chave",
+      "caption": "Regras para manter nas Configurações (interface real)"
+    }
+  },
+  "privacy": {
+    "eyebrow": "Privacidade",
+    "title": "Sem senha. Suas listas ficam no seu computador.",
+    "text": "O UnfollowX Pro funciona dentro da sessão do X que você já usa no Chrome, então nunca pede sua senha e nunca faz login por você. Escaneamentos, registros de seguidores, sua lista branca, configurações e histórico ficam no armazenamento da extensão no Chrome, no seu dispositivo, e não são enviados ao desenvolvedor. As estatísticas de uso anônimas podem ser desativadas nas Configurações, e um único botão exclui todos os dados da extensão. Todos os detalhes estão na [política de privacidade](/privacy)."
+  },
+  "faq": {
+    "eyebrow": "Perguntas",
+    "title": "Unfollow em massa no Twitter: perguntas frequentes",
+    "items": [
+      {
+        "id": "free",
+        "q": "O UnfollowX Pro é grátis?",
+        "a": [
+          "Sim. Todos os recursos são grátis, incluindo unfollow em massa, filtros, lista branca, Regras para manter, histórico e CSV. Não há período de teste, assinatura nem plano premium, e você não precisa informar dados de pagamento."
+        ]
+      },
+      {
+        "id": "allowed",
+        "q": "Deixar de seguir em massa é permitido no Twitter / X?",
+        "a": [
+          "Deixar de seguir contas faz parte do uso normal do X, e organizar a lista de quem você segue é permitido. Mas as regras do X miram, sim, o ato de seguir e deixar de seguir de forma agressiva, em massa ou indiscriminada, além do “follow churn” (seguir e deixar de seguir para ganhar seguidores). É o X que decide o que conta como agressivo. Leia as [regras de automação do X](https://help.x.com/en/rules-and-policies/x-automation) (consultadas em dezembro de 2026) e faça as limpezas em um ritmo moderado."
+        ]
+      },
+      {
+        "id": "safe",
+        "q": "É seguro deixar de seguir em massa no X?",
+        "a": [
+          "O UnfollowX Pro foi feito para manter um ritmo moderado: intervalos aleatórios entre as ações, pausas regulares, um limite diário móvel, um descanso quando o X pede para ir mais devagar e uma parada total quando o X pede que você verifique sua conta. Nenhuma ferramenta pode garantir que o X nunca vai limitar uma conta, então comece com a predefinição Segura ou Equilibrada e pare se o X mostrar um aviso."
+        ]
+      },
+      {
+        "id": "per-day",
+        "q": "Quantas contas posso deixar de seguir por dia?",
+        "a": [
+          "O UnfollowX Pro não impõe um teto próprio. O limite diário nas Configurações é um controle de ritmo que fica nas suas mãos: {presetList} em qualquer período de 24 horas (o padrão é a Equilibrada, com {defaultDailyLimit}), e você pode ajustá-lo ou desativá-lo. Quando o limite é atingido, a tarefa espera e continua sozinha. A central de ajuda do X descreve um [limite técnico de 400 contas seguidas por dia](https://help.x.com/en/using-x/x-follow-limit) (consultado em dezembro de 2026) e não informa um número diário separado para deixar de seguir. Mais detalhes: [o limite diário de unfollow no Twitter (X)](/blog/x-twitter-unfollow-limit-per-day)."
+        ]
+      },
+      {
+        "id": "password",
+        "q": "Ele precisa da minha senha do Twitter / X?",
+        "a": [
+          "Não. A extensão funciona dentro da sessão do X em que você já está conectado no Chrome. Ela nunca pede, guarda ou envia sua senha, e não tem um sistema de contas próprio."
+        ]
+      },
+      {
+        "id": "domains",
+        "q": "Funciona no twitter.com e no x.com?",
+        "a": [
+          "Sim. O UnfollowX Pro funciona tanto no x.com quanto no twitter.com, no layout novo do site do X e no clássico. Ele roda no Chrome {minChrome} ou mais recente para computador. O Chrome no celular não aceita extensões."
+        ]
+      },
+      {
+        "id": "undo",
+        "q": "Posso desfazer um unfollow em massa?",
+        "a": [
+          "Você pode voltar a seguir. O Histórico guarda todas as contas que a extensão deixou de seguir, com datas. Selecione as que você quer de volta e clique em “Seguir de novo”. Voltar a seguir restaura só o follow, e nada mais da conexão antiga. Contas privadas recebem uma nova solicitação para seguir."
+        ]
+      },
+      {
+        "id": "stop",
+        "q": "Posso pausar ou parar uma tarefa no meio?",
+        "a": [
+          "Sim. Pause, retome ou pare pelo pop-up ou pelo painel, ou pressione Alt + Shift + S para uma parada de emergência. As tarefas continuam em segundo plano se você trocar de aba ou fechar o pop-up."
+        ]
+      }
+    ]
+  },
+  "guides": {
+    "eyebrow": "Guias relacionados",
+    "title": "Saiba mais antes de uma grande limpeza",
+    "note": "Também pode ajudar: [deixar de seguir todo mundo de uma vez](/blog/how-to-unfollow-everyone-on-x), [encontrar contas inativas](/blog/how-to-find-inactive-accounts-on-x) e [ver quem deixou de seguir você](/x-follower-tracker)."
+  },
+  "cta": {
+    "title": "Unfollow em massa no Twitter (X), no seu ritmo.",
+    "text": "Grátis para sempre. Primeiro, um escaneamento somente leitura. Lista branca sempre respeitada e nenhuma senha necessária.",
+    "secondary": "Ver todos os recursos"
+  }
+}

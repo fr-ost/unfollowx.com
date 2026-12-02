@@ -1,0 +1,132 @@
+{
+  "meta": {
+    "title": "Veja quem deixou de seguir você no Twitter (X) | UnfollowX Pro",
+    "description": "Veja quem deixou de seguir você no Twitter (X) com um monitor de seguidores grátis do Chrome: comparação sem alarme falso, seguir de volta e dados locais."
+  },
+  "breadcrumbs": [
+    "Recursos",
+    "Monitor de seguidores"
+  ],
+  "eyebrow": "Monitor de seguidores do X / Twitter",
+  "h1": [
+    "Veja quem deixou de seguir você no ",
+    "Twitter (X)"
+  ],
+  "lead": "Para ver quem deixou de seguir você no Twitter (X), é preciso comparar seus seguidores de hoje com uma lista anterior, porque o X não avisa quando alguém deixa de seguir você. O UnfollowX Pro, uma extensão grátis para o Chrome, faz isso por você: cada verificação completa de seguidores é comparada com a anterior, e todas as mudanças são listadas no seu próprio dispositivo.",
+  "points": [
+    "“Deixaram de seguir você”, “Novos seguidores” e “Você não segue de volta”",
+    "Leituras parciais nunca são comparadas, então nada de alarme falso",
+    "Os registros ficam no armazenamento da extensão no Chrome"
+  ],
+  "heroShot": {
+    "alt": "Página Seguidores do painel do UnfollowX Pro com as abas “Deixaram de seguir você” (23), “Novos seguidores” (12) e “Você não segue de volta” (48), com três contas selecionadas",
+    "caption": "Página Seguidores: “Deixaram de seguir você”, “Novos seguidores”, “Você não segue de volta” (contas de exemplo)"
+  },
+  "how": {
+    "eyebrow": "Como o monitoramento funciona",
+    "title": "Dois registros, uma lista de mudanças.",
+    "paragraphs": [
+      "Depois de cada escaneamento, o UnfollowX Pro lê seus seguidores (somente leitura, em ritmo controlado e podendo retomar se for interrompido) e salva um registro. Na verificação seguinte, ele compara a nova lista completa com a anterior.",
+      "Contas que estavam lá antes e agora não estão aparecem em **Deixaram de seguir você**, com as datas entre as duas verificações. Contas novas aparecem em **Novos seguidores**. Uma terceira aba mostra os seguidores que **você não segue de volta**.",
+      "A primeira verificação é o seu ponto de partida, então ela nunca lista quem deixou de seguir você. Para uma explicação mais completa, leia [como acompanhar seguidores novos e perdidos no X](/blog/what-an-x-follower-tracker-can-and-cannot-tell-you)."
+    ],
+    "steps": [
+      {
+        "b": "Escaneie uma vez para salvar um ponto de partida",
+        "span": "Clique em “Escanear quem eu sigo” no x.com. Seus seguidores são lidos logo em seguida."
+      },
+      {
+        "b": "Verifique de novo mais tarde",
+        "span": "Escaneie de novo ou clique em “Verificar agora” na página Seguidores do painel."
+      },
+      {
+        "b": "Veja todas as mudanças",
+        "span": "“Deixaram de seguir você”, “Novos seguidores” e “Você não segue de volta”, com busca e exportação em CSV."
+      },
+      {
+        "b": "Aja, se quiser",
+        "span": "Deixe de seguir quem foi embora ou siga de volta os novos seguidores, no seu ritmo."
+      }
+    ]
+  },
+  "why": {
+    "eyebrow": "Feito para ser confiável",
+    "title": "Um monitor que não dá alarme falso.",
+    "cards": [
+      {
+        "title": "Só leituras completas",
+        "text": "Se o X devolver uma lista de seguidores incompleta, nada é comparado. Assim, ninguém aparece em “Deixaram de seguir você” por engano."
+      },
+      {
+        "title": "Crescimento ao longo do tempo",
+        "text": "A Visão geral mostra em gráfico quantas contas você segue e quantos seguidores tem, em 30 dias, 90 dias ou todo o período, com base nos seus escaneamentos. Também há uma visualização em tabela para leitores de tela."
+      },
+      {
+        "title": "Pensado para a privacidade",
+        "text": "Os registros de seguidores e o histórico de mudanças ficam no armazenamento da extensão no Chrome. Suas listas de seguidores não são enviadas ao desenvolvedor."
+      }
+    ]
+  },
+  "act": {
+    "eyebrow": "Seguir de volta e limpar",
+    "title": "Das mudanças às decisões.",
+    "paragraphs": [
+      "Selecione novos seguidores para seguir de volta, ou selecione quem foi embora e você ainda segue, para deixar de seguir. Seguir e deixar de seguir usam o mesmo ritmo, as mesmas pausas e o mesmo limite diário, e os [limites para seguir](https://help.x.com/en/using-x/x-follow-limit) do próprio X continuam valendo.",
+      "Quer um alerta em vez de verificar? Ative as notificações opcionais na área de trabalho para saber quando alguém deixar de seguir você."
+    ],
+    "shot": {
+      "alt": "Pop-up do UnfollowX Pro no modo escuro mostrando os resultados do escaneamento e “23 pessoas deixaram de seguir você · Ver quem”",
+      "caption": "O pop-up avisa quando alguém deixa de seguir você (modo escuro, conta de exemplo)"
+    }
+  },
+  "faq": {
+    "eyebrow": "Perguntas",
+    "title": "Sobre o monitor de seguidores",
+    "items": [
+      {
+        "id": "past",
+        "q": "O monitor mostra quem deixou de me seguir antes de eu instalar a extensão?",
+        "a": [
+          "Nenhum monitor consegue. O X não guarda um histórico de unfollows, então o monitoramento começa com o seu primeiro registro completo de seguidores e mostra as mudanças a partir daí."
+        ]
+      },
+      {
+        "id": "big",
+        "q": "Funciona com contas grandes?",
+        "a": [
+          "Sim. Em contas com mais de 20.000 seguidores, a verificação de seguidores roda quando você clica em “Verificar agora” na página Seguidores, e não depois de cada escaneamento, porque ler uma lista muito grande leva um tempo."
+        ]
+      },
+      {
+        "id": "notify",
+        "q": "Ele pode me avisar quando alguém deixar de me seguir?",
+        "a": [
+          "Sim, se você quiser. As notificações na área de trabalho vêm desativadas por padrão. Ative nas Configurações e o Chrome vai pedir permissão. As notificações aparecem no seu computador, e nada é enviado para lugar nenhum."
+        ]
+      },
+      {
+        "id": "why",
+        "q": "Por que alguém aparece em “Deixaram de seguir você” sem ter feito isso?",
+        "a": [
+          "Contas suspensas, desativadas e excluídas saem das listas de seguidores, e o mesmo acontece com quem bloqueia você. O monitor informa que uma conta não está mais entre seus seguidores. Abra o perfil se precisar saber o motivo."
+        ]
+      },
+      {
+        "id": "free",
+        "q": "O monitoramento de seguidores é grátis?",
+        "a": [
+          "Sim. Todos os recursos do UnfollowX Pro são grátis para sempre, sem assinatura nem plano premium."
+        ]
+      }
+    ]
+  },
+  "guides": {
+    "eyebrow": "Guias relacionados",
+    "title": "Saiba mais"
+  },
+  "cta": {
+    "title": "Comece a monitorar seus seguidores hoje.",
+    "text": "Todas as mudanças a partir do seu primeiro registro. Grátis para sempre, sem assinatura e sem plano premium.",
+    "secondary": "Ver todos os recursos"
+  }
+}

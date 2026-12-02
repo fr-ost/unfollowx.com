@@ -224,6 +224,26 @@ for (const [page, alt] of hreflangs) {
   }
 }
 
+// Clusters: every member of an hreflang cluster declares the same set
+// (same languages, same URLs), so no translation is left out of one page's map.
+const clusterKey = (alt) => Object.entries(alt).map(([k, v]) => `${k}=${norm(v)}`).sort().join('|');
+for (const [page, alt] of hreflangs) {
+  const key = clusterKey(alt);
+  for (const [lang, href] of Object.entries(alt)) {
+    if (lang === 'x-default') continue;
+    const member = hreflangs.get(urls.find((u) => norm(u) === norm(href)));
+    if (member && clusterKey(member) !== key) fail(new URL(page).pathname, `hreflang cluster differs from ${new URL(href).pathname}'s`);
+  }
+}
+// Sitemap alternates must match each page's own hreflang map.
+for (const block of sitemap.body.split('<url>').slice(1)) {
+  const loc = block.match(/<loc>([^<]+)<\/loc>/)?.[1];
+  const alts = Object.fromEntries([...block.matchAll(/<xhtml:link[^>]*hreflang="([^"]+)"[^>]*href="([^"]+)"/g)].map((m) => [m[1], m[2]]));
+  if (!loc || !Object.keys(alts).length) continue;
+  const declared = hreflangs.get(loc);
+  if (declared && clusterKey(declared) !== clusterKey(alts)) fail(new URL(loc).pathname, 'sitemap hreflang alternates differ from the page');
+}
+
 // Internal links: no broken links, and no orphan sitemap pages.
 for (const href of internalLinks) {
   const { status, headers } = await get(BASE + href);
@@ -252,7 +272,7 @@ for (const url of urls) {
 for (const img of ogImages) {
   const res = await fetch(toLocal(img));
   const type = res.headers.get('content-type') || '';
-  if (res.status !== 200 || !type.includes('image/png')) fail(img, `og:image HTTP ${res.status} ${type}`);
+  if (res.status !== 200 || !/image\/(png|jpeg)/.test(type)) fail(img, `og:image HTTP ${res.status} ${type}`);
 }
 
 const robotsTxt = await get(`${BASE}/robots.txt`);

@@ -1,0 +1,145 @@
+{
+  "meta": {
+    "title": "Unfollow yang Tidak Mengikuti Balik di Twitter (X) | UnfollowX Pro",
+    "description": "Temukan dan unfollow yang tidak mengikuti balik di Twitter (X) dengan ekstensi Chrome gratis: cek hanya-baca lebih dulu, lalu unfollow massal bertahap."
+  },
+  "breadcrumbs": [
+    "Fitur",
+    "Cek yang tidak mengikuti balik"
+  ],
+  "eyebrow": "Alat cek siapa yang tidak mengikuti balik di Twitter / X",
+  "h1": [
+    "Unfollow yang Tidak Mengikuti Balik di Twitter (X): ",
+    "Alat Cek Gratis"
+  ],
+  "lead": "UnfollowX Pro, ekstensi Chrome gratis, menampilkan siapa yang tidak mengikuti Anda balik di Twitter (X) setelah satu kali pemindaian hanya-baca atas akun yang Anda ikuti. Anda meninjau daftarnya, melindungi siapa pun yang ingin Anda pertahankan, lalu berhenti mengikuti sisanya sekaligus dengan kecepatan aman. Tanpa kata sandi dan tanpa pendaftaran.",
+  "points": [
+    "Memakai tanda “mengikuti Anda” dari X sendiri untuk setiap akun",
+    "Memindai di latar belakang, sekitar satu menit untuk sebagian besar daftar",
+    "Hasil tetap di penyimpanan ekstensi Chrome di komputer Anda"
+  ],
+  "heroShot": {
+    "alt": "Alat cek siapa yang tidak mengikuti balik di Twitter: popup UnfollowX Pro setelah pemindaian, menampilkan 432 akun yang tidak mengikuti balik dan tombol Berhenti mengikuti yang tidak mengikuti balik",
+    "caption": "Popup tepat setelah pemindaian (antarmuka asli, akun contoh)"
+  },
+  "how": {
+    "eyebrow": "Cara kerja pengecekan",
+    "title": "Tiga angka, lalu daftar yang bisa langsung Anda olah.",
+    "paragraphs": [
+      "Alat cek siapa yang tidak mengikuti balik membandingkan dua sisi dari setiap hubungan: akun yang Anda ikuti, dan apakah masing-masing mengikuti Anda. UnfollowX Pro membaca daftar akun yang Anda ikuti halaman demi halaman lewat linimasa Mengikuti milik X sendiri, yang memuat tanda “mengikuti Anda” dari X untuk setiap akun. Jadi tidak ada tebak-tebakan dan tidak perlu mencocokkan dengan daftar kedua.",
+      "Setelah pemindaian selesai, popup menampilkan **Mengikuti**, **Tidak mengikuti balik**, dan **Saling ikuti**. **Tinjau & pilih** membuka daftar lengkapnya di dasbor."
+    ],
+    "steps": [
+      {
+        "b": "Buka x.com di Chrome",
+        "span": "Masuk dengan akun yang ingin Anda cek. Tidak ada kata sandi yang dibagikan."
+      },
+      {
+        "b": "Tekan “Pindai yang saya ikuti”",
+        "span": "Di popup UnfollowX Pro. Pemindaian hanya membaca data."
+      },
+      {
+        "b": "Tinjau “Tidak mengikuti balik”",
+        "span": "Cari, saring, dan urutkan. Lindungi siapa pun dengan perisai."
+      },
+      {
+        "b": "Putuskan",
+        "span": "Pertahankan, ekspor ke CSV, atau berhenti mengikuti akun yang dipilih sesuai kecepatan Anda."
+      }
+    ]
+  },
+  "refine": {
+    "eyebrow": "Lebih dari daftar mentah",
+    "title": "Ubah ratusan akun yang tidak mengikuti balik menjadi daftar pendek yang masuk akal.",
+    "intro": "Kebanyakan orang tidak ingin berhenti mengikuti semua yang tidak mengikuti balik. Akun berita, pakar, dan kreator memang jarang mengikuti balik. Alat-alat ini membantu Anda menemukan akun yang benar-benar ingin Anda unfollow.",
+    "cards": [
+      {
+        "title": "Filter yang berguna",
+        "text": "Tanpa foto profil, kurang dari 10 postingan, kurang dari 50 pengikut, mengikuti 10× lebih banyak dari pengikutnya, terverifikasi, privat. Ditambah rentang pengikut, rasio mengikuti/pengikut, tanggal bergabung, kata kunci bio, dan sistem penulisan."
+      },
+      {
+        "title": "Tidak aktif dan bukan biru",
+        "text": "Cek kapan terakhir kali setiap akun yang tidak mengikuti balik memposting (30, 90, 180 hari, atau setahun) dan lihat siapa yang tidak punya centang biru. Akun yang tidak bisa dibaca dicantumkan terpisah, tidak pernah ditebak."
+      },
+      {
+        "title": "Perlindungan lebih dulu",
+        "text": "Akun di daftar putih dan akun yang dilindungi Aturan pertahankan (terverifikasi, privat, akun besar, kata kunci, baru diikuti) tidak bisa dipilih atau berhenti diikuti dalam mode apa pun."
+      }
+    ]
+  },
+  "methods": {
+    "eyebrow": "Pilihan Anda",
+    "title": "Alat cek vs cek manual",
+    "paragraphs": [
+      "Anda selalu bisa mengecek label **Mengikuti Anda** di setiap profil, atau membandingkan file mengikuti dan pengikut di [arsip data X](https://help.x.com/en/managing-your-account/accessing-your-x-data). Keduanya gratis dan akurat. Namun, keduanya jadi lambat jika sudah lebih dari sekitar seratus akun, dan sama-sama tidak mudah diulang.",
+      "Alat cek melakukan perbandingan yang sama dalam satu menit dan memungkinkan Anda langsung bertindak berdasarkan hasilnya. Panduan langkah demi langkah kami membahas ketiga cara tersebut: [cara melihat siapa yang tidak mengikuti Anda balik di X](/blog/how-to-see-who-doesnt-follow-you-back-on-x)."
+    ],
+    "shot": {
+      "alt": "Halaman Mengikuti di dasbor UnfollowX Pro: tab Tidak mengikuti balik, filter cepat, daftar akun dengan jumlah pengikut, postingan, dan tanggal bergabung, perisai daftar putih, serta bilah untuk menyimpan, mempertahankan, mengekspor, atau berhenti mengikuti akun yang dipilih",
+      "caption": "Halaman Mengikuti: tab Tidak mengikuti balik, filter, dan pilihan (akun contoh)"
+    }
+  },
+  "bulk": {
+    "eyebrow": "Langkah berikutnya",
+    "title": "Unfollow mereka sekaligus",
+    "paragraphs": [
+      "Jika daftarnya sudah sesuai, tekan **Berhenti mengikuti N yang tidak mengikuti balik** di popup, atau pilih akun tertentu di dasbor dan berhenti mengikuti akun itu saja. Akun di daftar putih dan apa pun yang tercakup oleh Aturan pertahankan otomatis dilewati.",
+      "Proses berjalan di latar belakang dengan jeda acak, istirahat, dan batas harian ({defaultDailyLimit} secara default). Proses beristirahat jika X meminta melambat dan berhenti jika X meminta Anda melakukan verifikasi. Anda juga bisa menjeda atau menghentikannya kapan saja. Lihat cara kerjanya di [halaman unfollow massal di Twitter](/mass-unfollow-twitter), atau baca [panduan unfollow massal langkah demi langkah](/blog/how-to-mass-unfollow-accounts-on-x) sebelum menjalankan proses besar."
+    ],
+    "shot": {
+      "alt": "Unfollow massal akun yang tidak mengikuti balik di Twitter (X): popup UnfollowX Pro saat proses bertahap, 127 dari 408 sudah berhenti diikuti, dengan tombol Jeda dan Hentikan",
+      "caption": "Proses bertahap untuk berhenti mengikuti yang tidak mengikuti balik (antarmuka asli, akun contoh)"
+    },
+    "warning": "X menerapkan batas dan aturannya sendiri pada setiap akun, jadi tidak ada alat yang bisa menjamin X tidak akan pernah membatasi sebuah akun. Mulailah dengan preset Aman atau Seimbang dan hentikan proses jika X menampilkan peringatan."
+  },
+  "faq": {
+    "eyebrow": "Pertanyaan",
+    "title": "Tentang alat cek siapa yang tidak mengikuti balik",
+    "items": [
+      {
+        "id": "accurate",
+        "q": "Seberapa akurat pengecekan siapa yang tidak mengikuti balik?",
+        "a": [
+          "Pengecekan ini memakai tanda “mengikuti Anda” dari X sendiri untuk setiap akun di daftar yang Anda ikuti, dibaca lewat linimasa Mengikuti yang sama dengan yang dipakai situs web X. Jika X mengembalikan daftar yang tidak lengkap, pindai ulang sebelum bertindak. Hasilnya adalah gambaran pada saat Anda memindai."
+        ]
+      },
+      {
+        "id": "read-only",
+        "q": "Apakah pengecekan membuat saya berhenti mengikuti seseorang?",
+        "a": [
+          "Tidak. Pemindaian hanya membaca data. Tidak ada yang berubah di akun Anda sampai Anda sendiri memilih akun dan memulai tindakan."
+        ]
+      },
+      {
+        "id": "size",
+        "q": "Apakah bisa dipakai untuk daftar mengikuti yang besar?",
+        "a": [
+          "Ya. UnfollowX Pro tidak membatasi ukuran daftar. Daftar yang sangat besar hanya butuh waktu lebih lama untuk dibaca, dan ketersediaan layanan X sendiri bisa memengaruhi seberapa cepat X merespons."
+        ]
+      },
+      {
+        "id": "free",
+        "q": "Apakah alat cek ini gratis?",
+        "a": [
+          "Ya, seperti semua fitur UnfollowX Pro. Tanpa langganan, tanpa paket premium, tanpa biaya per pengecekan."
+        ]
+      },
+      {
+        "id": "mobile",
+        "q": "Bisakah saya mengecek siapa yang tidak mengikuti balik di ponsel?",
+        "a": [
+          "Tidak dengan UnfollowX Pro, karena ini ekstensi Chrome untuk desktop. Hasilnya berlaku untuk akun Anda di mana saja, jadi Anda bisa meninjau di komputer dan tetap memakai X di ponsel."
+        ]
+      }
+    ]
+  },
+  "guides": {
+    "eyebrow": "Panduan terkait",
+    "title": "Pelajari lebih lanjut"
+  },
+  "cta": {
+    "title": "Cari tahu siapa yang tidak mengikuti Anda balik.",
+    "text": "Gratis selamanya. Pemindaian hanya-baca. Tanpa kata sandi, tanpa langganan, tanpa fitur premium berbayar.",
+    "secondary": "Lihat semua fitur"
+  }
+}

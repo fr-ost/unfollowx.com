@@ -1,0 +1,47 @@
+{
+  "_note": "Strings shared by the three tool pages and the localized page frame.",
+  "home": "Inicio",
+  "install": "Añadir a Chrome gratis",
+  "updated": "Actualizado el {date}",
+  "rating": "{rating}/{best} · {count} valoraciones · {users} usuarios en Chrome Web Store",
+  "keyFacts": {
+    "title": "Datos clave",
+    "caption": "Datos clave sobre UnfollowX Pro",
+    "price": [
+      "Precio",
+      "Gratis. Sin plan de pago, suscripción ni periodo de prueba."
+    ],
+    "platform": [
+      "Plataforma",
+      "Google Chrome {minChrome} o posterior para escritorio"
+    ],
+    "connect": [
+      "Cómo se conecta",
+      "Funciona dentro de la sesión de X que ya tienes iniciada en Chrome. Nunca te pide la contraseña."
+    ],
+    "data": [
+      "Dónde se guardan tus datos",
+      "En el almacenamiento de extensiones de Chrome de tu equipo, no en los servidores del desarrollador."
+    ],
+    "pacing": [
+      "Ritmo predeterminado",
+      "{delay} entre acciones, una pausa de {rest} cada {every} acciones y hasta {daily} acciones en cualquier periodo de 24 horas (velocidad Equilibrada). Todo es ajustable."
+    ],
+    "languages": [
+      "Idiomas",
+      "{count} idiomas de interfaz: {list}"
+    ],
+    "version": [
+      "Última versión",
+      "{version}, actualizada el {date}"
+    ],
+    "changelog": "registro de cambios"
+  },
+  "presetNames": {
+    "Safe": "Segura",
+    "Balanced": "Equilibrada",
+    "Fast": "Rápida"
+  },
+  "guidesInEnglish": "Estas guías están en inglés.",
+  "moreInLanguage": "Más en español"
+}
