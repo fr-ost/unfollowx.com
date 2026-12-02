@@ -10,6 +10,8 @@ This guide walks through the process with [UnfollowX Pro](/), but the principles
 
 X applies its own limits to every account, whatever app or extension is involved. Its help center describes a [technical limit of 400 follows per day](https://help.x.com/en/using-x/x-follow-limit), extra ratio-based limits once you follow 5,000 accounts, and limits that can be reduced temporarily during busy periods. X doesn’t publish a specific number for unfollows, but its [rules on follow behaviour](https://help.x.com/en/rules-and-policies/x-rules-and-best-practices) target aggressive following and “follow churn”, and its [automation rules](https://help.x.com/en/rules-and-policies/x-automation) restrict automated bulk actions.
 
+For what X publishes, what a limit looks like and how to pace a large cleanup, see [the Twitter (X) unfollow limit per day](/blog/x-twitter-unfollow-limit-per-day).
+
 > [!WARNING] No tool can guarantee that X won’t rate-limit, lock or restrict an account. Read X’s rules, start conservatively, and stop if X shows a warning or asks you to verify your account. You are responsible for how you use any bulk tool on your account.
 
 ## Step 1: Decide which group you’re removing
