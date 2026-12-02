@@ -18,7 +18,7 @@ import StoreRating from '@/components/StoreRating';
 import { LANGUAGE_ALTERNATES } from '@/lib/i18n';
 
 export const metadata = buildMetadata({
-  title: 'Mass Unfollow Twitter (X) Free – Bulk Unfollow Tool | UnfollowX',
+  title: 'Mass Unfollow Twitter (X) Free, Safe Pace | UnfollowX Pro',
   absoluteTitle: true,
   description: 'Free Chrome extension to mass unfollow on Twitter (X). Find non-followers, bulk unfollow at a safe pace and protect accounts with a whitelist. No password.',
   path: '/',
