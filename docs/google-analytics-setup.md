@@ -135,3 +135,17 @@ Earlier consent-first version (56 checks), kept for the event coverage it verifi
 - Matches the published policy (`/privacy#website`): Consent Mode with everything denied until Accept, no analytics cookies before Accept, cookieless pings disclosed, Decline and GPC switch GA4 off, Google signals and ad personalization off, ad consent types always denied, withdrawal from the footer.
 - GA4 does not log or store IP addresses ([Google](https://support.google.com/analytics/answer/12017362)). Set GA4 data retention (Admin → Data collection and modification → Data retention) to match the policy.
 - If you add other tags to GTM (ads, heatmaps…), update the privacy policy first and respect the same consent state.
+
+## Microsoft Clarity (added 2026-12-02)
+
+Project **zmo9jp9wq7** (created through Bing Webmaster Tools, hence `?ref=bwt` on the tag URL). Code: `CLARITY_PROJECT_ID`, `clarityHeadScript()` in `lib/analytics-config.js`; runtime changes in `updateClarity()` in `lib/analytics.js`. Rendered in every page's `<head>` right after the Google tag script (`app/_root/RootDocument.jsx`, used by both root layouts and the global 404).
+
+| Visitor state | Clarity |
+| --- | --- |
+| No choice yet | Loads; `clarity('consentv2', { ad_Storage: 'denied', analytics_Storage: 'denied' })` is queued before the tag, so no Clarity cookies (cookieless, per page view) |
+| Accept | `consentv2` analytics `granted` (loads the tag first if it wasn’t loaded) |
+| Decline / Global Privacy Control | Not loaded. Declining after accepting sends `consentv2` denied + `clarity('consent', false)` (erases Clarity cookies) |
+
+Ad storage is always `denied`. Disclosed in the consent banner, `/privacy#clarity` and the FAQ.
+
+**In the Clarity dashboard:** keep Settings → Setup → Masking on **Balanced** or **Strict** (inputs masked). Clarity recorded the project URL as `https://unfollowx.com/`; the site redirects the apex to `https://www.unfollowx.com/`, and Clarity records whichever host the tag runs on, so data arrives under www. Optionally change the project URL to the www host in Settings so links from the dashboard open the canonical site.

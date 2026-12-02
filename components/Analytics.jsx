@@ -87,9 +87,9 @@ export default function Analytics() {
     <section className="consent" role="region" aria-labelledby="consent-title">
       <h2 id="consent-title">Help improve this website?</h2>
       <p>
-        We use Google Analytics to understand visits and clicks on “Add to Chrome”. Accept to allow analytics cookies. Until you choose, no
-        cookies are set and Google only receives anonymous, cookieless measurements; Decline turns Google Analytics off for this site. You can
-        change your mind any time from the footer. This choice is about the website, not the extension. <Link href="/privacy#website">Details</Link>
+        We use Google Analytics and Microsoft Clarity (heatmaps and session replays) to understand visits and clicks on “Add to Chrome”.
+        Accept to allow analytics cookies. Until you choose, no analytics cookies are set and both only receive cookieless measurements;
+        Decline turns both off for this site. You can change your mind any time from the footer. This choice is about the website, not the extension. <Link href="/privacy#website">Details</Link>
       </p>
       <div className="cta-row">
         <button type="button" className="btn btn-secondary btn-sm" onClick={() => choose('denied')}>Decline</button>

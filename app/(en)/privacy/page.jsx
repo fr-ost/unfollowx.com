@@ -19,7 +19,7 @@ const toc = [
   ['stats', 'Anonymous usage statistics'],
   ['permissions', 'Permissions'],
   ['control', 'Your choices'],
-  ['website', 'This website & Google Analytics'],
+  ['website', 'This website & analytics'],
   ['children', 'Children'],
   ['changes', 'Changes'],
   ['contact', 'Contact']
@@ -31,7 +31,7 @@ export default function PrivacyPage() {
       <section className="page-hero">
         <div className="container">
           <Breadcrumbs items={[{ name: 'Privacy policy', path: '/privacy' }]} />
-          <div className="eyebrow" style={{ marginTop: 28 }}>Last updated · November 18, 2026</div>
+          <div className="eyebrow" style={{ marginTop: 28 }}>Last updated · December 2, 2026</div>
           <h1>Your data, <span className="gradient-text">clearly explained.</span></h1>
           <p className="lead">This policy covers the UnfollowX Pro Chrome extension (version {EXTENSION.privacyPolicyFrom} and later) and this website, www.unfollowx.com.</p>
         </div>
@@ -49,7 +49,7 @@ export default function PrivacyPage() {
             <div><b><Icon name="lock" />No X password</b>The extension uses the X session you’re already signed in to and never asks for your password.</div>
             <div><b><Icon name="database" />Your lists stay local</b>Scans, follower snapshots, whitelist, settings and history are stored in Chrome extension storage on your device.</div>
             <div><b><Icon name="chart" />Anonymous statistics, two switches</b>Basic usage stats and anonymous feature usage (counts and fixed values only). Never your X account, lists or IP address. Both can be turned off.</div>
-            <div><b><Icon name="eye" />Analytics cookies need consent</b>This website uses Google Analytics with Google Consent Mode: no analytics cookies until you accept, and Decline turns it off. You can change your choice any time.</div>
+            <div><b><Icon name="eye" />Analytics cookies need consent</b>This website uses Google Analytics (with Google Consent Mode) and Microsoft Clarity: no analytics cookies until you accept, and Decline turns both off. You can change your choice any time.</div>
           </div>
 
           <h2 id="extension">What the extension does</h2>
@@ -121,7 +121,7 @@ export default function PrivacyPage() {
             <li>Remove the extension; Chrome deletes its local storage.</li>
           </ul>
 
-          <h2 id="website">This website and Google Analytics</h2>
+          <h2 id="website">This website, Google Analytics and Microsoft Clarity</h2>
           <p>This website doesn’t require an account and has no newsletter form or advertising trackers. It is hosted on Vercel, which processes standard request logs to serve and secure the site.</p>
           <h3>Google Analytics 4 and Google Tag Manager with Consent Mode</h3>
           <p>This website uses <strong>Google Analytics 4</strong> (measurement ID G-DEEP3H3Q83) to understand how visitors find and use the site — for example, which pages are visited, where visits come from, and how many people click “Add to Chrome”. It also uses <strong>Google Tag Manager</strong> (container GTM-M4QHPXQV), a Google tool for managing measurement tags, which loads on every page and runs Google Analytics. Both follow <a href="https://support.google.com/analytics/answer/9976101" target="_blank" rel="noopener">Google Consent Mode</a>:</p>
@@ -139,6 +139,14 @@ export default function PrivacyPage() {
           <p>We don’t send names, email addresses, X usernames, X account data or anything you type into the demo. Google signals and ad personalization are disabled in our configuration, and advertising consent types are set to “denied”. Google states that <a href="https://support.google.com/analytics/answer/12017362" target="_blank" rel="noopener">Google Analytics 4 does not log or store IP addresses</a>.</p>
           <p>Google Analytics sets first-party cookies (<code>_ga</code> and <code>_ga_DEEP3H3Q83</code>) to distinguish visits, only after you accept. Loading Google’s scripts means your browser connects to Google’s servers, which receive your IP address as part of the request. Data is retained according to the setting chosen for our Analytics property (Google offers 2 or 14 months for standard properties). Google’s own practices are described in <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">How Google uses information from sites or apps that use its services</a> and <a href="https://support.google.com/analytics/answer/6004245" target="_blank" rel="noopener">Safeguarding your data</a>.</p>
           <p><strong>Changing your mind:</strong> use <ConsentSettingsButton className="link-btn" /> in the footer at any time. Declining after accepting switches Google Analytics off for this site, tells Google tags that analytics consent is withdrawn, and removes the Google Analytics cookies set for it. Google also offers a <a href="https://tools.google.com/dlpage/gaoptout" target="_blank" rel="noopener">browser add-on to opt out of Google Analytics</a>.</p>
+          <h3 id="clarity">Microsoft Clarity</h3>
+          <p>We partner with <strong>Microsoft Clarity</strong> (project zmo9jp9wq7), set up through Microsoft Bing Webmaster Tools, to see how visitors use and interact with this website through behavioral metrics, <strong>heatmaps</strong> and <strong>session replay</strong>, so we can fix confusing pages and improve the site. Clarity records page views, clicks, taps, scrolling and mouse movement, and the page content around them; text you type into form fields is masked before it leaves your browser. It follows the same choice as Google Analytics:</p>
+          <ul>
+            <li><strong>Before you choose:</strong> Clarity loads with analytics consent “denied”, so it sets <strong>no cookies</strong> and each page view is measured on its own, without an identifier linking your visits.</li>
+            <li><strong>If you accept:</strong> Clarity may set its cookies (such as <code>_clck</code> and <code>_clsk</code>) to connect the pages of one visit and recognise return visits. Advertising consent stays “denied”.</li>
+            <li><strong>If you decline</strong>, or your browser sends a <strong>Global Privacy Control</strong> signal and you haven’t chosen otherwise: Clarity is <strong>not loaded</strong>. Declining after accepting withdraws consent and asks Clarity to erase its cookies.</li>
+          </ul>
+          <p>Loading Clarity means your browser connects to Microsoft’s servers (clarity.ms), which receive your IP address as part of the request. Website usage data is captured using first- and third-party cookies (only after you accept) and similar technologies. Microsoft processes this data as described in the <a href="https://privacy.microsoft.com/privacystatement" target="_blank" rel="noopener">Microsoft Privacy Statement</a> and keeps it for the periods described in <a href="https://learn.microsoft.com/clarity/faq" target="_blank" rel="noopener">Clarity’s documentation</a>.</p>
           <h3>Small preferences stored in your browser</h3>
           <p>The site stores your theme choice (<code>unfollowx-theme</code>) and your analytics choice (<code>unfollowx-analytics-consent</code>) in your browser’s local storage. They never leave your device.</p>
           <p>Links to the Chrome Web Store, X, Telegram and other services take you to sites with their own privacy practices.</p>

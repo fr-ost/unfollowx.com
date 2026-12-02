@@ -8,7 +8,7 @@ import RevealOnView from '@/components/RevealOnView';
 import Analytics from '@/components/Analytics';
 import JsonLd from '@/components/JsonLd';
 import { authorSchema, organizationSchema, websiteSchema } from '@/lib/seo';
-import { googleTagHeadScript } from '@/lib/analytics-config';
+import { clarityHeadScript, googleTagHeadScript } from '@/lib/analytics-config';
 import { SITE_NAME, SITE_URL } from '@/lib/site';
 
 const inter = localFont({
@@ -77,6 +77,8 @@ export default function RootDocument({ lang = 'en', dir = 'ltr', children }) {
         <script dangerouslySetInnerHTML={{ __html: themeScript }} />
         {/* Google tag (GTM-M4QHPXQV + GA4) with Consent Mode v2 defaults — see lib/analytics-config.js */}
         <script dangerouslySetInnerHTML={{ __html: googleTagHeadScript() }} />
+        {/* Microsoft Clarity, same consent choice (must come after the Google tag script) */}
+        <script dangerouslySetInnerHTML={{ __html: clarityHeadScript() }} />
       </head>
       <body>
         <a className="skip-link" href="#main">Skip to content</a>
