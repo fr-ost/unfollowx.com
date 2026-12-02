@@ -16,9 +16,9 @@
     "store:stats": "node scripts/update-store-stats.mjs"
   },
   "dependencies": {
-    "next": "latest",
-    "react": "latest",
-    "react-dom": "latest"
+    "next": "16.4.5",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
   },
   "devDependencies": {
     "eslint": "^9.39.5",
