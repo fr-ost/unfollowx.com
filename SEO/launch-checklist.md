@@ -55,11 +55,21 @@
 
 ## IndexNow (automatic, added 2026-12-02)
 
-`.github/workflows/indexnow.yml` runs `node scripts/indexnow.mjs` after every **successful production deploy**: Vercel reports each deployment to GitHub, and the workflow runs on the `deployment_status` event when the state is `success` and the environment is `Production` (preview deploys are skipped). It submits every URL in the live sitemap to IndexNow (Bing, Yandex, Naver, Seznam). Google does not use IndexNow.
+`.github/workflows/indexnow.yml` runs `node scripts/indexnow.mjs` after every **successful production deploy**. It submits every URL in the live sitemap to IndexNow (Bing, Yandex, Naver, Seznam). Google does not use IndexNow.
+
+How the trigger works:
+
+- Vercel reports each deploy as a **commit status** named `Vercel` on the commit. On this repository it doesn't create GitHub deployments, so the first version of the workflow, which waited for a `deployment_status` event, never ran. It was fixed on 2026-12-02.
+- GitHub sends a `status` event every time a commit status changes. The job runs when Vercel's status is `success` and the commit is on `main`, which Vercel deploys to production.
+- Preview deploys of other branches are skipped.
+- Every Vercel status change creates a run, so **skipped runs in the Actions tab are normal**.
 
 - [ ] After the next production deploy, open **GitHub → Actions → IndexNow** and check the run says `IndexNow: submitted N URLs → HTTP 200` (or `202`).
 - [ ] To submit by hand: Actions → IndexNow → **Run workflow** (`workflow_dispatch`), or run `npm run indexnow` locally.
-- [ ] If runs never start, check that the Vercel GitHub integration is connected (it creates the deployment statuses) and that Actions are enabled for the repository.
+- [ ] If no run ever does the work:
+  - Check that the Vercel GitHub integration is connected, because it sets the commit statuses.
+  - Check that Actions are enabled for the repository.
+  - Check that the status on a `main` commit is still called `Vercel`; the workflow matches any name that starts with `Vercel`.
 
 ## Ongoing
 

@@ -1,23 +1,38 @@
 # Tell IndexNow search engines (Bing, Yandex, Naver, Seznam…) about every URL
 # in the live sitemap after each successful production deploy on Vercel.
-# Vercel reports deployments to GitHub; its production environment is named
-# "Production". Run it by hand from the Actions tab (workflow_dispatch) too.
+#
+# Trigger: Vercel's commit status. On this repository Vercel reports each
+# deployment as a commit status (context "Vercel"), not as a GitHub deployment,
+# so the `deployment_status` event never fires. GitHub sends a `status` event
+# every time a commit status changes. The job runs only when Vercel reports
+# success for a commit that is on main, which Vercel deploys to production.
+# Preview deploys of other branches are skipped: their commits aren't on main.
+# Every Vercel status change creates a workflow run, so skipped runs in the
+# Actions tab are normal. GitHub runs `status` workflows from the default
+# branch only, which is main.
+# Run it by hand from the Actions tab (workflow_dispatch) too.
 # Google does not use IndexNow: use Search Console for Google.
 name: IndexNow
 
 on:
-  deployment_status:
+  status:
   workflow_dispatch:
 
 permissions:
   contents: read
 
+# One submission at a time.
+concurrency:
+  group: indexnow
+  cancel-in-progress: false
+
 jobs:
   submit:
     if: >-
       github.event_name == 'workflow_dispatch' ||
-      (github.event.deployment_status.state == 'success' &&
-       github.event.deployment.environment == 'Production')
+      (github.event.state == 'success' &&
+       startsWith(github.event.context, 'Vercel') &&
+       contains(github.event.branches.*.name, 'main'))
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
