@@ -241,3 +241,10 @@
 .author-box .author-role { color: var(--text-2); font-size: .875rem; }
 .prose .author-box .author-links { margin-top: 6px; font-size: .875rem; }
 .author-box .author-links a { color: var(--accent-text); text-decoration: underline; text-underline-offset: 3px; }
+
+/* ---------- About: official facts ---------- */
+.prose .facts-table { margin-block: 1.2em 1em; }
+.facts-table table { min-width: 0; }
+.facts-table th { width: 34%; color: var(--text); font-weight: 650; }
+.facts-table td { color: var(--text-2); overflow-wrap: anywhere; }
+@media (max-width: 560px) { .facts-table th, .facts-table td { display: block; width: auto; padding: 10px 14px; } .facts-table th { padding-bottom: 0; border-bottom: 0; } }

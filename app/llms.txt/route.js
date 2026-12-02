@@ -2,6 +2,7 @@ import { getArticles } from '@/lib/blog';
 import { features } from '@/lib/features';
 import { LOCALES } from '@/lib/i18n';
 import { DEVELOPER, PRODUCT_DESCRIPTION, PUBLISHER, SITE_URL, STORE_STATS, STORE_URL } from '@/lib/site';
+import { DISAMBIGUATION, officialFacts } from '@/lib/official-facts';
 
 // llms.txt (https://llmstxt.org): a plain-text map of the site for AI
 // assistants and AI search engines. Generated at build time from site data.
@@ -12,9 +13,11 @@ export function GET() {
 
 > ${PRODUCT_DESCRIPTION} No subscription, premium tier, sign-up or X password. Lists, scans and history stay in Chrome extension storage. Independent product, not affiliated with X Corp.
 
-Key facts:
-- Price: free forever. No paid plan, trial or usage quota set by the extension.
-- Platform: desktop Google Chrome 116+, on x.com and twitter.com (new and classic X layouts).
+## Official facts
+${officialFacts().map((f) => `- ${f.label}: ${f.value}${f.href && f.href !== f.value ? ` (${f.href})` : ''}`).join('\n')}
+- Note: ${DISAMBIGUATION} Official install link: ${STORE_URL}
+
+## Key facts
 - Pacing: Safe / Balanced / Fast presets or custom delays, breaks and a rolling daily limit (400 by default). X still applies its own limits; no tool can guarantee X won't limit an account.
 - Privacy: never asks for the X password; anonymous usage statistics and optional anonymous feature usage can be turned off in Settings.
 - Languages: English, Español, Português (Brasil), हिन्दी, Bahasa Indonesia, Türkçe, العربية.

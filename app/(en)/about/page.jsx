@@ -4,6 +4,7 @@ import Breadcrumbs from '@/components/Breadcrumbs';
 import CtaBand from '@/components/CtaBand';
 import Icon from '@/components/Icon';
 import JsonLd from '@/components/JsonLd';
+import { DISAMBIGUATION, officialFacts } from '@/lib/official-facts';
 import SupportBox from '@/components/SupportBox';
 import { AUTHOR_ID, ORGANIZATION_ID, SOFTWARE_ID, WEBSITE_ID, buildMetadata } from '@/lib/seo';
 import { DEVELOPER, EXTENSION, PRODUCT_DESCRIPTION, PUBLISHER, STORE_URL, absoluteUrl } from '@/lib/site';
@@ -44,6 +45,22 @@ export default function AboutPage() {
       </section>
 
       <section className="container-narrow prose">
+        <h2 id="official-facts">Official facts about UnfollowX Pro</h2>
+        <div className="table-wrap facts-table">
+          <table>
+            <caption className="visually-hidden">Official facts about UnfollowX Pro</caption>
+            <tbody>
+              {officialFacts().map((fact) => (
+                <tr key={fact.label}>
+                  <th scope="row">{fact.label}</th>
+                  <td>{fact.href ? <a href={fact.href} target="_blank" rel="noopener">{fact.value}</a> : fact.value}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <p>{DISAMBIGUATION} Check the <Link href="/changelog">changelog</Link> for every release.</p>
+
         <h2>The developer</h2>
         <p>UnfollowX Pro is built and maintained by <a href={DEVELOPER.url} target="_blank" rel="noopener author">{DEVELOPER.name}</a> and published by {PUBLISHER}. The same person answers support messages, so bug reports and feature ideas reach the person who writes the code.</p>
 
