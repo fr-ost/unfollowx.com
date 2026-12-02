@@ -7,7 +7,11 @@
 - [ ] `npm ci && npm run build` succeeds (no errors).
 - [ ] `npm run start` and, in another terminal, `npm run seo:check` → “All technical SEO checks passed.”
 - [ ] Spot-check `/`, `/features`, `/blog`, one article, `/faq`, `/privacy` in light and dark mode, desktop and phone.
-- [ ] Privacy policy “Last updated” date and extension version (`lib/site.js` → `EXTENSION.version`) are current.
+- [ ] Privacy policy “Last updated” date and extension version (`lib/site.js` → `STORE_STATS.version`) are current.
+- [ ] `npm run lint` passes.
+- [ ] Store facts are current: `npm run store:stats` prints the live listing values next to `STORE_STATS`; `npm run store:stats -- --write` saves them. `seo:check` warns when `STORE_STATS.checkedAt` is more than 30 days old.
+- [ ] New extension release: add it to the top of `content/changelog.json` (`seo:check` warns when its newest version differs from `STORE_STATS.version`).
+- [ ] Changed a localized title or lead? Run `npm run og:locales` and commit `public/og/` so the share images match.
 
 ## Vercel
 
@@ -29,6 +33,7 @@
 - [ ] GA4 Admin → Data streams → Enhanced measurement: “Page changes based on browser history events” is **on** (the app relies on it for client-side page views).
 - [x] **GTM container GTM-M4QHPXQV: import `docs/gtm/unfollowx-ga4-container.json` (Merge) and publish.** (Done 2026-11-06, confirmed working.) GA4 runs only through GTM (`GA4_DELIVERY = 'gtm'`); without this, GA4 receives nothing. Remove any older duplicate GA4 tags for G-DEEP3H3Q83.
 - [ ] GA4 Admin → Data retention set to the period stated in the privacy policy (2 or 14 months).
+- [ ] **AI referrals (added 2026-12-02):** re-import `docs/gtm/unfollowx-ga4-container.json` (Merge, overwrite conflicts) and publish so `ai_referral` reaches GA4; register `ai_source` as an event-scoped custom dimension; create the “AI assistants” channel group (`docs/google-analytics-setup.md` → AI assistant traffic).
 
 ## Social previews
 
@@ -37,7 +42,7 @@
 ## Google Search Console — post-launch
 
 1. [ ] Add a **Domain property** for `unfollowx.com` (DNS TXT verification) so both hosts are covered.
-2. [ ] **Sitemaps** → submit `https://www.unfollowx.com/sitemap.xml`; status should become “Success” with 22 discovered URLs.
+2. [ ] **Sitemaps** → submit `https://www.unfollowx.com/sitemap.xml`; status should become “Success” with 55 discovered URLs (2026-12-02).
 3. [ ] **URL Inspection** → inspect `/`, `/twitter-non-followers-checker`, `/x-follower-tracker` and two articles → “Request indexing”.
 4. [ ] Confirm the **Google-selected canonical** equals the user-declared canonical (www, no trailing slash).
 5. [ ] **Pages** report after 1–2 weeks: investigate “Duplicate without user-selected canonical”, “Crawled – currently not indexed”, “Page with redirect” (expected for legacy `.html` and apex URLs).
@@ -60,3 +65,6 @@
 
 - Monthly: GSC queries/coverage review; refresh facts if X changes its UI, rules or limits.
 - Each extension release: update features, screenshots and privacy policy if data handling changes.
+- Each extension release: add it to `content/changelog.json` and refresh `STORE_STATS` (`npm run store:stats -- --write`).
+- Quarterly: re-check the X help-center facts (follow limit, automation rules) and update the “checked” month where they are quoted.
+- After native-speaker edits to `content/tool-pages/<lang>/`: `npm run og:locales`, then `npm run seo:check`.

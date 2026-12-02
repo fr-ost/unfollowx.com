@@ -111,3 +111,15 @@ Hub structure: **homepage → tool pages → posts**, and posts link back up.
 Other changes: every article ends with an author box linking `/about`; the three tool pages link `/changelog` from their Key facts table; the Circleboom page’s breadcrumb now goes Home › Alternatives › Circleboom alternative.
 
 `seo:check` now fails when a sitemap page has fewer than three other pages linking to it, and when a page with its own share image doesn’t answer at `<path>/opengraph-image`.
+
+### Localized tool pages (P3-2, 2026-12-02)
+
+| Link source | Links to |
+| --- | --- |
+| Header, mobile menu and footer on every page of a locale (`/es`, `/es/…`) | That locale’s three tool pages (`/es/mass-unfollow-twitter`, `/es/twitter-non-followers-checker`, `/es/x-follower-tracker`) |
+| Language pills under the breadcrumbs of each tool page, in all 7 versions | Every language version of the same page, English included |
+| In-text links inside a translated tool page | The other two tool pages in the same language. Every other link (articles, `/faq`, `/privacy`, `/setup`) goes to the English page |
+| “Guides” section of a translated tool page | The English guides, with a note that they are in English |
+| Footer language row on locale pages | The English homepage, and the other locale homepages |
+
+The English tool pages keep their existing links. Their language pills are the only new links to the localized versions, so link equity mostly flows English → locale through those pills and the locale’s own frame. `seo:check` confirms each localized page has at least three inbound links from other pages.

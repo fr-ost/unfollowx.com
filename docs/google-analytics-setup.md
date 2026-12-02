@@ -104,6 +104,10 @@ Visits from AI assistants show up two ways:
 
 Keep the regex, `AI_REFERRERS` and this list in sync when a new assistant appears.
 
+## Localized pages (added 2026-12-02)
+
+Analytics works the same on every language version: same consent defaults, same events, same GTM container. On `/es`, `/pt-br`, `/hi`, `/id`, `/tr` and `/ar` the footer's “Analytics settings” button is translated (`content/tool-pages/<lang>/_frame.json`). The consent banner itself is still English everywhere. It is a privacy notice, so translate it only together with a reviewed privacy wording. Page views on localized pages carry the localized URL (for example `/es/mass-unfollow-twitter`), so GA4 reports can filter by language on the “Page path and screen class” dimension (for example, begins with `/es/`).
+
 ## Conversion reporting
 
 1. **GA4 Admin → Events** → toggle **Mark as key event** on `chrome_install_click` (appears after the first event is received).

@@ -131,3 +131,36 @@ Cannibalisation guard: the homepage owns the head term, `/mass-unfollow-twitter`
 **Why the unfollow-limit page exists now.** The 2026-11-06 plan advised against a dedicated “X unfollow limit per day” page because it risked being thin unless X published clearer numbers. Two things changed: the question is one of the most common follow-ups in AI assistants and search for this topic, and the page can now give real, sourced substance without inventing a number: what X publishes (a follow limit, not an unfollow limit), what a limit looks like and what to do about it, the presets table generated from `EXTENSION.presets`, how a rolling 24-hour limit works, and a worked pacing example. It links to the mass-unfollow guide and tool page instead of competing with them: the guide owns “how to mass unfollow”, the tool page owns the tool intent, and this page owns the limits question.
 
 **Not created (P2-2):** `/alternatives/tweepi`, `/alternatives/manageflitter`, `/alternatives/crowdfire` and `/alternatives/unfollower-stats`. Each needs the shutdown confirmed from the vendor’s own announcement, and none of those pages could be opened from the build environment on 2026-12-02 (network policy). Leads and source URLs are in `SEO/2026-12-seo-geo-implementation.md`. Note: search results indicate Crowdfire shut down as a whole on 2025-05-15, not only its unfollow tool in 2026.
+
+### Localized tool pages (2026-12-02)
+
+Each localized page targets the same intent as its English page:
+
+- `/mass-unfollow-twitter`: "mass unfollow on twitter (x)" or "bulk unfollow twitter";
+- `/twitter-non-followers-checker`: "unfollow non followers twitter";
+- `/x-follower-tracker`: "see who unfollowed you on twitter".
+
+These are the re-targeted keywords from 2026-11-22 (see above).
+
+The phrases below are the translated titles, written by the translators to match how people search in each language. Local search volume has **not** been checked, because no keyword tool was available. Check them in Search Console (Performance → filter by page) once the pages are indexed, and adjust after native review. The English page stays the `x-default` for each cluster.
+
+| URL | Language | Title phrase (brand removed) |
+| --- | --- | --- |
+| `/es/mass-unfollow-twitter` | Spanish | Dejar de seguir en masa en Twitter (X), gratis |
+| `/es/twitter-non-followers-checker` | Spanish | Dejar de seguir a quien no te sigue en Twitter (X) |
+| `/es/x-follower-tracker` | Spanish | Mira quién te dejó de seguir en Twitter (X) |
+| `/pt-br/mass-unfollow-twitter` | Portuguese (Brazil) | Unfollow em massa no Twitter (X), grátis |
+| `/pt-br/twitter-non-followers-checker` | Portuguese (Brazil) | Deixe de seguir quem não segue você no Twitter (X) |
+| `/pt-br/x-follower-tracker` | Portuguese (Brazil) | Veja quem deixou de seguir você no Twitter (X) |
+| `/hi/mass-unfollow-twitter` | Hindi | Twitter (X) पर मास अनफ़ॉलो: मुफ़्त बल्क अनफ़ॉलो |
+| `/hi/twitter-non-followers-checker` | Hindi | Twitter (X) पर नॉन-फ़ॉलोअर्स अनफ़ॉलो: मुफ़्त चेकर |
+| `/hi/x-follower-tracker` | Hindi | Twitter (X) पर देखें किसने आपको अनफ़ॉलो किया |
+| `/id/mass-unfollow-twitter` | Indonesian | Unfollow Massal di Twitter (X), Gratis |
+| `/id/twitter-non-followers-checker` | Indonesian | Unfollow yang Tidak Mengikuti Balik di Twitter (X) |
+| `/id/x-follower-tracker` | Indonesian | Lihat Siapa yang Unfollow Anda di Twitter (X) |
+| `/tr/mass-unfollow-twitter` | Turkish | Twitter (X) Toplu Takipten Çıkma – Ücretsiz |
+| `/tr/twitter-non-followers-checker` | Turkish | Twitter (X) Takip Etmeyenleri Ücretsiz Takipten Çık |
+| `/tr/x-follower-tracker` | Turkish | Twitter (X) Hesabını Takipten Çıkanları Gör |
+| `/ar/mass-unfollow-twitter` | Arabic | إلغاء المتابعة الجماعي في Twitter (X) مجانًا |
+| `/ar/twitter-non-followers-checker` | Arabic | إلغاء متابعة من لا يتابعونك على Twitter (X) مجانًا |
+| `/ar/x-follower-tracker` | Arabic | اعرف من ألغى متابعتك على Twitter (X) |

@@ -141,3 +141,44 @@ Google reported “Your Google tag wasn’t detected” because the tag only loa
 - Consent-mode analytics: **27/27** (hero secondary CTA selector updated).
 - Horizontal overflow (20 routes × 6 widths): ✅.
 - Visual: homepage hero (1440 light, 390 dark), keyword section, `/mass-unfollow-twitter` and `/alternatives/circleboom` full pages.
+
+## Round 7: SEO/GEO pass (2026-12-02)
+
+Run on the final build of branch `seo-geo-2026-12`. The before numbers come from a production build of `main` (8c31358) on the same machine.
+
+- `npm run lint`: ✅ 0 problems.
+- `npm run build`: ✅ compiled; 96 static pages. New: `/changelog`, `/alternatives`, two articles and 18 localized tool pages, plus their share images.
+- `npm run seo:check`: ✅ 55 sitemap URLs, 55 internal link targets, 55 share images, hreflang on 55 pages, **0 failures**, 21 advisory length warnings. The same script against `main` reports 32 failures under the new rules:
+  - 2 pages with `aggregateRating`;
+  - 13 FAQ questions marked up twice;
+  - 16 missing robots groups;
+  - the `Host` line.
+- Final checks:
+  - ✅ no `aggregateRating` in source or output;
+  - ✅ each FAQ question marked up once;
+  - ✅ `robots.txt` has the `*` group plus 16 named groups, each with `Allow: /` and `Disallow: /api/`, plus the sitemap line and no `Host`;
+  - ✅ every new page returns 200 and is in the sitemap and `llms.txt`;
+  - ✅ no em dashes in new or changed copy;
+  - ✅ no "54 ratings" left, and 7.3.7 appears only as a changelog entry.
+- Accessibility and functional checks (axe on 49 routes in both themes, including all 24 localized pages and the 404 page): **130/130**.
+- Horizontal overflow (`/`, 6 locale homes and 18 localized tool pages, at 6 widths): ✅ none.
+- Consent-mode analytics: **27/27**. Microsoft Clarity consent: **13/13**. AI referral detection (`ai_referral`): **11/11**.
+- Lighthouse 12.8.2 mobile, median of 3:
+
+  | Page | `main` | Branch |
+  | --- | --- | --- |
+  | `/` | 93 / 100 / 96 / 100 | 94 / 100 / 96 / 100 |
+  | `/mass-unfollow-twitter` | 94 / 100 / 96 / 100 | 94 / 100 / 96 / 100 |
+  | Mass-unfollow guide | 96 / 100 / 96 / 100 | 95 / 100 / 96 / 100 |
+  | Unfollow-limit article | | 94 / 100 / 96 / 100 |
+  | `/alternatives` | | 96 / 100 / 96 / 100 |
+
+  - LCP is 2.9 to 3.2 s in the simulation on both builds (0.2 to 0.3 s unthrottled), and CLS is 0.
+  - Best Practices 96 comes from the sandbox blocking Google Tag Manager and Clarity, on both builds.
+  - Inline CSS was tried for LCP and reverted: it cost 2 to 4 Performance points.
+- Visual check: full-page screenshots of `/`, `/mass-unfollow-twitter`, the unfollow-limit article, `/alternatives` and `/ar/x-follower-tracker` at 412 and 1280 px. With inline CSS they were pixel-identical, except `/mass-unfollow-twitter`, whose copy changed between the two captures.
+
+### Not executed
+
+- The vendor, X help-center and Chrome Web Store pages could not be opened (the network policy allows only the npm registry), so third-party facts were not re-checked. See `SEO/2026-12-seo-geo-implementation.md`.
+- Rich Results Test, Search Console and PageSpeed Insights on the live site need the deployed preview and a Google account.

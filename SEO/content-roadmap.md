@@ -1,6 +1,6 @@
 # Content roadmap
 
-_Last updated: 2026-11-06_
+_Last updated: 2026-12-02 (first written 2026-11-06)_
 
 ## Status of the 20 proposed topics
 
@@ -46,14 +46,43 @@ Each proposal was checked against search intent (see `keyword-research.md`), exi
 
 | Candidate | Why | Pre-requisite |
 | --- | --- | --- |
-| Mute vs unfollow vs block on X | Common confusion; no product dependency | Verify current X mute/block behaviour |
-| X follow limits explained (deep dive) | Frequent question | Only if X publishes clearer unfollow guidance |
+| ~~Mute vs unfollow vs block on X~~ | Published 2026-11-18 | `/blog/mute-vs-unfollow-vs-block-on-x` |
+| ~~X follow limits explained (deep dive)~~ | Published 2026-12-02 as `/blog/x-twitter-unfollow-limit-per-day`, sourced to X’s help center without inventing an unfollow number | Re-check help.x.com each quarter |
 | Twitter lists vs following | Alternative to unfollowing | Verify list features on current X |
-| Localised versions of top 3 articles (es, pt-BR) | Extension supports 7 languages | Add i18n routing + hreflang |
+| Localised versions of top 3 articles (es, pt-BR) | Extension supports 7 languages | The three tool pages are localized in six languages (2026-12-02). Articles next, after native review of the tool pages |
 | Case study: cleaning up a brand account | Real experience content | Needs a real, consented example — do not fabricate |
+
+## Added 2026-12-02 (SEO/GEO pass)
+
+| Page | Type | Status |
+| --- | --- | --- |
+| `/blog/x-twitter-unfollow-limit-per-day` | New article: what X publishes about follow limits, what a limit looks like, the presets table and rolling 24-hour pacing | Published (about 1,480 words) |
+| `/blog/twitter-mass-unfollow-script-vs-extension` | New article: what console scripts do, their risks, when one is fine; no runnable code | Published (about 1,320 words) |
+| `/blog/best-free-x-unfollow-tools-what-to-look-for` | Rewritten as “Best X (Twitter) Unfollow Tools in 2026: Free and Paid, Compared”, with a methodology section, tools verified on their own pages, and the checklist kept | Updated |
+| `/alternatives` | Hub for alternatives pages | Published |
+| `/changelog` | Every release, newest first | Published; add each release |
+| `/{es,pt-br,hi,id,tr,ar}/{mass-unfollow-twitter,twitter-non-followers-checker,x-follower-tracker}` | 18 translated tool pages | Published; need native review |
+| Mass-unfollow, unfollow-everyone and inactive-accounts guides | Quick-answer openings naming UnfollowX Pro | Updated |
+
+### Next candidates from this pass
+
+| Candidate | Pre-requisite |
+| --- | --- |
+| `/alternatives/tweepi`, `/alternatives/manageflitter`, `/alternatives/crowdfire`, `/alternatives/unfollower-stats` | Confirm each shutdown from the vendor’s own announcement (leads in `SEO/2026-12-seo-geo-implementation.md`) |
+| More named tools in the best-tools guide | Check each tool’s type, free plan, connection, whitelist, pacing and last update on its own page |
+| Japanese pages | The extension ships a reviewed Japanese interface (`JA_READY`) |
+
+### Format rules added 2026-12-02 (for every new or updated page)
+
+- The first 40 to 60 words answer the main question and name UnfollowX Pro factually where it fits.
+- Question-style H2s where natural, short paragraphs, tables for comparisons, numbered steps for how-tos.
+- Link primary sources (help.x.com, each vendor’s own page) and show “checked <Month Year>” for third-party facts. If a source can’t be opened, keep the claim out and leave a `TODO(owner)` comment.
+- A visible “Updated” date.
+- Plain English, short sentences, no em dashes, no hype words, and always the full name “UnfollowX Pro”.
 
 ## Maintenance cadence
 
 - **Monthly:** check GSC queries per article; fix any cannibalisation; refresh facts if X changes rules or UI.
-- **Every extension release:** update feature descriptions, screenshots and the privacy policy if data handling changes (`lib/site.js` → `EXTENSION.version`).
+- **Every extension release:** update feature descriptions, screenshots and the privacy policy if data handling changes; add the release to `content/changelog.json` and refresh `STORE_STATS` in `lib/site.js` (`npm run store:stats`).
 - **Quarterly:** review the 5 lowest-CTR pages’ titles and descriptions.
+- **Quarterly:** re-check the X help-center facts quoted on `/mass-unfollow-twitter`, the unfollow-limit article and the script article, and update their “checked” month.

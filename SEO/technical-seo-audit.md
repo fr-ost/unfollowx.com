@@ -112,3 +112,44 @@ Finding: no www.unfollowx.com pages were in search results two weeks after launc
 | Content | New article “Mute vs Unfollow vs Block on X”. |
 
 Result: `seo:check` passes on 29 sitemap URLs, 7 hreflang pages, 24 OG images (one advisory: the Spanish store title is 74 characters).
+
+## 6. Update, 2026-12-02 (SEO/GEO pass)
+
+Full details, task by task: `SEO/2026-12-seo-geo-implementation.md`.
+
+| Area | Change |
+| --- | --- |
+| Structured data | **No `aggregateRating` or review markup anywhere.** The store rating is shown on the page only, linked to the store, because Google's review snippet rules forbid ratings collected on other sites. The homepage no longer repeats `/faq`'s `FAQPage`: each question is marked up once. Unique Labs is a real Organization node (`#publisher`), with Organization `parentOrganization`, `contactPoint` (`/faq#support`) and `sameAs`, and Person `worksFor`. SoftwareApplication adds `softwareRequirements`, `releaseNotes` (`/changelog`), `dateModified`, former names in `alternateName` and `video` once the video exists. New types: ItemList (best-tools guide, `/alternatives`), CollectionPage (`/alternatives`), WebPage with `dateModified` (`/changelog`), and VideoObject with Clip chapters (hidden until `YOUTUBE_VIDEO` is filled). |
+| Store facts | One source: `STORE_STATS` in `lib/site.js` (4.9 from 65 ratings, 1,000 users, v7.3.9, checked 2026-12-02). `npm run store:stats` refreshes it. |
+| robots.txt | A `*` group plus 16 named groups for search and AI crawlers, each with `Allow: /` and `Disallow: /api/`. A named group replaces `*` for that bot, so each one repeats the rule. The non-standard `Host` line is gone. |
+| Machine-readable facts | `/about#official-facts` and `/llms.txt` share one product description, an "Official facts" table and a note separating UnfollowX Pro from unrelated "UnfollowX" projects. |
+| International | 18 localized tool pages (`/{es,pt-br,hi,id,tr,ar}/{mass-unfollow-twitter,twitter-non-followers-checker,x-follower-tracker}`). Each page cluster has reciprocal hreflang plus `x-default` on the page and in the sitemap. The header and footer are translated on locale pages. There are 24 localized share images, rendered in Chromium because Satori can't shape Devanagari or Arabic. |
+| Discovery | IndexNow runs from GitHub Actions after each successful production deploy. New URLs: `/changelog`, `/alternatives`, two articles and the 18 localized pages (55 sitemap URLs in all). |
+
+New `seo:check` rules:
+
+- any rating or review markup;
+- an FAQ question marked up on two URLs;
+- the robots groups and the `Host` line;
+- the store-facts age (over 30 days) and the changelog version match;
+- VideoObject and Clip shapes;
+- fewer than 3 inbound links to a sitemap page;
+- a page's own share image missing from `<path>/opengraph-image`;
+- hreflang clusters that differ between the page and the sitemap.
+
+On `main` the new rules report 32 failures. On this branch: 55 URLs, 0 failures and 21 advisory warnings, all for title or description length.
+
+### Lighthouse, 2026-12-02 (mobile, median of 3, same machine)
+
+| Page | `main` Perf / A11y / BP / SEO, LCP, TBT | Branch Perf / A11y / BP / SEO, LCP, TBT |
+| --- | --- | --- |
+| `/` | 93 / 100 / 96 / 100, 3.2 s, 88 ms | 94 / 100 / 96 / 100, 3.0 s, 53 ms |
+| `/mass-unfollow-twitter` | 94 / 100 / 96 / 100, 3.1 s, 47 ms | 94 / 100 / 96 / 100, 3.1 s, 45 ms |
+| `/blog/how-to-mass-unfollow-accounts-on-x` | 96 / 100 / 96 / 100, 2.9 s, 47 ms | 95 / 100 / 96 / 100, 2.9 s, 79 ms |
+| `/blog/x-twitter-unfollow-limit-per-day` (new) | | 94 / 100 / 96 / 100, 2.9 s, 122 ms |
+| `/alternatives` (new) | | 96 / 100 / 96 / 100, 2.9 s, 42 ms |
+
+- **Best Practices 96:** the build sandbox blocks `googletagmanager.com` and `clarity.ms`, and the resulting console errors cost 4 points on both builds. Those hosts load on the live site.
+- **Accessibility:** two issues were fixed in this pass. The logo alt text repeated the brand name next to it, and the breadcrumb links were too close to the language pills.
+- **LCP:** still about 3 s in the simulation, while the observed, unthrottled LCP is 0.2 to 0.3 s.
+- **Inline CSS was tested and rejected:** LCP didn't change, TBT rose by 100 to 145 ms and Performance fell by 2 to 4 points, because Next.js inlines the CSS twice.
