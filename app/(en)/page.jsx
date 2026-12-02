@@ -10,6 +10,7 @@ import InstallLink from '@/components/InstallLink';
 import JsonLd from '@/components/JsonLd';
 import Screenshot from '@/components/Screenshot';
 import SupportBox from '@/components/SupportBox';
+import VideoEmbed from '@/components/VideoEmbed';
 import { features } from '@/lib/features';
 import { homeFaqs } from '@/lib/faq';
 import { getArticle } from '@/lib/blog';
@@ -311,6 +312,7 @@ export default function HomePage() {
               <Link className="text-link" href="/setup" data-cta="Read the setup guide" data-cta-location="how_it_works">Read the full setup guide <Icon name="arrowRight" className="arrow" size={15} /></Link>
             </div>
           </div>
+          <VideoEmbed location="home_how" intro="Prefer to watch? The whole flow, from first scan to a paced bulk unfollow, in 3 minutes 57 seconds." />
         </div>
       </section>
 

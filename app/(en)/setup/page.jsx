@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import '@/app/styles/pages.css';
 import Breadcrumbs from '@/components/Breadcrumbs';
+import VideoEmbed from '@/components/VideoEmbed';
 import CtaBand from '@/components/CtaBand';
 import FaqAccordion from '@/components/FaqAccordion';
 import Icon from '@/components/Icon';
@@ -97,6 +98,10 @@ export default function SetupPage() {
           <p className="hero-note"><span><Icon name="check" />Free forever</span><span><Icon name="check" />No sign-up</span><span><Icon name="check" />No X password</span></p>
         </div>
       </section>
+
+      <div className="container">
+        <VideoEmbed location="setup" intro="Watch the setup and a first run (3:57), or follow the steps below." />
+      </div>
 
       <section className="container">
         <div className="setup-layout">

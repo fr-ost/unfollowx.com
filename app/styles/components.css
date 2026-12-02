@@ -510,3 +510,23 @@
 /* Hub pages: keyword H1 with the original line kept as a display sub-heading */
 .page-hero h1.hub-h1 { max-width: 22ch; }
 .page-subhead { margin-top: var(--space-4); font-family: var(--font-display); font-size: var(--text-2xl); font-weight: 680; letter-spacing: var(--tracking-tight); line-height: var(--leading-snug); color: var(--text); max-width: 30ch; }
+
+/* ---------- Video facade (components/VideoEmbed.jsx) ---------- */
+.video-section { margin-top: var(--space-12); }
+.video-section h2 { font-size: var(--text-2xl); }
+.video-intro { margin-top: var(--space-3); color: var(--text-2); }
+.video-embed { margin-top: var(--space-5); display: grid; gap: var(--space-4); }
+.video-frame { position: relative; aspect-ratio: 16 / 9; border-radius: var(--radius-lg); overflow: hidden; background: #0b0d14; border: 1px solid var(--border); box-shadow: var(--shadow-sm); }
+.video-frame iframe, .video-facade { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.video-facade { padding: 0; cursor: pointer; background: #0b0d14; display: block; }
+.video-facade img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.video-play { position: absolute; left: 50%; top: 50%; width: 72px; height: 72px; margin: -36px 0 0 -36px; border-radius: 50%; display: grid; place-items: center; background: rgba(255, 255, 255, .94); color: #e5484d; box-shadow: 0 10px 30px rgba(0, 0, 0, .35); transition: transform var(--dur-2) var(--ease-out); }
+.video-play svg { width: 30px; height: 30px; margin-left: 4px; fill: currentColor; }
+.video-facade:hover .video-play, .video-facade:focus-visible .video-play { transform: scale(1.06); }
+.video-facade:focus-visible { outline: 3px solid var(--accent); outline-offset: -3px; }
+.video-badge { position: absolute; right: 12px; bottom: 12px; padding: 3px 8px; border-radius: 6px; background: rgba(0, 0, 0, .78); color: #fff; font-size: .8125rem; font-weight: 650; font-variant-numeric: tabular-nums; }
+.video-chapters-title { font-weight: 700; font-size: var(--text-sm); color: var(--text); }
+.video-chapters ol { list-style: none; margin: var(--space-2) 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 4px 18px; }
+.video-chapters button { display: flex; gap: 10px; width: 100%; padding: 6px 0; border: 0; background: none; text-align: left; color: var(--text-2); font-size: var(--text-sm); cursor: pointer; }
+.video-chapters button:hover span { color: var(--text); text-decoration: underline; text-underline-offset: 3px; }
+.video-chapters time { flex: none; min-width: 2.6em; color: var(--accent-text); font-weight: 650; font-variant-numeric: tabular-nums; }

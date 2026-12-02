@@ -9,6 +9,7 @@ import InstallLink from '@/components/InstallLink';
 import JsonLd from '@/components/JsonLd';
 import Screenshot from '@/components/Screenshot';
 import StoreRating from '@/components/StoreRating';
+import VideoEmbed from '@/components/VideoEmbed';
 import { TrackEvent } from '@/components/Analytics';
 import { getArticle } from '@/lib/blog';
 import { faqPageSchema } from '@/lib/faq';
@@ -140,6 +141,7 @@ export default function MassUnfollowTwitterPage() {
           ))}
         </ol>
         <p className="lp-note">Prefer a full walkthrough with every button and setting? Read the step-by-step <Link href="/setup">UnfollowX Pro setup guide</Link>.</p>
+        <VideoEmbed location="mass_steps" intro="Watch a full scan and a paced bulk unfollow run (3:57)." />
       </section>
 
       <section className="container lp-section" aria-labelledby="filters">

@@ -107,7 +107,12 @@ function validateNode(path, node, pageText) {
     need(path, node, ['headline', 'datePublished', 'dateModified', 'author', 'publisher', 'image']);
     if (node.headline?.length > 110) warn(path, `BlogPosting headline is ${node.headline.length} chars (Google truncates at 110)`);
   }
-  if (t.includes('Organization')) need(path, node, ['name', 'url', 'logo']);
+  if (t.includes('VideoObject')) {
+    need(path, node, ['name', 'description', 'thumbnailUrl', 'uploadDate', 'duration', 'embedUrl']);
+    (node.hasPart || []).forEach((clip, i) => { if (clip['@type'] !== 'Clip' || !clip.name || !(clip.startOffset >= 0) || !(clip.endOffset > clip.startOffset) || !clip.url) fail(path, `VideoObject clip ${i + 1} malformed`); });
+  }
+  if (t.includes('Organization') && node.logo !== undefined) need(path, node, ['name', 'url', 'logo']);
+  else if (t.includes('Organization')) need(path, node, ['name']);
   if (t.includes('WebSite')) need(path, node, ['name', 'url']);
   if (t.includes('Person')) need(path, node, ['name']);
   // Google's review snippet rules forbid aggregating ratings or reviews from

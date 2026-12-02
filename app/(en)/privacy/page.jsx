@@ -4,6 +4,7 @@ import Breadcrumbs from '@/components/Breadcrumbs';
 import Icon from '@/components/Icon';
 import { ConsentSettingsButton } from '@/components/Analytics';
 import { buildMetadata } from '@/lib/seo';
+import { hasVideo } from '@/lib/video';
 import { CONTACT_EMAIL, DEVELOPER, EXTENSION, PUBLISHER, TELEGRAM_URL } from '@/lib/site';
 
 export const metadata = buildMetadata({
@@ -147,6 +148,12 @@ export default function PrivacyPage() {
             <li><strong>If you decline</strong>, or your browser sends a <strong>Global Privacy Control</strong> signal and you haven’t chosen otherwise: Clarity is <strong>not loaded</strong>. Declining after accepting withdraws consent and asks Clarity to erase its cookies.</li>
           </ul>
           <p>Loading Clarity means your browser connects to Microsoft’s servers (clarity.ms), which receive your IP address as part of the request. Website usage data is captured using first- and third-party cookies (only after you accept) and similar technologies. Microsoft processes this data as described in the <a href="https://privacy.microsoft.com/privacystatement" target="_blank" rel="noopener">Microsoft Privacy Statement</a> and keeps it for the periods described in <a href="https://learn.microsoft.com/clarity/faq" target="_blank" rel="noopener">Clarity’s documentation</a>.</p>
+          {hasVideo() ? (
+            <>
+              <h3 id="youtube">Embedded YouTube video</h3>
+              <p>Some pages show our product video from YouTube. Until you press play, the page only loads a preview image from YouTube’s image server (i.ytimg.com), which receives your IP address like any web request. Pressing play loads YouTube’s player from youtube-nocookie.com, YouTube’s privacy-enhanced mode; YouTube then processes data as described in the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>.</p>
+            </>
+          ) : null}
           <h3>Small preferences stored in your browser</h3>
           <p>The site stores your theme choice (<code>unfollowx-theme</code>) and your analytics choice (<code>unfollowx-analytics-consent</code>) in your browser’s local storage. They never leave your device.</p>
           <p>Links to the Chrome Web Store, X, Telegram and other services take you to sites with their own privacy practices.</p>
