@@ -3,7 +3,7 @@
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { useEffect, useState } from 'react';
-import { canTrack, getConsent, hasStoredChoice, MANUAL_PAGE_VIEWS, onConsentChange, pagePath, sendPageView, setConsent, track } from '@/lib/analytics';
+import { canTrack, getConsent, hasStoredChoice, MANUAL_PAGE_VIEWS, onConsentChange, pagePath, sendPageView, setConsent, track, trackAiReferral } from '@/lib/analytics';
 
 const STORE_HOST = 'chromewebstore.google.com';
 
@@ -64,6 +64,8 @@ export default function Analytics() {
     // eslint-disable-next-line react-hooks/set-state-in-effect
     setShowBanner(!hasStoredChoice() && getConsent() === 'unknown');
     const openSettings = () => setShowBanner(true);
+    // First page view of a session: count visits referred by AI assistants.
+    trackAiReferral();
     window.addEventListener('ux:consent-settings', openSettings);
     document.addEventListener('click', handleClick, { capture: true });
     return () => {

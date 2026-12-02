@@ -81,6 +81,7 @@ Lowercase snake_case, consistent parameter names. Each event is pushed once to t
 | `navigation_click` | `navigation_item`, `navigation_location` (`header`, `mobile_menu`, `footer`) | Header, mobile menu and footer navigation links | Delegated (`data-nav`) |
 | `theme_change` | `selected_theme` (`light` / `dark`) | Theme toggle | `components/SiteHeader.jsx` |
 | `outbound_link_click` | `link_url` (origin + path, no query), `link_text`, `page_path` | External http(s) links other than the store (`mailto:` is never tracked) | Delegated |
+| `ai_referral` | `ai_source` (the assistant's hostname only, e.g. `chatgpt.com`), `page_path` | First page view of a browser session whose `document.referrer` or `utm_source` belongs to an AI assistant: chatgpt.com, chat.openai.com, perplexity.ai, gemini.google.com, copilot.microsoft.com, claude.ai, grok.com, meta.ai, chat.deepseek.com (`AI_REFERRERS` in `lib/analytics-config.js`). Sent at most once per session (sessionStorage), same consent rules as every event | `trackAiReferral()` in `lib/analytics.js`, called from `components/Analytics.jsx` |
 | `demo_interaction` | `interaction_type`, `demo_section` | Homepage demo: `view_switch`, `filter_change`, `search`, `select_account`, `select_all`, `whitelist_toggle`, `simulate_scan`, `simulate_unfollow`, `simulate_follow_back`, `reset` — **each type at most once per page view** | `components/ProductDemo.jsx` |
 
 `button_location` values: `hero`, `header_nav`, `mobile_menu`, `how_it_works`, `final_cta`, `footer`, `footer_links`, `features_hero`, `features_cta`, `setup_hero`, `setup_step`, `setup_cta`, `checker_hero`, `checker_cta`, `tracker_hero`, `tracker_cta`, `guides_cta`, `faq_cta`, `blog_inline`, `blog_sidebar`, `blog_footer_cta`, `blog_index_cta`.
@@ -89,10 +90,24 @@ Lowercase snake_case, consistent parameter names. Each event is pushed once to t
 
 X usernames, passwords, account lists, follower data, emails, tokens, anything typed in the demo search box, or query strings of outbound links. `track()` trims every string parameter (100 characters; 300 for URLs).
 
+## AI assistant traffic (added 2026-12-02)
+
+Visits from AI assistants show up two ways:
+
+1. **The `ai_referral` event** (above). It reaches GA4 through GTM, so the container needs the updated file: **GTM → Admin → Import container → `docs/gtm/unfollowx-ga4-container.json` → Existing workspace → Merge (Overwrite conflicting tags, triggers and variables) → Submit / Publish**. The update adds `ai_referral` to the trigger regex, a `DLV - ai_source` data layer variable and an `ai_source` parameter on the GA4 event tag. Then register **`ai_source`** as an event-scoped custom dimension (Admin → Custom definitions) to break the event down by assistant.
+2. **A custom channel group**, so AI visits stop hiding inside "Referral" in acquisition reports. GA4 Admin → **Data display → Channel groups → Create new channel group** (copy of the default), name it `UnfollowX channels`, then **Add new channel**:
+   - Name: `AI assistants`
+   - Condition: **Session source** · *matches regex* ·
+     `chatgpt\.com|chat\.openai\.com|perplexity\.ai|gemini\.google\.com|copilot\.microsoft\.com|claude\.ai|grok\.com|meta\.ai|chat\.deepseek\.com`
+   - **Reorder** so `AI assistants` sits **above Referral** (GA4 assigns a session to the first channel whose rule matches), then Save.
+   - Use it in Reports → Acquisition → Traffic acquisition by switching the primary dimension to the new channel group. It also applies to past data.
+
+Keep the regex, `AI_REFERRERS` and this list in sync when a new assistant appears.
+
 ## Conversion reporting
 
 1. **GA4 Admin → Events** → toggle **Mark as key event** on `chrome_install_click` (appears after the first event is received).
-2. **Custom dimensions** (Admin → Custom definitions, event scope): `button_location`, `cta_location`, `article_category`, `feature_name`, `navigation_location`, `interaction_type`.
+2. **Custom dimensions** (Admin → Custom definitions, event scope): `button_location`, `cta_location`, `article_category`, `feature_name`, `navigation_location`, `interaction_type`, `ai_source`.
 3. Useful explorations:
    - **CTA engagement:** Free-form, rows `button_location`, metric event count of `chrome_install_click`.
    - **Organic landing pages:** Reports → Engagement → Landing page, filter *Session default channel group = Organic Search*; add key event rate for `chrome_install_click`.

@@ -369,6 +369,21 @@
                     "value": "{{DLV - demo_section}}"
                   }
                 ]
+              },
+              {
+                "type": "MAP",
+                "map": [
+                  {
+                    "type": "TEMPLATE",
+                    "key": "parameter",
+                    "value": "ai_source"
+                  },
+                  {
+                    "type": "TEMPLATE",
+                    "key": "parameterValue",
+                    "value": "{{DLV - ai_source}}"
+                  }
+                ]
               }
             ]
           }
@@ -401,7 +416,7 @@
               {
                 "type": "TEMPLATE",
                 "key": "arg1",
-                "value": "^(chrome_install_click|cta_click|blog_article_view|feature_page_view|faq_expand|navigation_click|theme_change|outbound_link_click|demo_interaction)$"
+                "value": "^(chrome_install_click|cta_click|blog_article_view|feature_page_view|faq_expand|navigation_click|theme_change|outbound_link_click|demo_interaction|ai_referral)$"
               }
             ]
           }
@@ -838,6 +853,30 @@
             "type": "TEMPLATE",
             "key": "name",
             "value": "demo_section"
+          }
+        ]
+      },
+      {
+        "accountId": "0",
+        "containerId": "0",
+        "variableId": "118",
+        "name": "DLV - ai_source",
+        "type": "v",
+        "parameter": [
+          {
+            "type": "INTEGER",
+            "key": "dataLayerVersion",
+            "value": "2"
+          },
+          {
+            "type": "BOOLEAN",
+            "key": "setDefaultValue",
+            "value": "false"
+          },
+          {
+            "type": "TEMPLATE",
+            "key": "name",
+            "value": "ai_source"
           }
         ]
       }
