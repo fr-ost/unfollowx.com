@@ -9,6 +9,7 @@ import Analytics from '@/components/Analytics';
 import JsonLd from '@/components/JsonLd';
 import { authorSchema, organizationSchema, publisherSchema, websiteSchema } from '@/lib/seo';
 import { clarityHeadScript, googleTagHeadScript } from '@/lib/analytics-config';
+import { getFrame, hasToolPages } from '@/lib/tool-pages';
 import { SITE_NAME, SITE_URL } from '@/lib/site';
 
 const inter = localFont({
@@ -70,7 +71,11 @@ const siteGraph = {
   '@graph': [organizationSchema, publisherSchema, websiteSchema, authorSchema].map(({ '@context': _, ...node }) => node)
 };
 
-export default function RootDocument({ lang = 'en', dir = 'ltr', children }) {
+// locale: the locale slug (es, pt-br…) on localized pages; the header, footer
+// and skip link then use that language's labels (content/tool-pages/<locale>/_frame.json).
+export default function RootDocument({ lang = 'en', dir = 'ltr', locale = null, children }) {
+  const labels = locale ? getFrame(locale) : null;
+  const localTools = locale ? hasToolPages(locale) : false;
   return (
     <html lang={lang} dir={dir} data-theme="light" data-scroll-behavior="smooth" className={`${inter.variable} ${bricolage.variable}`} suppressHydrationWarning>
       <head>
@@ -81,11 +86,11 @@ export default function RootDocument({ lang = 'en', dir = 'ltr', children }) {
         <script dangerouslySetInnerHTML={{ __html: clarityHeadScript() }} />
       </head>
       <body>
-        <a className="skip-link" href="#main">Skip to content</a>
+        <a className="skip-link" href="#main">{labels?.skip || 'Skip to content'}</a>
         <JsonLd data={siteGraph} />
-        <SiteHeader />
+        <SiteHeader locale={locale} labels={labels} localTools={localTools} />
         <main id="main" tabIndex={-1}>{children}</main>
-        <SiteFooter />
+        <SiteFooter locale={locale} labels={labels} localTools={localTools} />
         <RevealOnView />
         <Analytics />
       </body>

@@ -101,10 +101,10 @@ export default function Analytics() {
   );
 }
 
-export function ConsentSettingsButton({ className }) {
+export function ConsentSettingsButton({ className, label = 'Analytics settings' }) {
   return (
     <button type="button" className={className} onClick={() => window.dispatchEvent(new Event('ux:consent-settings'))}>
-      Analytics settings
+      {label}
     </button>
   );
 }

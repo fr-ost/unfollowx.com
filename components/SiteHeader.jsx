@@ -15,8 +15,28 @@ function applyTheme(next) {
   root.style.colorScheme = next;
 }
 
-export default function SiteHeader() {
+// locale/labels: on the localized pages (/es, /pt-br…) the header shows
+// translated labels (content/tool-pages/<locale>/_frame.json) and links to the
+// localized tool pages when they exist (localTools). English pages pass nothing.
+function localizedNav(locale, labels, localTools) {
+  const n = labels.nav;
+  const tool = (page) => (localTools ? `/${locale}/${page}` : `/${page}`);
+  return [
+    { label: n.features, href: '/features', match: (p) => p === '/features' },
+    { label: n.massUnfollow, href: tool('mass-unfollow-twitter'), match: (p) => p.endsWith('/mass-unfollow-twitter') },
+    { label: n.guides, href: '/guides', match: (p) => p === '/guides' || p === '/setup' },
+    { label: n.blog, href: '/blog', match: (p) => p.startsWith('/blog') },
+    { label: n.faq, href: '/faq', match: (p) => p === '/faq' },
+    { label: n.privacy, href: '/privacy', match: (p) => p === '/privacy' }
+  ];
+}
+
+export default function SiteHeader({ locale = null, labels = null, localTools = false }) {
   const pathname = usePathname() || '/';
+  const L = labels || {};
+  const items = locale && labels ? localizedNav(locale, labels, localTools) : NAV_ITEMS;
+  const setupItem = { label: L.nav?.setup || 'Setup guide', href: '/setup', match: (p) => p === '/setup' };
+  const isEnglishTarget = (href) => Boolean(locale) && !href.startsWith(`/${locale}`);
   const [open, setOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
   const headerRef = useRef(null);
@@ -126,6 +146,7 @@ export default function SiteHeader() {
       <Link
         key={item.href}
         href={item.href}
+        hrefLang={isEnglishTarget(item.href) ? 'en' : undefined}
         aria-current={active ? 'page' : undefined}
         data-nav={location}
         data-nav-item={item.label}
@@ -142,26 +163,26 @@ export default function SiteHeader() {
   return (
     <header ref={headerRef} className={`site-header${scrolled ? ' is-scrolled' : ''}${open ? ' menu-open' : ''}`}>
       <div className="container header-inner">
-        <Link className="brand" href="/" aria-label="UnfollowX Pro home" data-nav="header" data-nav-item="Home">
+        <Link className="brand" href={locale ? `/${locale}` : '/'} aria-label={L.homeAria || 'UnfollowX Pro home'} data-nav="header" data-nav-item="Home">
           <img src="/assets/logo.svg" alt="UnfollowX Pro" width="30" height="30" />
           <span>UnfollowX <span className="brand-pro">PRO</span></span>
         </Link>
 
-        <nav ref={navRef} className="primary-nav" aria-label="Main" onMouseLeave={() => movePill(null)} onBlur={(e) => { if (!e.currentTarget.contains(e.relatedTarget)) movePill(null); }}>
+        <nav ref={navRef} className="primary-nav" aria-label={L.navMain || 'Main'} onMouseLeave={() => movePill(null)} onBlur={(e) => { if (!e.currentTarget.contains(e.relatedTarget)) movePill(null); }}>
           <span className="nav-pill" aria-hidden="true" />
-          {NAV_ITEMS.map((item) => navLink(item, 'header'))}
+          {items.map((item) => navLink(item, 'header'))}
         </nav>
 
         <div className="header-actions">
-          <button type="button" className="theme-toggle" onClick={toggleTheme} aria-label="Toggle dark mode" title="Toggle light or dark theme">
+          <button type="button" className="theme-toggle" onClick={toggleTheme} aria-label={L.themeToggle || 'Toggle dark mode'} title={L.themeTitle || 'Toggle light or dark theme'}>
             <Icon name="moon" className="icon-moon" />
             <Icon name="sun" className="icon-sun" />
           </button>
           <a className="btn btn-primary btn-sm" href={STORE_URL} target="_blank" rel="noopener" data-install="" data-location="header_nav">
             <Icon name="install" />
-            <span className="header-cta-full">Add to Chrome — Free</span>
-            <span className="header-cta-short">Add to Chrome</span>
-            <span className="visually-hidden"> (opens the Chrome Web Store in a new tab)</span>
+            <span className="header-cta-full">{L.ctaFull || 'Add to Chrome — Free'}</span>
+            <span className="header-cta-short">{L.ctaShort || 'Add to Chrome'}</span>
+            <span className="visually-hidden"> {L.opensStore || '(opens the Chrome Web Store in a new tab)'}</span>
           </a>
           <button
             ref={toggleRef}
@@ -169,7 +190,7 @@ export default function SiteHeader() {
             className="menu-toggle"
             aria-expanded={open}
             aria-controls="mobile-menu"
-            aria-label={open ? 'Close menu' : 'Open menu'}
+            aria-label={open ? (L.menuClose || 'Close menu') : (L.menuOpen || 'Open menu')}
             onClick={() => setOpen((value) => !value)}
           >
             <span className="bars" aria-hidden="true"><i /><i /></span>
@@ -178,22 +199,22 @@ export default function SiteHeader() {
       </div>
 
       <div ref={menuRef} id="mobile-menu" className={`mobile-menu${open ? ' is-open' : ''}`} aria-hidden={!open} inert={!open}>
-        <nav aria-label="Mobile">
-          {NAV_ITEMS.map((item, index) => navLink(item, 'mobile_menu', index))}
-          {navLink({ label: 'Setup guide', href: '/setup', match: (p) => p === '/setup' }, 'mobile_menu', NAV_ITEMS.length)}
+        <nav aria-label={L.navMobile || 'Mobile'}>
+          {items.map((item, index) => navLink(item, 'mobile_menu', index))}
+          {navLink(setupItem, 'mobile_menu', items.length)}
         </nav>
         <div className="mobile-menu-foot">
           <a className="btn btn-primary btn-lg" href={STORE_URL} target="_blank" rel="noopener" data-install="" data-location="mobile_menu">
-            <Icon name="install" /> Add to Chrome — Free Forever
-            <span className="visually-hidden"> (opens the Chrome Web Store in a new tab)</span>
+            <Icon name="install" /> {L.mobileCta || 'Add to Chrome — Free Forever'}
+            <span className="visually-hidden"> {L.opensStore || '(opens the Chrome Web Store in a new tab)'}</span>
           </a>
           <button type="button" className="menu-theme" onClick={toggleTheme}>
             <Icon name="moon" className="icon-moon" />
             <Icon name="sun" className="icon-sun" />
-            <span className="label-light">Switch to dark theme</span>
-            <span className="label-dark">Switch to light theme</span>
+            <span className="label-light">{L.darkTheme || 'Switch to dark theme'}</span>
+            <span className="label-dark">{L.lightTheme || 'Switch to light theme'}</span>
           </button>
-          <p>Free forever · No subscription · No premium plan</p>
+          <p>{L.mobileNote || 'Free forever · No subscription · No premium plan'}</p>
         </div>
       </div>
 

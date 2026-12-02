@@ -15,5 +15,5 @@ export function generateStaticParams() {
 export default async function LocaleRootLayout({ children, params }) {
   const { lang } = await params;
   const locale = LOCALES.find((l) => l.slug === lang);
-  return <RootDocument lang={locale?.hreflang || 'en'} dir={locale?.dir || 'ltr'}>{children}</RootDocument>;
+  return <RootDocument lang={locale?.hreflang || 'en'} dir={locale?.dir || 'ltr'} locale={locale ? locale.slug : null}>{children}</RootDocument>;
 }

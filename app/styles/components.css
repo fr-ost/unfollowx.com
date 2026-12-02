@@ -540,3 +540,17 @@
 .review-meta { margin: 0; font-size: .8125rem; color: var(--text-3); }
 .review-more { margin-top: var(--space-5); }
 .review-more a { color: var(--accent-text); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+
+/* Nav labels never wrap (translated labels are longer than English); on the
+   localized pages the install button uses its short label until there's room. */
+.primary-nav a { white-space: nowrap; }
+.header-actions .btn { white-space: nowrap; }
+@media (max-width: 1279px) {
+  html:not([lang='en']) .header-cta-full { display: none; }
+  html:not([lang='en']) .header-cta-short { display: inline; }
+}
+/* Long translated install labels may wrap instead of widening the page. */
+.cta-row .btn-lg, .cta-band .btn-lg { white-space: normal; max-width: 100%; text-align: center; padding-block: 10px; }
+@media (max-width: 400px) {
+  html:not([lang='en']) .site-header .header-actions .btn { font-size: .8125rem; padding-inline: 12px; }
+}
