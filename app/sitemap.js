@@ -1,4 +1,5 @@
 import { getArticles } from '@/lib/blog';
+import { latestRelease } from '@/lib/changelog';
 import { LANGUAGE_ALTERNATES, LOCALES } from '@/lib/i18n';
 import { SITE_URL } from '@/lib/site';
 
@@ -22,7 +23,8 @@ const pages = [
   { path: '/blog', priority: 0.7, changeFrequency: 'weekly' },
   { path: '/faq', priority: 0.7, changeFrequency: 'monthly', updated: SEO_UPDATED },
   { path: '/alternatives/circleboom', priority: 0.6, changeFrequency: 'monthly', updated: SEO_UPDATED, images: [shot('unfollowx-pro-dashboard-following-review'), shot('unfollowx-pro-settings-speed-presets')] },
-  { path: '/about', priority: 0.4, changeFrequency: 'yearly', updated: SEO_UPDATED },
+  { path: '/about', priority: 0.4, changeFrequency: 'yearly', updated: new Date('2026-12-02T00:00:00.000Z') },
+  { path: '/changelog', priority: 0.5, changeFrequency: 'weekly', updated: new Date(`${latestRelease.date}T00:00:00.000Z`) },
   { path: '/privacy', priority: 0.4, changeFrequency: 'yearly' }
 ];
 

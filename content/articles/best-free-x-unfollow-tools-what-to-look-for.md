@@ -82,7 +82,7 @@ Read the privacy policy and the Chrome Web Store’s privacy section. Useful que
 
 ## 7. Is it maintained?
 
-X changes its website regularly, and unmaintained tools break. Check the listing’s last-updated date, the changelog if there is one, and whether recent reviews describe it working on X’s current site.
+X changes its website regularly, and unmaintained tools break. Check the listing’s last-updated date, the changelog if there is one, and whether recent reviews describe it working on X’s current site. UnfollowX Pro lists every release in its [public changelog](/changelog).
 
 ## A one-page checklist
 

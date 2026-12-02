@@ -1,0 +1,17 @@
+{
+  "_note": "UnfollowX Pro release history, newest first. Dates are the release commits in the extension repository (the Chrome Web Store may publish a day or two later). User-facing summaries only: no analytics, telemetry or internal details. 7.0.1 is omitted (no user-facing change). 7.2.0 is omitted until the owner confirms it should be listed. When a version ships: add it at the top and update STORE_STATS in lib/site.js (npm run store:stats).",
+  "releases": [
+    { "version": "7.3.9", "date": "2026-11-27", "title": "Import your whitelist", "summary": "Import a whitelist from a CSV, a text file or a pasted list of @handles, with a preview before anything changes. Better reading of pasted lists and of semicolon or tab separated files." },
+    { "version": "7.3.8", "date": "2026-11-27", "title": "Optional prompt to follow the developer", "summary": "Optional prompt to follow the developer on X. Nothing happens unless you choose it." },
+    { "version": "7.3.7", "date": "2026-11-09", "title": "Unticked means unticked", "summary": "Fix: accounts you unticked can no longer be unfollowed by mistake. \"Select all\" on a partial selection now clears it." },
+    { "version": "7.3.6", "date": "2026-11-07", "title": "What's new stays closed", "summary": "The What's new page no longer opens by itself after updates. It is now an opt-in setting." },
+    { "version": "7.3.5", "date": "2026-11-06", "title": "A fresh new look", "summary": "Refreshed design in light and dark mode, run-status fixes, and optional anonymous usage statistics you can turn off." },
+    { "version": "7.3.4", "date": "2026-11-03", "title": "New name: UnfollowX Pro", "summary": "New name: UnfollowX Pro. Same extension, data and settings." },
+    { "version": "7.3.3", "date": "2026-11-03", "title": "Works with X's new layout", "summary": "Works with X's new web layout. New What's new page." },
+    { "version": "7.3.2", "date": "2026-10-29", "title": "Who unfollowed you, follow back and 7 languages", "summary": "See who unfollowed you, follow back, Follow again from History, and an interface in 7 languages." },
+    { "version": "7.3.1", "date": "2026-10-26", "title": "Review request", "summary": "A short review request after a successful run, shown at most 3 times." },
+    { "version": "7.3.0", "date": "2026-10-10", "title": "One Following page", "summary": "Not blue and Inactive became tabs on one Following page. Simpler navigation." },
+    { "version": "7.1.0", "date": "2026-10-09", "title": "Blue check and inactive filters", "summary": "New filters: accounts without a blue check, and inactive accounts (30 days to 1 year)." },
+    { "version": "7.0.0", "date": "2026-10-02", "title": "Rebuilt engine, new interface", "summary": "Engine rebuilt for X's 2026 changes, with a new interface." }
+  ]
+}

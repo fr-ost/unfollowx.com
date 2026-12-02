@@ -1,4 +1,5 @@
 import { getArticles } from '@/lib/blog';
+import { latestRelease } from '@/lib/changelog';
 import { features } from '@/lib/features';
 import { LOCALES } from '@/lib/i18n';
 import { DEVELOPER, PRODUCT_DESCRIPTION, PUBLISHER, SITE_URL, STORE_STATS, STORE_URL } from '@/lib/site';
@@ -32,7 +33,8 @@ ${officialFacts().map((f) => `- ${f.label}: ${f.value}${f.href && f.href !== f.v
 - [See who unfollowed you on Twitter (X)](${SITE_URL}/x-follower-tracker): follower tracker
 - [Circleboom alternative](${SITE_URL}/alternatives/circleboom): factual comparison for unfollowing
 - [Features](${SITE_URL}/features): every feature, each linked to a guide
-- [About](${SITE_URL}/about): who makes UnfollowX Pro
+- [About](${SITE_URL}/about): who makes UnfollowX Pro, official facts
+- [Changelog](${SITE_URL}/changelog): every release, newest first (latest: ${latestRelease.version}, ${latestRelease.date})
 - [Setup guide](${SITE_URL}/setup)
 - [How-to guides](${SITE_URL}/guides)
 - [FAQ](${SITE_URL}/faq)

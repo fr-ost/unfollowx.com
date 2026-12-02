@@ -281,6 +281,9 @@ for (const [from, to] of redirects) {
   if (![301, 308].includes(status) || !location.endsWith(to)) fail(from, `expected permanent redirect to ${to}, got ${status} ${location}`);
 }
 
+const storeVersion = readFileSync(new URL('../lib/site.js', import.meta.url), 'utf8').match(/STORE_STATS = \{[^\n]*version: '([\d.]+)'/)?.[1];
+const latestLogged = JSON.parse(readFileSync(new URL('../content/changelog.json', import.meta.url), 'utf8')).releases?.[0]?.version;
+if (storeVersion && latestLogged && storeVersion !== latestLogged) warn('content/changelog.json', `latest release ${latestLogged} differs from STORE_STATS.version ${storeVersion}`);
 if (!storeCheckedAt) warn('lib/site.js', 'STORE_STATS.checkedAt not found');
 else {
   const age = Math.floor((Date.now() - Date.parse(`${storeCheckedAt}T00:00:00Z`)) / 86400000);

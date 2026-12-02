@@ -22,6 +22,7 @@ const columns = [
       ['Features', '/features'],
       ['How it works', '/#how-it-works'],
       ['Setup guide', '/setup'],
+      ['Changelog', '/changelog'],
       ['Chrome Web Store', STORE_URL]
     ]
   },

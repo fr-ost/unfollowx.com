@@ -106,6 +106,7 @@ export default function FeaturesPage() {
           <Link className="card card-hover" href="/x-follower-tracker" data-spotlight="" data-cta="Follower tracker" data-cta-location="features_tools"><span className="icon-tile"><Icon name="arrowsSwap" /></span><h3>X follower tracker</h3><p>Compare follower snapshots to see who unfollowed you and who’s new.</p></Link>
           <Link className="card card-hover" href="/guides" data-spotlight="" data-cta="How-to guides" data-cta-location="features_tools"><span className="icon-tile green"><Icon name="book" /></span><h3>How-to guides</h3><p>Step-by-step answers for every common following-list task.</p></Link>
         </div>
+        <p className="lp-note">New features land in regular free updates. See what changed in each release in the <Link href="/changelog">UnfollowX Pro changelog</Link>.</p>
       </section>
 
       <CtaBand location="features_cta" title="All of this. Free. Forever." text="No trial, no premium unlocks, no subscription. Install UnfollowX Pro and start with a read-only scan." />

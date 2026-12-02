@@ -248,3 +248,12 @@
 .facts-table th { width: 34%; color: var(--text); font-weight: 650; }
 .facts-table td { color: var(--text-2); overflow-wrap: anywhere; }
 @media (max-width: 560px) { .facts-table th, .facts-table td { display: block; width: auto; padding: 10px 14px; } .facts-table th { padding-bottom: 0; border-bottom: 0; } }
+
+/* ---------- Changelog ---------- */
+.page-updated { margin-top: var(--space-4); font-size: .875rem; color: var(--text-3); }
+.changelog-table table { min-width: 0; }
+.changelog-table th[scope="row"] { font-variant-numeric: tabular-nums; white-space: nowrap; color: var(--text); }
+.changelog-table td:nth-child(2) { white-space: nowrap; color: var(--text-2); }
+.changelog-table td b { color: var(--text); }
+.changelog-notes { margin-top: var(--space-6); }
+@media (max-width: 640px) { .changelog-table thead { display: none; } .changelog-table tr { display: grid; grid-template-columns: auto 1fr; gap: 2px 12px; padding: 12px 14px; border-bottom: 1px solid var(--border); } .changelog-table th, .changelog-table td { padding: 0; border: 0; } .changelog-table td:last-child { grid-column: 1 / -1; } }
