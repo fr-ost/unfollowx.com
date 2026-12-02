@@ -32,7 +32,7 @@ const tasks = [
   {
     icon: 'users', tone: '', title: 'Unfollow many accounts at once',
     answer: 'Pick a specific group (non-followers, inactive, a filtered slice), whitelist the accounts you value, review the selection, then unfollow at a measured pace with delays, breaks and a daily limit. X applies its own limits to every account.',
-    guides: ['how-to-mass-unfollow-accounts-on-x', 'how-to-unfollow-everyone-on-x', 'how-to-unfollow-on-twitter', 'x-twitter-unfollow-limit-per-day', 'best-free-x-unfollow-tools-what-to-look-for'],
+    guides: ['how-to-mass-unfollow-accounts-on-x', 'how-to-unfollow-everyone-on-x', 'how-to-unfollow-on-twitter', 'x-twitter-unfollow-limit-per-day', 'twitter-mass-unfollow-script-vs-extension', 'best-free-x-unfollow-tools-what-to-look-for'],
     tool: { label: 'Mass unfollow tool', href: '/mass-unfollow-twitter' }
   },
   {

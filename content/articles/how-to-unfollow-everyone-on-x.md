@@ -52,7 +52,7 @@ You don’t need to babysit it: the run continues across days, and History shows
 
 ## What to avoid
 
-- **Console scripts copied from forums.** They often unfollow as fast as the browser allows, with no pacing, no whitelist and no history.
+- **Console scripts copied from forums.** They often unfollow as fast as the browser allows, with no pacing, no whitelist and no history. More on this: [a mass unfollow script vs an extension](/blog/twitter-mass-unfollow-script-vs-extension).
 - **Tools that ask for your password.** A full reset doesn’t require handing over your login.
 - **Running several tools at once.** You’d be stacking their speeds on the same account.
 
