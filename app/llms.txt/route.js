@@ -2,6 +2,7 @@ import { getArticles } from '@/lib/blog';
 import { latestRelease } from '@/lib/changelog';
 import { features } from '@/lib/features';
 import { LOCALES } from '@/lib/i18n';
+import { TOOL_PAGES, hasToolPages } from '@/lib/tool-pages';
 import { DEVELOPER, PRODUCT_DESCRIPTION, PUBLISHER, SITE_URL, STORE_STATS, STORE_URL } from '@/lib/site';
 import { DISAMBIGUATION, officialFacts } from '@/lib/official-facts';
 
@@ -48,7 +49,10 @@ ${features.map((f) => `- ${f.title}: ${f.short}`).join('\n')}
 ${getArticles().map((a) => `- [${a.title}](${SITE_URL}/blog/${a.slug}): ${a.description}`).join('\n')}
 
 ## Other languages
-${LOCALES.map((l) => `- [${l.name}](${SITE_URL}/${l.slug})`).join('\n')}
+${LOCALES.map((l) => {
+  const pages = hasToolPages(l.slug) ? TOOL_PAGES.map((page) => `  - [${page}](${SITE_URL}/${l.slug}/${page})`).join('\n') : '';
+  return `- [${l.name}](${SITE_URL}/${l.slug})${pages ? `\n${pages}` : ''}`;
+}).join('\n')}
 `;
   return new Response(body, { headers: { 'Content-Type': 'text/plain; charset=utf-8' } });
 }
