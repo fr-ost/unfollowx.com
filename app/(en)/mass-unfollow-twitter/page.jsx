@@ -12,7 +12,7 @@ import StoreRating from '@/components/StoreRating';
 import { TrackEvent } from '@/components/Analytics';
 import { getArticle } from '@/lib/blog';
 import { faqPageSchema } from '@/lib/faq';
-import { SOFTWARE_ID, buildMetadata, softwareSchemaWithRating } from '@/lib/seo';
+import { SOFTWARE_ID, buildMetadata, softwareSchema } from '@/lib/seo';
 import { EXTENSION, absoluteUrl } from '@/lib/site';
 
 const PATH = '/mass-unfollow-twitter';
@@ -93,7 +93,7 @@ export default function MassUnfollowTwitterPage() {
 
   return (
     <>
-      <JsonLd data={[softwareSchemaWithRating, howTo, faqPageSchema(faqs, url)]} />
+      <JsonLd data={[softwareSchema, howTo, faqPageSchema(faqs, url)]} />
       <TrackEvent name="feature_page_view" params={{ feature_name: 'mass_unfollow' }} withPath />
 
       <section className="container lp-hero">

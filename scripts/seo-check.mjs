@@ -91,14 +91,6 @@ function validateNode(path, node, pageText) {
   if (t.includes('SoftwareApplication')) {
     need(path, node, ['name', 'operatingSystem', 'applicationCategory', 'offers']);
     if (node.offers && String(node.offers.price) !== '0') fail(path, 'SoftwareApplication offers.price should be "0"');
-    if (node.aggregateRating) {
-      const r = node.aggregateRating;
-      if (!(r.ratingValue > 0 && r.ratingValue <= (r.bestRating || 5)) || !(r.ratingCount > 0)) fail(path, 'aggregateRating values invalid');
-      // Google requires the rating to be visible on the same page.
-      const value = Number(r.ratingValue).toFixed(1).replace('.', '\\.');
-      const shown = new RegExp(`${value}\\s*/\\s*${r.bestRating || 5}`).test(pageText) && pageText.includes(`${r.ratingCount} ratings`);
-      if (!shown) fail(path, `aggregateRating ${r.ratingValue} (${r.ratingCount}) is not shown visibly on the page`);
-    }
   }
   if (t.includes('BreadcrumbList')) {
     need(path, node, ['itemListElement']);
@@ -111,7 +103,9 @@ function validateNode(path, node, pageText) {
   if (t.includes('Organization')) need(path, node, ['name', 'url', 'logo']);
   if (t.includes('WebSite')) need(path, node, ['name', 'url']);
   if (t.includes('Person')) need(path, node, ['name']);
-  if (/reviewCount|"review"/.test(JSON.stringify(node))) fail(path, 'JSON-LD contains reviews (none are published on this site)');
+  // Google's review snippet rules forbid aggregating ratings or reviews from
+  // other websites (the Chrome Web Store rating is visible text only).
+  if (/"(aggregateRating|review|reviews|reviewCount|reviewRating|ratingValue)"|"@type":"(Review|AggregateRating)"/.test(JSON.stringify(node))) fail(path, 'JSON-LD contains aggregateRating or review markup (not allowed)');
 }
 
 // ---------- crawl ----------

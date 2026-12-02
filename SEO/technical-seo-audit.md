@@ -54,7 +54,7 @@ The live site (www.unfollowx.com) could not be fetched from the build environmen
 | `/blog/*` | `BlogPosting` + `BreadcrumbList` | headline, description, image (OG), dates, author `Person` (Shahriar Ahmed, developer — verifiable from the extension), publisher, wordCount |
 | `/guides` | `CollectionPage` | |
 
-`seo:check` parses every JSON-LD block and validates its shape (FAQPage, HowTo, SoftwareApplication, BreadcrumbList, BlogPosting, Organization…). `aggregateRating` is allowed only where the same rating is visibly shown on the page (homepage and `/mass-unfollow-twitter`, from `STORE_RATING` in `lib/site.js`); reviews are never emitted.
+`seo:check` parses every JSON-LD block and validates its shape (FAQPage, HowTo, SoftwareApplication, BreadcrumbList, BlogPosting, Organization…). It **fails on any `aggregateRating`, `review` or `Review` markup**: Google's review snippet rules forbid aggregating ratings from other websites, so the Chrome Web Store rating appears only as visible text with a link to the store's reviews (`components/StoreRating.jsx`). Removed 2026-12-02 (P0-1) after it had briefly been emitted on `/` and `/mass-unfollow-twitter`.
 
 ### Metadata reference
 

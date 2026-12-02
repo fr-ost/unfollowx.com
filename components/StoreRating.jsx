@@ -1,8 +1,8 @@
 import { STORE_RATING, STORE_REVIEWS_URL } from '@/lib/site';
 
-// Visible Chrome Web Store rating. Values come from STORE_RATING in
-// lib/site.js — the same constant feeds softwareSchemaWithRating, so the
-// number people see and the structured data always match.
+// Visible Chrome Web Store rating with a link to the store's reviews. Text only:
+// the rating is never copied into structured data, because Google's review
+// snippet rules forbid aggregating ratings from other websites.
 export default function StoreRating({ location = 'hero', className = '' }) {
   if (!STORE_RATING) return null;
   const { value, count, best } = STORE_RATING;

@@ -13,7 +13,7 @@ import SupportBox from '@/components/SupportBox';
 import { features } from '@/lib/features';
 import { faqPageSchema, homeFaqs } from '@/lib/faq';
 import { getArticle } from '@/lib/blog';
-import { buildMetadata, softwareSchemaWithRating } from '@/lib/seo';
+import { buildMetadata, softwareSchema } from '@/lib/seo';
 import StoreRating from '@/components/StoreRating';
 import { SITE_URL } from '@/lib/site';
 import { LANGUAGE_ALTERNATES } from '@/lib/i18n';
@@ -129,7 +129,7 @@ export default function HomePage() {
 
   return (
     <>
-      <JsonLd data={[softwareSchemaWithRating, faqPageSchema(homeFaqs, `${SITE_URL}/`)]} />
+      <JsonLd data={[softwareSchema, faqPageSchema(homeFaqs, `${SITE_URL}/`)]} />
 
       {/* ---------- Hero ---------- */}
       <section className="home-hero">
