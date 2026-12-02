@@ -6,6 +6,7 @@ import CtaBand from '@/components/CtaBand';
 import FaqAccordion from '@/components/FaqAccordion';
 import Icon from '@/components/Icon';
 import InstallLink from '@/components/InstallLink';
+import KeyFacts from '@/components/KeyFacts';
 import JsonLd from '@/components/JsonLd';
 import Screenshot from '@/components/Screenshot';
 import StoreRating from '@/components/StoreRating';
@@ -63,11 +64,16 @@ const comparison = [
   ['Cost', 'Free', 'Free — no subscription or premium tier']
 ];
 
+// X help center facts (400 follows per day; no separate unfollow number;
+// automation rules) were verified by the site owner on 2026-12-02. Re-opening
+// help.x.com was blocked by this build environment's network policy.
+// TODO(owner): re-check https://help.x.com/en/using-x/x-follow-limit and
+// https://help.x.com/en/rules-and-policies/x-automation each quarter.
 const faqs = [
   { id: 'free', q: 'Is UnfollowX Pro free?', a: ['Yes. Every feature, including bulk unfollow, filters, whitelist, Keep rules, history and CSV, is free. There is no trial, no subscription, no premium tier and no payment details to enter.'] },
-  { id: 'allowed', q: 'Is mass unfollowing allowed on Twitter / X?', a: ['Unfollowing accounts is a normal part of using X, and tidying your following list is allowed. X’s rules do target aggressive, bulk or indiscriminate following and unfollowing and “follow churn” (following and unfollowing to gain followers), and X decides what counts as aggressive. Read [X’s automation rules](https://help.x.com/en/rules-and-policies/x-automation) and run cleanups at a measured pace.'] },
+  { id: 'allowed', q: 'Is mass unfollowing allowed on Twitter / X?', a: ['Unfollowing accounts is a normal part of using X, and tidying your following list is allowed. X’s rules do target aggressive, bulk or indiscriminate following and unfollowing and “follow churn” (following and unfollowing to gain followers), and X decides what counts as aggressive. Read [X’s automation rules](https://help.x.com/en/rules-and-policies/x-automation) (checked December 2026) and run cleanups at a measured pace.'] },
   { id: 'safe', q: 'Is it safe to mass unfollow on X?', a: ['UnfollowX Pro is built to keep you measured: random gaps between actions, regular breaks, a rolling daily limit, a rest when X asks it to slow down and a full stop when X asks you to verify your account. No tool can guarantee X will never limit an account, so start with the Safe or Balanced preset and stop if X shows a warning.'] },
-  { id: 'per-day', q: 'How many accounts can I unfollow per day?', a: [`UnfollowX Pro sets no cap of its own. The daily limit in Settings is a pacing control you own: ${EXTENSION.presets.map((p) => `${p.name} ${p.daily.toLocaleString('en-US')}`).join(', ')} per rolling 24 hours (Balanced, ${EXTENSION.defaultDailyLimit}, is the default), adjustable or switchable off. When the limit is reached the run waits and continues automatically. X doesn’t publish a fixed daily unfollow number; its help center describes a [technical limit of 400 follows per day](https://help.x.com/en/using-x/x-follow-limit) and says limits can change.`] },
+  { id: 'per-day', q: 'How many accounts can I unfollow per day?', a: [`UnfollowX Pro sets no cap of its own. The daily limit in Settings is a pacing control you own: ${EXTENSION.presets.map((p) => `${p.name} ${p.daily.toLocaleString('en-US')}`).join(', ')} per rolling 24 hours (Balanced, ${EXTENSION.defaultDailyLimit}, is the default), adjustable or switchable off. When the limit is reached the run waits and continues automatically. X’s help center describes a [technical limit of 400 follows per day](https://help.x.com/en/using-x/x-follow-limit) (checked December 2026) and gives no separate daily number for unfollows. More detail: [the Twitter (X) unfollow limit per day](/blog/x-twitter-unfollow-limit-per-day).`] },
   { id: 'password', q: 'Does it need my Twitter / X password?', a: ['No. The extension works inside the X session you are already signed in to in Chrome. It never asks for, stores or sends your password, and it has no account system of its own.'] },
   { id: 'domains', q: 'Does it work on twitter.com and x.com?', a: ['Yes. UnfollowX Pro works on both x.com and twitter.com, on X’s new web layout and the classic one. It runs in desktop Chrome 116 or newer; Chrome on phones doesn’t support extensions.'] },
   { id: 'undo', q: 'Can I undo a mass unfollow?', a: ['You can re-follow. History keeps every account the extension unfollowed, with dates; select the ones you want back and press Follow again. Re-following restores the follow itself, not anything else about the old connection, and private accounts receive a new follow request.'] },
@@ -111,8 +117,13 @@ export default function MassUnfollowTwitterPage() {
             <li><Icon name="check" />Random delays, breaks and a daily limit on every run</li>
             <li><Icon name="check" />Whitelisted accounts are never unfollowed, in any mode</li>
           </ul>
+          <p className="page-updated">Updated <time dateTime="2026-12-02">December 2, 2026</time></p>
         </div>
         <Screenshot shot="run" preload alt="Mass unfollow on Twitter (X) in progress: the UnfollowX Pro popup during a paced run, 127 of 408 unfollowed, next account in 12 seconds, with Pause and Stop buttons" caption="A paced bulk unfollow run (real interface, sample account)" sizes="(max-width: 960px) 360px, 420px" className="lp-shot" />
+      </section>
+
+      <section className="container lp-section key-facts-section" aria-labelledby="key-facts">
+        <KeyFacts />
       </section>
 
       <section className="container lp-section" aria-labelledby="what">
@@ -216,7 +227,7 @@ export default function MassUnfollowTwitterPage() {
             <div className="eyebrow">Protection</div>
             <h2 id="protect">Whitelist and Keep rules</h2>
             <div className="prose">
-              <p>Tap the shield on any account to add it to your <strong>whitelist</strong>. Whitelisted accounts can’t be selected and are never unfollowed — in any mode, including “Unfollow all”. You can paste several handles or profile links at once.</p>
+              <p>Tap the shield on any account to add it to your <strong>whitelist</strong>. Whitelisted accounts can’t be selected and are never unfollowed — in any mode, including “Unfollow all”. You can paste several handles or profile links at once, or import a whitelist from a CSV or text file and check who will be added before anything changes.</p>
               <p><strong>Keep rules</strong> protect whole groups: verified accounts, private accounts, accounts above a follower threshold, anyone whose name, handle or bio matches a keyword, and accounts you followed in the last N days. Both are checked again before every single unfollow, even in the middle of a run. Guide: <Link href="/blog/how-to-whitelist-accounts-before-unfollowing-on-x">how to whitelist accounts before unfollowing</Link>.</p>
             </div>
           </div>

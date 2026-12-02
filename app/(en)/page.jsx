@@ -153,7 +153,7 @@ export default function HomePage() {
           <HeroDashboard />
         </div>
         <div className="container">
-          <p className="hero-caption">Dashboard above uses fictional sample accounts. UnfollowX Pro is an independent Chrome extension for x.com and twitter.com.</p>
+          <p className="hero-caption">Dashboard above uses fictional sample accounts. UnfollowX Pro is an independent Chrome extension for x.com and twitter.com. Page updated <time dateTime="2026-12-02">December 2, 2026</time>.</p>
         </div>
       </section>
 

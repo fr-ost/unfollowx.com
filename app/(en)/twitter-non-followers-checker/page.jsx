@@ -5,6 +5,7 @@ import CtaBand from '@/components/CtaBand';
 import FaqAccordion from '@/components/FaqAccordion';
 import Icon from '@/components/Icon';
 import InstallLink from '@/components/InstallLink';
+import KeyFacts from '@/components/KeyFacts';
 import JsonLd from '@/components/JsonLd';
 import Screenshot from '@/components/Screenshot';
 import ArticleCard from '@/components/ArticleCard';
@@ -42,15 +43,20 @@ export default function NonFollowersCheckerPage() {
           <Breadcrumbs items={[{ name: 'Features', path: '/features' }, { name: 'Non-followers checker', path: '/twitter-non-followers-checker' }]} />
           <div className="eyebrow" style={{ marginTop: 28 }}>Twitter / X non-followers checker</div>
           <h1>Unfollow Non-Followers on Twitter (X) – <span className="gradient-text">Free Checker</span></h1>
-          <p className="lead">Find who doesn’t follow you back on Twitter (X), then unfollow non-followers in bulk. One read-only scan marks every account you follow as mutual or non-follower; you search, filter, protect and decide — with no password and no sign-up.</p>
+          <p className="lead">UnfollowX Pro, a free Chrome extension, shows who doesn’t follow you back on Twitter (X) after one read-only scan of the accounts you follow. You review the list, protect anyone you want to keep, and unfollow the rest in bulk at a safe pace. No password and no sign-up.</p>
           <div className="cta-row"><InstallLink location="checker_hero" size="lg" /></div>
           <ul className="lp-points" role="list">
             <li><Icon name="check" />Uses X’s own “follows you” flag for every account</li>
             <li><Icon name="check" />Scans in the background — about a minute for most lists</li>
             <li><Icon name="check" />Results stay in Chrome extension storage on your computer</li>
           </ul>
+          <p className="page-updated">Updated <time dateTime="2026-12-02">December 2, 2026</time></p>
         </div>
         <Screenshot shot="popup" preload alt="Twitter non-followers checker: the UnfollowX Pro popup after a scan, showing 432 accounts that don’t follow back and an Unfollow non-followers button" caption="The popup right after a scan (real interface, sample account)" sizes="(max-width: 960px) 360px, 420px" className="lp-shot" />
+      </section>
+
+      <section className="container lp-section key-facts-section" aria-labelledby="key-facts">
+        <KeyFacts />
       </section>
 
       <section className="container lp-section" aria-labelledby="how-checker">

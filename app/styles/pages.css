@@ -257,3 +257,13 @@
 .changelog-table td b { color: var(--text); }
 .changelog-notes { margin-top: var(--space-6); }
 @media (max-width: 640px) { .changelog-table thead { display: none; } .changelog-table tr { display: grid; grid-template-columns: auto 1fr; gap: 2px 12px; padding: 12px 14px; border-bottom: 1px solid var(--border); } .changelog-table th, .changelog-table td { padding: 0; border: 0; } .changelog-table td:last-child { grid-column: 1 / -1; } }
+
+/* ---------- Key facts (components/KeyFacts.jsx) ---------- */
+.key-facts-section { padding-top: clamp(2.5rem, 2rem + 2vw, 4rem); }
+.key-facts-title { font-size: var(--text-2xl); }
+.key-facts-table { margin-top: var(--space-4); }
+.key-facts-table table { min-width: 0; }
+.key-facts-table th { width: 30%; color: var(--text); font-weight: 650; }
+.key-facts-table td { color: var(--text-2); }
+.key-facts-table a { color: var(--accent-text); text-decoration: underline; text-underline-offset: 3px; }
+@media (max-width: 560px) { .key-facts-table th, .key-facts-table td { display: block; width: auto; padding: 10px 14px; } .key-facts-table th { padding-bottom: 0; border-bottom: 0; } }

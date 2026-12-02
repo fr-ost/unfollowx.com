@@ -5,6 +5,7 @@ import CtaBand from '@/components/CtaBand';
 import FaqAccordion from '@/components/FaqAccordion';
 import Icon from '@/components/Icon';
 import InstallLink from '@/components/InstallLink';
+import KeyFacts from '@/components/KeyFacts';
 import JsonLd from '@/components/JsonLd';
 import Screenshot from '@/components/Screenshot';
 import ArticleCard from '@/components/ArticleCard';
@@ -41,15 +42,20 @@ export default function FollowerTrackerPage() {
           <Breadcrumbs items={[{ name: 'Features', path: '/features' }, { name: 'Follower tracker', path: '/x-follower-tracker' }]} />
           <div className="eyebrow" style={{ marginTop: 28 }}>X / Twitter follower tracker</div>
           <h1>See Who Unfollowed You on <span className="gradient-text">Twitter (X)</span></h1>
-          <p className="lead">Twitter (X) doesn’t tell you when someone leaves. UnfollowX Pro compares your followers with your last complete check and lists every change, free and on your own device.</p>
+          <p className="lead">To see who unfollowed you on Twitter (X), you compare your followers today with an earlier list, because X doesn’t send unfollow notifications. UnfollowX Pro, a free Chrome extension, does this for you: each complete followers check is compared with the last one, and every change is listed on your own device.</p>
           <div className="cta-row"><InstallLink location="tracker_hero" size="lg" /></div>
           <ul className="lp-points" role="list">
             <li><Icon name="check" />Unfollowed you, New followers and You don’t follow back</li>
             <li><Icon name="check" />Partial reads are never compared — no false alarms</li>
             <li><Icon name="check" />Snapshots stay in Chrome extension storage</li>
           </ul>
+          <p className="page-updated">Updated <time dateTime="2026-12-02">December 2, 2026</time></p>
         </div>
         <Screenshot shot="followers" preload caption="Followers page: Unfollowed you, New followers, You don’t follow back (sample accounts)" sizes="(max-width: 960px) 100vw, 580px" />
+      </section>
+
+      <section className="container lp-section key-facts-section" aria-labelledby="key-facts">
+        <KeyFacts />
       </section>
 
       <section className="container lp-section" aria-labelledby="how-tracker">

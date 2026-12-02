@@ -1,3 +1,5 @@
+**Quick answer:** to mass unfollow on Twitter (X), use a tool that works through a list for you, because X itself only unfollows one account at a time. With UnfollowX Pro, a free Chrome extension, you scan your following list, protect the accounts you value, select a group and start a run that unfollows them at a measured pace.
+
 Twitter (X) has no bulk-unfollow button. Mass unfollowing means removing many accounts in one session, either by hand or with a tool that works through a list for you. The method that causes the fewest regrets — and the fewest problems with X — is always the same: **decide which group to remove, protect the accounts you value, review the selection, then unfollow at a measured pace.**
 
 > [!TIP] **Looking for the tool rather than the guide?** [UnfollowX Pro’s mass unfollow tool for Twitter (X)](/mass-unfollow-twitter) is a free Chrome extension that does every step below: scan, filter, whitelist and a paced bulk unfollow run.
