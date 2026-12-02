@@ -122,6 +122,15 @@ export default async function ArticlePage({ params }) {
           <div className="prose article-body">
             {renderBlocks(article.blocks, { ctaLocation: 'blog_inline' })}
             <div className="article-end">
+              <aside className="author-box" aria-label="About the author">
+                <img src="/assets/logo.svg" alt="UnfollowX Pro" width="48" height="48" />
+                <div>
+                  <p className="author-kicker">Written by</p>
+                  <p className="author-name"><a href={DEVELOPER.url} target="_blank" rel="noopener author">{DEVELOPER.name}</a></p>
+                  <p className="author-role">Developer of UnfollowX Pro</p>
+                  <p className="author-links"><Link href="/about">About UnfollowX Pro and its developer</Link><span aria-hidden="true"> · </span><a href={DEVELOPER.url} target="_blank" rel="noopener">{DEVELOPER.url.replace(/^https?:\/\/(www\.)?/, '')}</a></p>
+                </div>
+              </aside>
               <p className="disclaimer"><Icon name="info" /> UnfollowX Pro is an independent product and is not affiliated with or endorsed by X Corp. X’s features, rules and limits can change; check <a href="https://help.x.com" target="_blank" rel="noopener">X’s help center</a> for the latest.</p>
               <div className="next-steps">
                 <Link href="/mass-unfollow-twitter" data-cta="Mass unfollow tool" data-cta-location="blog_end"><Icon name="users" /><span><b>Mass unfollow tool</b><small>Bulk unfollow on Twitter (X) at a safe pace</small></span></Link>

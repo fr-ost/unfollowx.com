@@ -1,7 +1,7 @@
 import { getArticles } from '@/lib/blog';
 import { features } from '@/lib/features';
 import { LOCALES } from '@/lib/i18n';
-import { DEVELOPER, PUBLISHER, SITE_URL, STORE_STATS, STORE_URL } from '@/lib/site';
+import { DEVELOPER, PRODUCT_DESCRIPTION, PUBLISHER, SITE_URL, STORE_STATS, STORE_URL } from '@/lib/site';
 
 // llms.txt (https://llmstxt.org): a plain-text map of the site for AI
 // assistants and AI search engines. Generated at build time from site data.
@@ -10,7 +10,7 @@ export const dynamic = 'force-static';
 export function GET() {
   const body = `# UnfollowX Pro
 
-> UnfollowX Pro is a free-forever Chrome extension to mass unfollow on Twitter (X). It finds accounts that don't follow you back, shows who unfollowed you (by comparing follower snapshots), finds inactive accounts, and bulk-unfollows the accounts you choose at a paced, configurable speed. No subscription, no premium tier, no sign-up and no X password. Lists, scans and history stay in Chrome extension storage. Independent product, not affiliated with X Corp.
+> ${PRODUCT_DESCRIPTION} No subscription, premium tier, sign-up or X password. Lists, scans and history stay in Chrome extension storage. Independent product, not affiliated with X Corp.
 
 Key facts:
 - Price: free forever. No paid plan, trial or usage quota set by the extension.

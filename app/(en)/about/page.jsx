@@ -6,7 +6,7 @@ import Icon from '@/components/Icon';
 import JsonLd from '@/components/JsonLd';
 import SupportBox from '@/components/SupportBox';
 import { AUTHOR_ID, ORGANIZATION_ID, SOFTWARE_ID, WEBSITE_ID, buildMetadata } from '@/lib/seo';
-import { DEVELOPER, EXTENSION, PUBLISHER, STORE_URL, absoluteUrl } from '@/lib/site';
+import { DEVELOPER, EXTENSION, PRODUCT_DESCRIPTION, PUBLISHER, STORE_URL, absoluteUrl } from '@/lib/site';
 
 const PATH = '/about';
 
@@ -39,7 +39,7 @@ export default function AboutPage() {
           <Breadcrumbs items={[{ name: 'About', path: PATH }]} />
           <div className="eyebrow" style={{ marginTop: 28 }}>About</div>
           <h1>Who makes <span className="gradient-text">UnfollowX Pro</span></h1>
-          <p className="lead">UnfollowX Pro is a free Chrome extension for Twitter (X) that helps you see who doesn’t follow you back, track follower changes and mass unfollow at a safe pace. It is an independent product, built and supported by one developer.</p>
+          <p className="lead">{PRODUCT_DESCRIPTION} It is an independent product, built and supported by one developer.</p>
         </div>
       </section>
 

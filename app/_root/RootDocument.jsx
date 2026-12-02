@@ -7,7 +7,7 @@ import SiteFooter from '@/components/SiteFooter';
 import RevealOnView from '@/components/RevealOnView';
 import Analytics from '@/components/Analytics';
 import JsonLd from '@/components/JsonLd';
-import { authorSchema, organizationSchema, websiteSchema } from '@/lib/seo';
+import { authorSchema, organizationSchema, publisherSchema, websiteSchema } from '@/lib/seo';
 import { clarityHeadScript, googleTagHeadScript } from '@/lib/analytics-config';
 import { SITE_NAME, SITE_URL } from '@/lib/site';
 
@@ -67,7 +67,7 @@ const themeScript = `(function(){try{var t=localStorage.getItem('unfollowx-theme
 
 const siteGraph = {
   '@context': 'https://schema.org',
-  '@graph': [organizationSchema, websiteSchema, authorSchema].map(({ '@context': _, ...node }) => node)
+  '@graph': [organizationSchema, publisherSchema, websiteSchema, authorSchema].map(({ '@context': _, ...node }) => node)
 };
 
 export default function RootDocument({ lang = 'en', dir = 'ltr', children }) {
