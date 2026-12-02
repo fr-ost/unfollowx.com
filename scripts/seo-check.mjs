@@ -17,7 +17,7 @@
 // link resolving with 200. Also robots.txt, 404 handling and redirects.
 
 import { spawn, spawnSync } from 'node:child_process';
-import { existsSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
 import net from 'node:net';
 
 const PROD = 'https://www.unfollowx.com';
@@ -51,6 +51,9 @@ process.on('exit', stopServer);
 process.on('SIGINT', () => { stopServer(); process.exit(130); });
 
 const BASE = (process.env.BASE_URL || (await startServer())).replace(/\/$/, '');
+
+// Store facts freshness: STORE_STATS.checkedAt in lib/site.js (npm run store:stats).
+const storeCheckedAt = readFileSync(new URL('../lib/site.js', import.meta.url), 'utf8').match(/STORE_STATS = \{[^\n]*checkedAt: '(\d{4}-\d{2}-\d{2})'/)?.[1];
 console.log(`Checking ${BASE}\n`);
 
 const failures = [];
@@ -240,6 +243,12 @@ for (const [from, to] of redirects) {
   const { status, headers } = await get(BASE + from);
   const location = headers.get('location') || '';
   if (![301, 308].includes(status) || !location.endsWith(to)) fail(from, `expected permanent redirect to ${to}, got ${status} ${location}`);
+}
+
+if (!storeCheckedAt) warn('lib/site.js', 'STORE_STATS.checkedAt not found');
+else {
+  const age = Math.floor((Date.now() - Date.parse(`${storeCheckedAt}T00:00:00Z`)) / 86400000);
+  if (age > 30) warn('lib/site.js', `STORE_STATS was checked ${age} days ago (${storeCheckedAt}); run npm run store:stats`);
 }
 
 if (args.includes('--table')) {

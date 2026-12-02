@@ -12,7 +12,8 @@
     "check:seo": "node scripts/seo-check.mjs",
     "indexnow": "node scripts/indexnow.mjs",
     "lint": "eslint .",
-    "seo:check": "node scripts/seo-check.mjs"
+    "seo:check": "node scripts/seo-check.mjs",
+    "store:stats": "node scripts/update-store-stats.mjs"
   },
   "dependencies": {
     "next": "latest",

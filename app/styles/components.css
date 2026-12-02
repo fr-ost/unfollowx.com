@@ -501,7 +501,7 @@
 .footer-langs a { color: var(--text-2); }
 .footer-langs a:hover { color: var(--text); text-decoration: underline; text-underline-offset: 3px; }
 
-/* ---------- Chrome Web Store rating (lib/site.js → STORE_RATING) ---------- */
+/* ---------- Chrome Web Store rating (lib/site.js → STORE_STATS) ---------- */
 .store-rating { display: inline-flex; align-items: center; flex-wrap: wrap; gap: 8px; font-size: var(--text-sm); color: var(--text-2); font-weight: 520; text-decoration: none; }
 .store-rating b { color: var(--text); font-weight: 760; }
 .store-rating:hover span:last-child { text-decoration: underline; text-underline-offset: 3px; }

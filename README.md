@@ -130,10 +130,13 @@ See `SEO/indexing-action-plan.md`. The tags render only when the matching variab
 
 `BASE_URL` is a shell variable for the SEO checker, not a Vercel setting. See [Ship](#ship).
 
-Hand-updated facts live in `lib/site.js`:
+Chrome Web Store facts live in one place, `STORE_STATS` in `lib/site.js` (rating, rating count, users, version, last update, date checked). They feed the visible rating badge, the About page, `llms.txt` and `EXTENSION.version` (the `softwareVersion` in structured data). The rating is never put in structured data: Google forbids aggregating ratings from other websites.
 
-- `EXTENSION.version` is the Chrome Web Store version shown on the About page and in `SoftwareApplication` structured data (currently `7.3.7`).
-- `STORE_RATING` is the store rating shown in the homepage hero and in the same structured data. Update it by hand from the [reviews page](https://chromewebstore.google.com/detail/unfollowx-pro-%E2%80%93-free-unli/igpjmagghnibmjkkdcgpjgpkfkpiglnl/reviews). Last checked in source: **2026-11-22**, 4.9 from 54 ratings. Set it to `null` to hide both.
+```bash
+npm run store:stats
+```
+
+That prints a diff against the live listing; add `-- --write` to update `lib/site.js` (it never writes partial values). `npm run seo:check` warns when the facts are more than 30 days old. Owner-only facts (video, profiles, reviews) live in `lib/owner-inputs.js`.
 
 There are no secret values in this repository. The IndexNow key file in `public/` is public on purpose so search engines can confirm the site owner.
 
