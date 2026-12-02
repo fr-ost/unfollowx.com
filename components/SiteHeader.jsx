@@ -164,7 +164,7 @@ export default function SiteHeader({ locale = null, labels = null, localTools = 
     <header ref={headerRef} className={`site-header${scrolled ? ' is-scrolled' : ''}${open ? ' menu-open' : ''}`}>
       <div className="container header-inner">
         <Link className="brand" href={locale ? `/${locale}` : '/'} aria-label={L.homeAria || 'UnfollowX Pro home'} data-nav="header" data-nav-item="Home">
-          <img src="/assets/logo.svg" alt="UnfollowX Pro" width="30" height="30" />
+          <img src="/assets/logo.svg" alt="" width="30" height="30" />
           <span>UnfollowX <span className="brand-pro">PRO</span></span>
         </Link>
 

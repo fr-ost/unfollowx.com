@@ -216,7 +216,7 @@ export default function HomePage() {
           </div>
           <div className="receipt-wrap" data-reveal="scale">
             <div className="receipt" aria-label="Your UnfollowX Pro bill: every feature included, total $0.00">
-              <div className="receipt-head"><img src="/assets/logo.svg" alt="UnfollowX Pro" width="28" height="28" /><span><b>UnfollowX Pro</b><small>Your bill, today and every day</small></span></div>
+              <div className="receipt-head"><img src="/assets/logo.svg" alt="" width="28" height="28" /><span><b>UnfollowX Pro</b><small>Your bill, today and every day</small></span></div>
               <ul role="list">
                 {receipt.map(([item, value]) => <li key={item}><span>{item}</span><em>{value}</em><b className="tabular">$0.00</b></li>)}
               </ul>

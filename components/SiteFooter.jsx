@@ -52,7 +52,7 @@ export default function SiteFooter({ locale = null, labels = null, localTools = 
       <div className="container footer-top">
         <div className="footer-brand">
           <Link className="brand" href={locale ? `/${locale}` : '/'} data-nav="footer" data-nav-item="Home">
-            <img src="/assets/logo.svg" alt="UnfollowX Pro" width="30" height="30" />
+            <img src="/assets/logo.svg" alt="" width="30" height="30" />
             <span>UnfollowX <span className="brand-pro">PRO</span></span>
           </Link>
           <p>{F.blurb || 'A free Chrome extension to mass unfollow on Twitter (X): find non-followers, track follower changes and bulk unfollow at a safe pace. Free forever, with no premium plan.'}</p>
