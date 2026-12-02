@@ -233,6 +233,37 @@ for (const img of ogImages) {
 const robotsTxt = await get(`${BASE}/robots.txt`);
 if (robotsTxt.status !== 200 || !robotsTxt.body.includes(`Sitemap: ${PROD}/sitemap.xml`)) fail('/robots.txt', 'missing sitemap line');
 if (/Disallow:\s*\/\s*$/m.test(robotsTxt.body)) fail('/robots.txt', 'blocks the whole site');
+if (/^\s*host\s*:/im.test(robotsTxt.body)) fail('/robots.txt', 'contains a non-standard Host directive');
+// Parse groups (consecutive User-agent lines share the rules that follow).
+const robotGroups = [];
+{
+  let group = null;
+  let lastWasAgent = false;
+  for (const raw of robotsTxt.body.split('\n')) {
+    const line = raw.replace(/#.*/, '').trim();
+    if (!line.includes(':')) continue;
+    const key = line.slice(0, line.indexOf(':')).trim().toLowerCase();
+    const value = line.slice(line.indexOf(':') + 1).trim();
+    if (key === 'user-agent') {
+      if (!group || !lastWasAgent) robotGroups.push((group = { agents: [], allow: [], disallow: [] }));
+      group.agents.push(value.toLowerCase());
+      lastWasAgent = true;
+    } else {
+      lastWasAgent = false;
+      if (group && key === 'allow') group.allow.push(value);
+      if (group && key === 'disallow') group.disallow.push(value);
+    }
+  }
+}
+// Search and AI crawlers each need their own group (a named group replaces the
+// * group for that bot) that allows the site and keeps /api/ disallowed.
+const EXPECTED_BOTS = ['*', 'OAI-SearchBot', 'ChatGPT-User', 'GPTBot', 'Claude-SearchBot', 'Claude-User', 'ClaudeBot', 'PerplexityBot', 'Perplexity-User', 'Google-Extended', 'Applebot', 'Applebot-Extended', 'Bingbot', 'DuckAssistBot', 'Meta-ExternalAgent', 'Amazonbot', 'CCBot'];
+for (const bot of EXPECTED_BOTS) {
+  const group = robotGroups.find((g) => g.agents.includes(bot.toLowerCase()));
+  if (!group) { fail('/robots.txt', `no group for ${bot}`); continue; }
+  if (group.disallow.includes('/')) fail('/robots.txt', `${bot} group disallows /`);
+  if (!group.disallow.includes('/api/')) fail('/robots.txt', `${bot} group does not disallow /api/`);
+}
 
 const missing = await get(`${BASE}/this-page-does-not-exist`);
 if (missing.status !== 404) fail('/this-page-does-not-exist', `expected 404, got ${missing.status}`);
