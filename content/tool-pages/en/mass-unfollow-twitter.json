@@ -9,9 +9,9 @@
     "Mass Unfollow on ",
     "Twitter (X)"
   ],
-  "lead": "UnfollowX Pro lets you mass unfollow on Twitter (X) for free. Scan the accounts you follow, filter non-followers and inactive profiles, protect the people who matter, then bulk unfollow at a safe, human pace — without sharing your password.",
+  "lead": "UnfollowX Pro lets you mass unfollow on Twitter (X) for free. Scan the accounts you follow, filter non-followers and inactive profiles, protect the people who matter, then bulk unfollow at a safe, human pace. You never share your password.",
   "points": [
-    "Free forever — no subscription, no premium tier",
+    "Free forever: no subscription, no premium tier",
     "Random delays, breaks and a daily limit on every run",
     "Whitelisted accounts are never unfollowed, in any mode"
   ],
@@ -24,7 +24,7 @@
     "title": "A Twitter mass unfollow tool that shows you everything first",
     "paragraphs": [
       "X’s own website only lets you unfollow one account at a time. That’s fine for a handful of profiles, but cleaning up hundreds of follows by hand means opening profiles, checking whether they follow you back and clicking Unfollow again and again.",
-      "UnfollowX Pro is a free Chrome extension that does the reading for you. One read-only scan goes through your whole following list and marks every account as a mutual or a non-follower. You then filter the list, protect anyone you want to keep and start a bulk unfollow run that works through your selection on its own — while you do something else.",
+      "UnfollowX Pro is a free Chrome extension that does the reading for you. One read-only scan goes through your whole following list and marks every account as a mutual or a non-follower. You then filter the list, protect anyone you want to keep and start a bulk unfollow run that works through your selection on its own while you do something else.",
       "Nothing changes on your account until you choose an action, and every run uses pacing controls you can see and adjust. If you only want to know who doesn’t follow you back, start with the [free non-followers checker](/twitter-non-followers-checker)."
     ],
     "shot": {
@@ -35,7 +35,7 @@
   "steps": {
     "eyebrow": "How it works",
     "title": "How to mass unfollow on Twitter (X) in 3 steps",
-    "intro": "Most lists take about a minute to scan. The unfollow run itself is deliberately slower — that’s the point.",
+    "intro": "Most lists take about a minute to scan. The unfollow run itself is deliberately slower. That’s the point.",
     "items": [
       {
         "name": "Install UnfollowX Pro and open X",
@@ -43,7 +43,7 @@
       },
       {
         "name": "Scan and filter who to unfollow",
-        "text": "Click the extension icon and press “Scan my following”. The scan only reads. Open Review & pick to filter the list — non-followers, inactive accounts, no profile photo, not blue, few posts — and protect anyone with the whitelist shield."
+        "text": "Click the extension icon and press “Scan my following”. The scan only reads. Open Review & pick to filter the list (non-followers, inactive accounts, no profile photo, not blue, few posts) and protect anyone with the whitelist shield."
       },
       {
         "name": "Start a paced bulk unfollow run",
@@ -61,7 +61,7 @@
   "filters": {
     "eyebrow": "Filters",
     "title": "Choose exactly who to bulk unfollow",
-    "intro": "Most people don’t want to unfollow every non-follower — news sites, experts and creators rarely follow back. Filters turn a long list into a short, deliberate one.",
+    "intro": "Most people don’t want to unfollow every non-follower. News sites, experts and creators rarely follow back. Filters turn a long list into a short, deliberate one.",
     "items": [
       {
         "title": "Non-followers",
@@ -69,11 +69,11 @@
       },
       {
         "title": "Inactive: 30, 90, 180 days or 1 year",
-        "text": "Filter by the newest post, reply or repost the extension can read. Accounts whose date can’t be read are listed as Unavailable — never guessed."
+        "text": "Filter by the newest post, reply or repost the extension can read. Accounts whose date can’t be read are listed as Unavailable, never guessed."
       },
       {
         "title": "No profile photo",
-        "text": "One quick filter finds accounts still using the default avatar — often abandoned or throwaway profiles."
+        "text": "One quick filter finds accounts still using the default avatar, which are often abandoned or throwaway profiles."
       },
       {
         "title": "Not blue (unverified)",
@@ -81,7 +81,7 @@
       },
       {
         "title": "Few posts",
-        "text": "Under 10 posts, under 50 followers, or following 10× more accounts than follow them — quick filters for low-activity accounts."
+        "text": "Under 10 posts, under 50 followers, or following 10× more accounts than follow them: quick filters for low-activity accounts."
       },
       {
         "title": "And more",
@@ -95,7 +95,7 @@
     "bullets": [
       "**Random gaps** between actions, so a run never fires at a fixed rhythm.",
       "**Breaks** after a set number of actions.",
-      "**A daily limit** per rolling 24 hours — {defaultDailyLimit} by default — that continues automatically once there’s room.",
+      "**A daily limit** per rolling 24 hours ({defaultDailyLimit} by default) that continues automatically once there’s room.",
       "**Rests** when X asks the extension to slow down, and **stops** when X asks you to verify your account.",
       "**Emergency stop** with Alt + Shift + S."
     ],
@@ -154,12 +154,12 @@
       [
         "Works on phone",
         "Yes",
-        "No — desktop Chrome {minChrome}+ only"
+        "No, desktop Chrome {minChrome}+ only"
       ],
       [
         "Cost",
         "Free",
-        "Free — no subscription or premium tier"
+        "Free, no subscription or premium tier"
       ]
     ],
     "note": "Comparing tools? See [the best mass unfollow tools for Twitter (X)](/blog/best-free-x-unfollow-tools-what-to-look-for) or our [free Circleboom alternative](/alternatives/circleboom) page."
@@ -168,7 +168,7 @@
     "eyebrow": "Protection",
     "title": "Whitelist and Keep rules",
     "paragraphs": [
-      "Tap the shield on any account to add it to your **whitelist**. Whitelisted accounts can’t be selected and are never unfollowed — in any mode, including “Unfollow all”. You can paste several handles or profile links at once, or import a whitelist from a CSV or text file and check who will be added before anything changes.",
+      "Tap the shield on any account to add it to your **whitelist**. Whitelisted accounts can’t be selected and are never unfollowed in any mode, including “Unfollow all”. You can paste several handles or profile links at once, or import a whitelist from a CSV or text file and check who will be added before anything changes.",
       "**Keep rules** protect whole groups: verified accounts, private accounts, accounts above a follower threshold, anyone whose name, handle or bio matches a keyword, and accounts you followed in the last N days. Both are checked again before every single unfollow, even in the middle of a run. Guide: [how to whitelist accounts before unfollowing](/blog/how-to-whitelist-accounts-before-unfollowing-on-x)."
     ],
     "shot": {

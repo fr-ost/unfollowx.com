@@ -15,7 +15,7 @@
   "lead": "UnfollowX Pro, a free Chrome extension, shows who doesn’t follow you back on Twitter (X) after one read-only scan of the accounts you follow. You review the list, protect anyone you want to keep, and unfollow the rest in bulk at a safe pace. No password and no sign-up.",
   "points": [
     "Uses X’s own “follows you” flag for every account",
-    "Scans in the background — about a minute for most lists",
+    "Scans in the background, about a minute for most lists",
     "Results stay in Chrome extension storage on your computer"
   ],
   "heroShot": {
@@ -51,11 +51,11 @@
   "refine": {
     "eyebrow": "Beyond a raw list",
     "title": "Turn hundreds of non-followers into a short, sensible list.",
-    "intro": "Most people don’t want to unfollow every non-follower — news, experts and creators rarely follow back. These tools help you find the ones you actually mean.",
+    "intro": "Most people don’t want to unfollow every non-follower. News, experts and creators rarely follow back. These tools help you find the ones you actually mean.",
     "cards": [
       {
         "title": "Filters that matter",
-        "text": "No profile photo, under 10 posts, under 50 followers, follows 10× more than followed, verified, private — plus followers range, follow ratio, join date, bio keywords and writing system."
+        "text": "No profile photo, under 10 posts, under 50 followers, follows 10× more than followed, verified, private. Plus followers range, follow ratio, join date, bio keywords and writing system."
       },
       {
         "title": "Inactive and not blue",
@@ -121,7 +121,7 @@
         "id": "free",
         "q": "Is the checker free?",
         "a": [
-          "Yes — like every UnfollowX Pro feature. No subscription, no premium tier, no per-check fee."
+          "Yes, like every UnfollowX Pro feature. No subscription, no premium tier, no per-check fee."
         ]
       },
       {

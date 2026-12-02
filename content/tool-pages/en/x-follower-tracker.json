@@ -15,7 +15,7 @@
   "lead": "To see who unfollowed you on Twitter (X), you compare your followers today with an earlier list, because X doesn’t send unfollow notifications. UnfollowX Pro, a free Chrome extension, does this for you: each complete followers check is compared with the last one, and every change is listed on your own device.",
   "points": [
     "Unfollowed you, New followers and You don’t follow back",
-    "Partial reads are never compared — no false alarms",
+    "Partial reads are never compared, so no false alarms",
     "Snapshots stay in Chrome extension storage"
   ],
   "heroShot": {
@@ -26,7 +26,7 @@
     "eyebrow": "How tracking works",
     "title": "Snapshots in, changes out.",
     "paragraphs": [
-      "After each scan, UnfollowX Pro reads your followers — read-only, paced, and able to resume if it’s interrupted — and saves a snapshot. On the next check it compares the new complete list with the previous one.",
+      "After each scan, UnfollowX Pro reads your followers (read-only, paced, and able to resume if it’s interrupted) and saves a snapshot. On the next check it compares the new complete list with the previous one.",
       "Accounts that were there before and aren’t now appear under **Unfollowed you**, with the dates between the two checks. Accounts that are new appear under **New followers**. A third tab shows followers **you don’t follow back**.",
       "The first check is your baseline, so it never lists unfollowers. For a deeper explanation, read [how to track new and lost followers on X](/blog/what-an-x-follower-tracker-can-and-cannot-tell-you)."
     ],
@@ -41,7 +41,7 @@
       },
       {
         "b": "See every change",
-        "span": "Unfollowed you, New followers and You don’t follow back — with search and CSV export."
+        "span": "Unfollowed you, New followers and You don’t follow back, with search and CSV export."
       },
       {
         "b": "Act if you want to",
@@ -55,7 +55,7 @@
     "cards": [
       {
         "title": "Complete reads only",
-        "text": "If X returns an incomplete followers list, nothing is compared — so nobody shows up as “unfollowed you” by mistake."
+        "text": "If X returns an incomplete followers list, nothing is compared, so nobody shows up as “unfollowed you” by mistake."
       },
       {
         "title": "Growth over time",
@@ -101,7 +101,7 @@
         "id": "notify",
         "q": "Can it notify me when someone unfollows me?",
         "a": [
-          "Yes, optionally. Desktop notifications are off by default; turn them on in Settings and Chrome asks for permission. Notifications are shown on your computer — nothing is sent anywhere."
+          "Yes, optionally. Desktop notifications are off by default; turn them on in Settings and Chrome asks for permission. Notifications are shown on your computer. Nothing is sent anywhere."
         ]
       },
       {
