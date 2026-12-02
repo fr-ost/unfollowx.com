@@ -76,10 +76,18 @@ export default async function ArticlePage({ params }) {
     estimatedCost: { '@type': 'MonetaryAmount', currency: 'USD', value: '0' },
     step: article.howTo.steps.map((s, i) => ({ '@type': 'HowToStep', position: i + 1, name: s.name, text: s.text }))
   } : null;
+  // Optional list of the tools an article compares: names and URLs only.
+  const itemList = article.itemList ? {
+    '@context': 'https://schema.org',
+    '@type': 'ItemList',
+    '@id': `${url}#itemlist`,
+    name: article.title,
+    itemListElement: article.itemList.map((item, i) => ({ '@type': 'ListItem', position: i + 1, name: item.name, ...(item.url ? { url: item.url } : {}) }))
+  } : null;
 
   return (
     <>
-      <JsonLd data={howTo ? [schema, howTo] : schema} />
+      <JsonLd data={[schema, howTo, itemList].filter(Boolean)} />
       <TrackEvent name="blog_article_view" params={{ article_title: article.title, article_category: article.categoryName, article_slug: article.slug }} />
       <article className="article">
         <header className="article-hero">
