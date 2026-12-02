@@ -10,6 +10,7 @@ import JsonLd from '@/components/JsonLd';
 import Screenshot from '@/components/Screenshot';
 import StoreRating from '@/components/StoreRating';
 import VideoEmbed from '@/components/VideoEmbed';
+import UserReviews from '@/components/UserReviews';
 import { TrackEvent } from '@/components/Analytics';
 import { getArticle } from '@/lib/blog';
 import { faqPageSchema } from '@/lib/faq';
@@ -231,6 +232,10 @@ export default function MassUnfollowTwitterPage() {
           <p>UnfollowX Pro works inside the X session you already use in Chrome, so it never asks for your password and never signs in for you. Scans, follower snapshots, your whitelist, settings and history are kept in Chrome extension storage on your device, not uploaded to the developer. Anonymous usage statistics can be switched off in Settings, and one button deletes all extension data. Full details are in the <Link href="/privacy">privacy policy</Link>.</p>
         </div>
       </section>
+
+      <div className="container lp-section">
+        <UserReviews location="mass_reviews" headingId="mass-reviews-title" />
+      </div>
 
       <section className="container lp-section" aria-labelledby="mass-faq">
         <div className="section-head" data-reveal=""><div className="eyebrow">Questions</div><h2 id="mass-faq">Mass unfollow on Twitter: FAQ</h2></div>

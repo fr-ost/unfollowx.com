@@ -530,3 +530,13 @@
 .video-chapters button { display: flex; gap: 10px; width: 100%; padding: 6px 0; border: 0; background: none; text-align: left; color: var(--text-2); font-size: var(--text-sm); cursor: pointer; }
 .video-chapters button:hover span { color: var(--text); text-decoration: underline; text-underline-offset: 3px; }
 .video-chapters time { flex: none; min-width: 2.6em; color: var(--accent-text); font-weight: 650; font-variant-numeric: tabular-nums; }
+
+/* ---------- User reviews (components/UserReviews.jsx) ---------- */
+.review-grid { list-style: none; margin: var(--space-6) 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(205px, 1fr)); gap: var(--space-4); }
+.review-card { padding: 20px 22px; display: flex; flex-direction: column; gap: 12px; }
+.review-card blockquote { margin: 0; flex: 1; }
+.review-card blockquote p { margin: 0; color: var(--text); font-size: 1rem; line-height: 1.6; }
+.review-stars { margin: 0; color: var(--brand-amber); letter-spacing: 2px; }
+.review-meta { margin: 0; font-size: .8125rem; color: var(--text-3); }
+.review-more { margin-top: var(--space-5); }
+.review-more a { color: var(--accent-text); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }

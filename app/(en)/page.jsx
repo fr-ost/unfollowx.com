@@ -11,6 +11,7 @@ import JsonLd from '@/components/JsonLd';
 import Screenshot from '@/components/Screenshot';
 import SupportBox from '@/components/SupportBox';
 import VideoEmbed from '@/components/VideoEmbed';
+import UserReviews from '@/components/UserReviews';
 import { features } from '@/lib/features';
 import { homeFaqs } from '@/lib/faq';
 import { getArticle } from '@/lib/blog';
@@ -276,6 +277,11 @@ export default function HomePage() {
           </div>
         </div>
       </section>
+
+      {/* ---------- Chrome Web Store reviews (owner-provided; hidden when empty) ---------- */}
+      <div className="container section-tight">
+        <UserReviews location="home_reviews" headingId="home-reviews-title" />
+      </div>
 
       {/* ---------- How it works ---------- */}
       <section className="section how-section" id="how-it-works" aria-labelledby="how-title">
