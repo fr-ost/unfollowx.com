@@ -133,6 +133,8 @@ const titles = new Map();
 const descriptions = new Map();
 const hreflangs = new Map();
 const internalLinks = new Set();
+const inbound = new Map(); // path → set of pages that link to it
+const pageOgImage = new Map(); // path → declared og:image
 const ogImages = new Set();
 const report = [];
 
@@ -171,7 +173,7 @@ for (const url of urls) {
   }
   if (meta(html, 'property', 'og:image:width') !== '1200' || meta(html, 'property', 'og:image:height') !== '630') fail(path, 'og:image is not declared as 1200×630');
   const ogImage = meta(html, 'property', 'og:image');
-  if (ogImage) ogImages.add(ogImage);
+  if (ogImage) { ogImages.add(ogImage); pageOgImage.set(path, ogImage); }
   if (meta(html, 'property', 'og:url') && norm(meta(html, 'property', 'og:url')) !== norm(url)) fail(path, `og:url ≠ ${url}`);
 
   const alt = {};
@@ -202,7 +204,11 @@ for (const url of urls) {
 
   for (const m of body.matchAll(/<a[^>]+href="([^"]+)"/gi)) {
     const href = decode(m[1]);
-    if (href.startsWith('/') && !href.startsWith('//')) internalLinks.add(href.split('#')[0] || '/');
+    if (href.startsWith('/') && !href.startsWith('//')) {
+      const target = href.split('#')[0].split('?')[0] || '/';
+      internalLinks.add(target);
+      if (target !== path) { if (!inbound.has(target)) inbound.set(target, new Set()); inbound.get(target).add(path); }
+    }
   }
   report.push({ path, title: title.length, description: description?.length ?? 0, schema: [...schemaTypes].sort().join(', ') });
 }
@@ -227,6 +233,20 @@ for (const href of internalLinks) {
 for (const url of urls) {
   const p = new URL(url).pathname;
   if (p !== '/' && !internalLinks.has(p)) fail(p, 'orphan: no internal link points to this page');
+  // Every indexable page needs links from at least three other pages.
+  else if (p !== '/' && (inbound.get(p)?.size || 0) < 3) fail(p, `only ${inbound.get(p)?.size || 0} other page(s) link here (need 3+)`);
+}
+
+// A page with its own share image (opengraph-image.jsx) must also answer at the
+// clean URL <path>/opengraph-image: route groups add a hash suffix, so each new
+// segment needs an OG_SEGMENTS rewrite in next.config.mjs.
+for (const url of urls) {
+  const p = new URL(url).pathname;
+  const own = (pageOgImage.get(p) || '').split('?')[0];
+  if (!own.startsWith(`${PROD}${p === '/' ? '' : p}/opengraph-image`)) continue;
+  const res = await fetch(`${BASE}${p === '/' ? '' : p}/opengraph-image`, { redirect: 'manual' });
+  const type = res.headers.get('content-type') || '';
+  if (res.status !== 200 || !type.includes('image/png')) fail(p, `${p === '/' ? '' : p}/opengraph-image returns HTTP ${res.status} ${type} (add the segment to OG_SEGMENTS?)`);
 }
 
 for (const img of ogImages) {

@@ -117,3 +117,17 @@ After an external audit showed no page-1 rankings for the “Twitter” variants
 | `/alternatives/circleboom` (new) | circleboom alternative | competitor facts marked TODO in code |
 
 Cannibalisation guard: the homepage owns the head term, `/mass-unfollow-twitter` the tool-intent long form, and `/blog/how-to-mass-unfollow-accounts-on-x` the “how to” intent; each links to the others with different anchors.
+
+## SEO/GEO pass (2026-12-02)
+
+| URL | Primary keyword | Secondary | Intent | Notes |
+| --- | --- | --- | --- | --- |
+| `/blog/x-twitter-unfollow-limit-per-day` (new) | twitter unfollow limit per day | x follow limit; how many people can I unfollow a day on twitter | Informational | See the note below |
+| `/blog/twitter-mass-unfollow-script-vs-extension` (new) | twitter mass unfollow script | unfollow script twitter console; is it safe to use an unfollow script | Informational / commercial investigation | No runnable code on the page |
+| `/blog/best-free-x-unfollow-tools-what-to-look-for` | best x (twitter) unfollow tools | best mass unfollow tool twitter; free vs paid unfollow tools | Commercial investigation | URL kept; now grouped by type with a methodology section. Only tools verified on their own pages are named |
+| `/alternatives` (new) | twitter unfollow tool alternatives | unfollow app alternative; alternative to [tool] for unfollowing | Commercial investigation | Hub; links the Circleboom page and the comparison guides |
+| `/changelog` (new) | unfollowx pro changelog | unfollowx pro update; latest version | Navigational | Freshness and maintenance signal for people and AI tools |
+
+**Why the unfollow-limit page exists now.** The 2026-11-06 plan advised against a dedicated “X unfollow limit per day” page because it risked being thin unless X published clearer numbers. Two things changed: the question is one of the most common follow-ups in AI assistants and search for this topic, and the page can now give real, sourced substance without inventing a number: what X publishes (a follow limit, not an unfollow limit), what a limit looks like and what to do about it, the presets table generated from `EXTENSION.presets`, how a rolling 24-hour limit works, and a worked pacing example. It links to the mass-unfollow guide and tool page instead of competing with them: the guide owns “how to mass unfollow”, the tool page owns the tool intent, and this page owns the limits question.
+
+**Not created (P2-2):** `/alternatives/tweepi`, `/alternatives/manageflitter`, `/alternatives/crowdfire` and `/alternatives/unfollower-stats`. Each needs the shutdown confirmed from the vendor’s own announcement, and none of those pages could be opened from the build environment on 2026-12-02 (network policy). Leads and source URLs are in `SEO/2026-12-seo-geo-implementation.md`. Note: search results indicate Crowdfire shut down as a whole on 2025-05-15, not only its unfollow tool in 2026.

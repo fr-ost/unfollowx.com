@@ -98,3 +98,16 @@ Hub structure: **homepage → tool pages → posts**, and posts link back up.
 - **`/blog/how-to-mass-unfollow-accounts-on-x`** opens with a TIP linking the tool page (blog = guide, landing page = tool).
 - **`/faq`:** new “Twitter unfollow Chrome extension” category linking the tool pages and the Circleboom page.
 - `npm run seo:check` now also fails on orphan sitemap pages (no internal link pointing to them).
+
+## Added 2026-12-02 (SEO/GEO pass)
+
+| New page | Linked from (3+ each, checked by `npm run seo:check`) |
+| --- | --- |
+| `/changelog` | Footer (Product), `/about` (official facts), `/features` (focused tools), best-tools guide (“Is it maintained?”), unfollow-limit article, script-vs-extension article, `/alternatives` |
+| `/alternatives` | Footer (Twitter (X) tools), `/alternatives/circleboom` (breadcrumb and related links) |
+| `/blog/x-twitter-unfollow-limit-per-day` | `/mass-unfollow-twitter` (FAQ), mass-unfollow guide, `/faq` (rate-limit answer), guides hub, best-tools guide, script-vs-extension article |
+| `/blog/twitter-mass-unfollow-script-vs-extension` | Unfollow-limit article, unfollow-everyone guide, best-tools guide, `/alternatives`, guides hub |
+
+Other changes: every article ends with an author box linking `/about`; the three tool pages link `/changelog` from their Key facts table; the Circleboom page’s breadcrumb now goes Home › Alternatives › Circleboom alternative.
+
+`seo:check` now fails when a sitemap page has fewer than three other pages linking to it, and when a page with its own share image doesn’t answer at `<path>/opengraph-image`.
