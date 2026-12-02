@@ -82,6 +82,10 @@ function validateNode(path, node, pageText) {
     for (const q of node.mainEntity || []) {
       if (q['@type'] !== 'Question' || !q.name || q.acceptedAnswer?.['@type'] !== 'Answer' || !q.acceptedAnswer?.text) fail(path, `FAQPage question malformed: ${q.name || '?'}`);
       else if (!pageText.includes(decode(q.name).replace(/\s+/g, ' '))) fail(path, `FAQ question not visible on page: "${q.name}"`);
+      // Each question is marked up once across the site (one URL per question).
+      const key = decode(String(q.name || '')).replace(/\s+/g, ' ').trim().toLowerCase();
+      if (key && faqQuestions.has(key) && faqQuestions.get(key) !== path) fail(path, `FAQPage question also marked up on ${faqQuestions.get(key)}: "${q.name}"`);
+      else if (key) faqQuestions.set(key, path);
     }
   }
   if (t.includes('HowTo')) {
@@ -116,6 +120,7 @@ if (!urls.length) fail('/sitemap.xml', 'no URLs');
 urls.forEach((u) => { if (!u.startsWith(PROD + '/')) fail('/sitemap.xml', `non-canonical URL ${u}`); });
 if (!/<lastmod>/.test(sitemap.body)) fail('/sitemap.xml', 'no <lastmod> entries');
 
+const faqQuestions = new Map(); // FAQPage question text → first URL that marks it up
 const titles = new Map();
 const descriptions = new Map();
 const hreflangs = new Map();

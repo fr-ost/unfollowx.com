@@ -11,11 +11,10 @@ import JsonLd from '@/components/JsonLd';
 import Screenshot from '@/components/Screenshot';
 import SupportBox from '@/components/SupportBox';
 import { features } from '@/lib/features';
-import { faqPageSchema, homeFaqs } from '@/lib/faq';
+import { homeFaqs } from '@/lib/faq';
 import { getArticle } from '@/lib/blog';
 import { buildMetadata, softwareSchema } from '@/lib/seo';
 import StoreRating from '@/components/StoreRating';
-import { SITE_URL } from '@/lib/site';
 import { LANGUAGE_ALTERNATES } from '@/lib/i18n';
 
 export const metadata = buildMetadata({
@@ -129,7 +128,8 @@ export default function HomePage() {
 
   return (
     <>
-      <JsonLd data={[softwareSchema, faqPageSchema(homeFaqs, `${SITE_URL}/`)]} />
+      {/* The FAQ below is visible here; its FAQPage markup lives once, on /faq. */}
+      <JsonLd data={softwareSchema} />
 
       {/* ---------- Hero ---------- */}
       <section className="home-hero">
