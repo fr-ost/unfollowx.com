@@ -8,6 +8,7 @@ import JsonLd from '@/components/JsonLd';
 import Screenshot from '@/components/Screenshot';
 import { LANGUAGE_ALTERNATES, LOCALES, LOCALE_SLUGS, getLocale, headingCase } from '@/lib/i18n';
 import { SOFTWARE_ID, WEBSITE_ID, buildMetadata } from '@/lib/seo';
+import { localeCard } from '@/lib/tool-pages';
 import { CONTACT_EMAIL, SITE_NAME, TELEGRAM_HANDLE, TELEGRAM_URL, absoluteUrl } from '@/lib/site';
 
 // Localized landing pages built from the developer's official Chrome Web
@@ -30,7 +31,7 @@ export async function generateMetadata({ params }) {
     path: `/${l.slug}`,
     locale: l.ogLocale,
     languages: LANGUAGE_ALTERNATES,
-    image: '/opengraph-image'
+    image: localeCard(l.slug, 'home')
   });
 }
 

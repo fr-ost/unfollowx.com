@@ -13,7 +13,8 @@
     "indexnow": "node scripts/indexnow.mjs",
     "lint": "eslint .",
     "seo:check": "node scripts/seo-check.mjs",
-    "store:stats": "node scripts/update-store-stats.mjs"
+    "store:stats": "node scripts/update-store-stats.mjs",
+    "og:locales": "node scripts/render-locale-og.mjs"
   },
   "dependencies": {
     "next": "16.4.5",
