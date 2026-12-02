@@ -48,6 +48,14 @@
 10. [ ] Link GSC to GA4 (GA4 Admin → Product links → Search Console) for organic landing-page reports.
 11. [ ] Optional: verify in **Bing Webmaster Tools** (import from GSC) and submit the sitemap.
 
+## IndexNow (automatic, added 2026-12-02)
+
+`.github/workflows/indexnow.yml` runs `node scripts/indexnow.mjs` after every **successful production deploy**: Vercel reports each deployment to GitHub, and the workflow runs on the `deployment_status` event when the state is `success` and the environment is `Production` (preview deploys are skipped). It submits every URL in the live sitemap to IndexNow (Bing, Yandex, Naver, Seznam). Google does not use IndexNow.
+
+- [ ] After the next production deploy, open **GitHub → Actions → IndexNow** and check the run says `IndexNow: submitted N URLs → HTTP 200` (or `202`).
+- [ ] To submit by hand: Actions → IndexNow → **Run workflow** (`workflow_dispatch`), or run `npm run indexnow` locally.
+- [ ] If runs never start, check that the Vercel GitHub integration is connected (it creates the deployment statuses) and that Actions are enabled for the repository.
+
 ## Ongoing
 
 - Monthly: GSC queries/coverage review; refresh facts if X changes its UI, rules or limits.
