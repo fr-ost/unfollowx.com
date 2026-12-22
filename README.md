@@ -73,12 +73,12 @@ The pages describe the extension. Every feature in `lib/features.js` was checked
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="public/images/screenshots/unfollowx-pro-popup-scan-results-dark.webp" />
-  <source media="(prefers-color-scheme: light)" srcset="public/images/screenshots/unfollowx-pro-popup-scan-results-light.webp" />
-  <img width="320" alt="UnfollowX Pro popup with scan results, in the theme that matches this page" src="public/images/screenshots/unfollowx-pro-popup-scan-results-light.webp" />
+  <source media="(prefers-color-scheme: dark)" srcset="public/images/screenshots/unfollowx-pro-popup-scan-results-dark-v7-4.webp" />
+  <source media="(prefers-color-scheme: light)" srcset="public/images/screenshots/unfollowx-pro-popup-scan-results-light-v7-4.webp" />
+  <img width="320" alt="UnfollowX Pro popup with scan results, in the theme that matches this page" src="public/images/screenshots/unfollowx-pro-popup-scan-results-light-v7-4.webp" />
 </picture>
-<img width="360" alt="UnfollowX Pro dashboard overview, light theme" src="public/images/screenshots/unfollowx-pro-dashboard-overview-light.webp" />
-<img width="360" alt="UnfollowX Pro inactive accounts view, dark theme" src="public/images/screenshots/unfollowx-pro-dashboard-inactive-accounts-dark.webp" />
+<img width="360" alt="UnfollowX Pro dashboard overview, light theme" src="public/images/screenshots/unfollowx-pro-dashboard-overview-light-v7-4.webp" />
+<img width="360" alt="UnfollowX Pro inactive accounts view, dark theme" src="public/images/screenshots/unfollowx-pro-dashboard-inactive-accounts-dark-v7-4.webp" />
 
 <sub>Extension screenshots already in this repo. The site captions them as the real interface with sample accounts.</sub>
 

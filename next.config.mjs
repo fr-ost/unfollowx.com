@@ -55,7 +55,18 @@ const nextConfig = {
       { source: '/privacy.html', destination: '/privacy', permanent: true },
       { source: '/setup.html', destination: '/setup', permanent: true },
       { source: '/blog/index.html', destination: '/blog', permanent: true },
-      { source: '/blog/:slug.html', destination: '/blog/:slug', permanent: true }
+      { source: '/blog/:slug.html', destination: '/blog/:slug', permanent: true },
+      // Screenshots moved to versioned names with the 7.4 interface (2026-12-22),
+      // so no browser or image cache keeps showing the 7.3 screens.
+      { source: '/images/screenshots/unfollowx-pro-popup-scan-results-light.webp', destination: '/images/screenshots/unfollowx-pro-popup-scan-results-light-v7-4.webp', permanent: true },
+      { source: '/images/screenshots/unfollowx-pro-popup-scan-results-dark.webp', destination: '/images/screenshots/unfollowx-pro-popup-scan-results-dark-v7-4.webp', permanent: true },
+      { source: '/images/screenshots/unfollowx-pro-popup-paced-run-light.webp', destination: '/images/screenshots/unfollowx-pro-popup-paced-run-light-v7-4.webp', permanent: true },
+      { source: '/images/screenshots/unfollowx-pro-dashboard-followers-unfollowed-you.webp', destination: '/images/screenshots/unfollowx-pro-dashboard-followers-unfollowed-you-v7-4.webp', permanent: true },
+      { source: '/images/screenshots/unfollowx-pro-dashboard-inactive-accounts-dark.webp', destination: '/images/screenshots/unfollowx-pro-dashboard-inactive-accounts-dark-v7-4.webp', permanent: true },
+      { source: '/images/screenshots/unfollowx-pro-dashboard-following-review.webp', destination: '/images/screenshots/unfollowx-pro-dashboard-following-review-v7-4.webp', permanent: true },
+      { source: '/images/screenshots/unfollowx-pro-dashboard-overview-light.webp', destination: '/images/screenshots/unfollowx-pro-dashboard-overview-light-v7-4.webp', permanent: true },
+      { source: '/images/screenshots/unfollowx-pro-settings-speed-presets.webp', destination: '/images/screenshots/unfollowx-pro-settings-speed-presets-v7-4.webp', permanent: true },
+      { source: '/images/screenshots/unfollowx-pro-settings-keep-rules.webp', destination: '/images/screenshots/unfollowx-pro-settings-keep-rules-v7-4.webp', permanent: true }
     ];
   },
   async headers() {

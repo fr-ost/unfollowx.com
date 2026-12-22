@@ -20,7 +20,8 @@ export const metadata = buildMetadata({
 
 const groupShots = {
   find: <div className="feature-shot pair"><Screenshot shot="popup" caption="Popup after a scan" sizes="(max-width: 860px) 340px, 360px" /><Screenshot shot="followers" caption="Followers page: who unfollowed you and who’s new" sizes="(max-width: 860px) 100vw, 740px" /></div>,
-  review: <div className="feature-shot"><Screenshot shot="following" caption="Following page: tabs, quick filters, selection, Save group, Keep, Export" sizes="(max-width: 1240px) 100vw, 1150px" /></div>,
+  review: <div className="feature-shot"><Screenshot shot="suggested" caption="Following → Suggested: the accounts most worth unfollowing first, with the reasons, plus filters and the bar to save a group, keep, export, mute or unfollow" sizes="(max-width: 1240px) 100vw, 1150px" /></div>,
+  act: <div className="feature-shot"><Screenshot shot="bots" caption="Followers → Likely bots, in dark mode: followers that look like spam, with the reasons, ready to remove" sizes="(max-width: 1240px) 100vw, 1150px" /></div>,
   protect: <div className="feature-shot"><Screenshot shot="settingsKeep" caption="Settings → Keep rules" sizes="(max-width: 1240px) 100vw, 1150px" /></div>,
   control: <div className="feature-shot pair"><Screenshot shot="run" caption="A paced run: progress, next account, Pause and Stop" sizes="(max-width: 860px) 340px, 360px" /><Screenshot shot="settingsSpeed" caption="Settings → Speed presets, breaks and daily limit" sizes="(max-width: 860px) 100vw, 740px" /></div>,
   comfort: <div className="feature-shot"><Screenshot shot="inactive" caption="Dark mode: Following → Inactive with last-active filters" sizes="(max-width: 1240px) 100vw, 1150px" /></div>

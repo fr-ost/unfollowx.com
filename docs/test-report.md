@@ -197,4 +197,8 @@ Run on the final build of branch `seo-geo-2026-12`. The before numbers come from
   - **412 px:** the Portuguese and Indonesian header buttons overflowed. Fixed with a compact header for translated pages up to 440 px.
   - **320 px:** every page overflowed by 3 to 36 px. Fixed by hiding the wordmark under 350 px and letting the footer install button wrap.
 - Video player (27 checks on 3 pages): one player per page with 13 chapters, no YouTube request before play, 16:9 frame, axe on the section, Enter loads youtube-nocookie and moves focus, and chapter buttons start at the right second: ✅ 27/27.
+- Screenshots (later the same day): all 9 were re-captured from extension 7.4.2 with its own capture tool (`design/store-assets.mjs`: the real popup and dashboard against a mock x.com, fictional sample accounts, 2×).
+  - Two screens are new: the Suggested tab and the Likely bots tab.
+  - File names now end in `-v7-4`, so no cache can serve the 7.3 images. The local image optimizer was still doing so before the rename. The old URLs redirect (308) to the new files.
+  - Checked: build, `seo:check` (0 failures) and lint pass, the image sitemap lists all 11 files, and the 7.4 images display on `/mass-unfollow-twitter` and `/features`.
 
