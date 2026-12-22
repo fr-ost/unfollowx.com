@@ -6,7 +6,7 @@
 
 For each tool we looked at the same things: what kind of tool it is, what the free plan includes, how it connects to your X account, whether it has a whitelist, how it paces unfollows and when it was last updated.
 
-- **UnfollowX Pro** facts come from its own source code, settings and Chrome Web Store listing (version 7.3.9, December 2026).
+- **UnfollowX Pro** facts come from its own source code, settings and Chrome Web Store listing (version 7.4.2, December 2026).
 - **Circleboom** facts come from its help center, checked in November 2026.
 - **Console scripts** and **unfollowing by hand** are described in general, because there is no single product to check.
 - Tools whose details we couldn’t confirm on their own pages are left out until they can be checked. Their absence is not a judgment about them.
@@ -33,7 +33,7 @@ For each tool we looked at the same things: what kind of tool it is, what the fr
 - **How it connects:** it runs in the X session you are already signed in to in Chrome and never asks for your password.
 - **Whitelist:** yes, respected in every mode, plus Keep rules for whole groups. You can import a whitelist from a CSV or text file.
 - **Pacing:** Safe, Balanced and Fast presets, or your own numbers. The Balanced default waits 8 to 20 seconds between actions, takes a 6-minute break every 50 actions and stops at 400 actions per rolling 24 hours.
-- **Last update:** version 7.3.9, November 27, 2026 (see the [changelog](/changelog)).
+- **Last update:** version 7.4.2, December 4, 2026 (see the [changelog](/changelog)).
 - **Limits:** desktop Chrome only, and X’s own limits still apply.
 
 ## Web apps
@@ -69,7 +69,7 @@ Free, and it works in X’s mobile apps too, but only one account at a time. It 
 | Pacing | Random delays, breaks, daily limit (400 by default) | Up to 800 unfollows per 24 hours (50 per 15 minutes), per its help center (checked Nov 2026) | Whatever the script does | Your own clicking speed |
 | Where your lists live | Chrome storage on your computer | Processed by Circleboom’s service | No record is kept | Not applicable |
 | Undo | History with Follow again | Check its current features | No | Remember who you unfollowed |
-| Last update | November 27, 2026 (version 7.3.9) | Not checked | Varies | Not applicable |
+| Last update | December 4, 2026 (version 7.4.2) | Not checked | Varies | Not applicable |
 | Also does | Following management only | Posting, scheduling and analytics | Nothing else | Everything X does |
 
 ## Which tool should you choose?

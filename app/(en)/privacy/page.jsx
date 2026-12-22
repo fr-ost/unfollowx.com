@@ -9,7 +9,7 @@ import { CONTACT_EMAIL, DEVELOPER, EXTENSION, PUBLISHER, TELEGRAM_URL } from '@/
 
 export const metadata = buildMetadata({
   title: 'Privacy Policy – Extension & Website Data',
-  description: 'How UnfollowX Pro handles data: X lists stay in Chrome storage, two anonymous statistics switches, permissions, and Google Analytics on this site.',
+  description: 'How UnfollowX Pro handles data: X lists stay in your browser, two anonymous statistics switches, permissions, and Google Analytics on this site.',
   path: '/privacy'
 });
 
@@ -17,6 +17,7 @@ const toc = [
   ['summary', 'Summary'],
   ['extension', 'What the extension does'],
   ['local', 'Data stored on your device'],
+  ['backups', 'Backup files'],
   ['stats', 'Anonymous usage statistics'],
   ['permissions', 'Permissions'],
   ['control', 'Your choices'],
@@ -34,7 +35,7 @@ export default function PrivacyPage() {
           <Breadcrumbs items={[{ name: 'Privacy policy', path: '/privacy' }]} />
           <div className="eyebrow" style={{ marginTop: 28 }}>Last updated · December 22, 2026</div>
           <h1>Your data, <span className="gradient-text">clearly explained.</span></h1>
-          <p className="lead">This policy covers the UnfollowX Pro Chrome extension (version {EXTENSION.privacyPolicyFrom} and later) and this website, www.unfollowx.com.</p>
+          <p className="lead">This policy covers the UnfollowX Pro browser extension (version {EXTENSION.privacyPolicyFrom} and later) and this website, www.unfollowx.com.</p>
         </div>
       </section>
 
@@ -48,30 +49,37 @@ export default function PrivacyPage() {
           <h2 id="summary">Summary</h2>
           <div className="summary-grid">
             <div><b><Icon name="lock" />No X password</b>The extension uses the X session you’re already signed in to and never asks for your password.</div>
-            <div><b><Icon name="database" />Your lists stay local</b>Scans, follower snapshots, whitelist, settings and history are stored in Chrome extension storage on your device.</div>
+            <div><b><Icon name="database" />Your lists stay local</b>Scans, follower snapshots, whitelist, settings and history are stored in your browser’s extension storage on your device.</div>
             <div><b><Icon name="chart" />Anonymous statistics, two switches</b>Basic usage stats and anonymous feature usage (counts and fixed values only). Never your X account, lists or IP address. Both can be turned off.</div>
             <div><b><Icon name="eye" />Analytics cookies need consent</b>This website uses Google Analytics (with Google Consent Mode) and Microsoft Clarity: no analytics cookies until you accept, and Decline turns both off. You can change your choice any time.</div>
           </div>
 
           <h2 id="extension">What the extension does</h2>
-          <p>UnfollowX Pro helps you review your X following and followers lists and, when you choose, follow or unfollow accounts. It works in your browser with the X session you are already signed in to. It does not request your X password, sign in for you, or have an account system of its own.</p>
-          <p>To read your lists and perform the actions you start, the extension sends requests to X itself — x.com and twitter.com — and may read X’s own app files from abs.twimg.com to understand how X’s website talks to X. Your X lists and action history are not sent to the developer.</p>
+          <p>UnfollowX Pro helps you review your X following and followers lists and, when you choose, follow, unfollow, mute or unmute accounts, or remove followers. It works in your browser with the X session you are already signed in to. It does not request your X password, sign in for you, or have an account system of its own.</p>
+          <p>To read your lists, perform the actions you start and, if you turn on “Keep reading the accounts you unfollow”, add accounts to a private list on your X account, the extension sends requests to X itself (x.com and twitter.com) and may read X’s own app files from abs.twimg.com to understand how X’s website talks to X. Your X lists and action history are not sent to the developer.</p>
+          <p>Anything that changes something on X happens only when you start it (a run you confirm), at the pace you set. The optional weekly check-in only reads: it never unfollows, mutes or removes anyone.</p>
 
           <h2 id="local">Data stored on your device</h2>
-          <p>The extension uses Chrome’s extension storage to keep what its features need. This can include:</p>
+          <p>The extension uses your browser’s extension storage to keep what its features need. This can include:</p>
           <ul>
-            <li><strong>Settings</strong> — speed, daily limit, Keep rules, language, notification and statistics preferences.</li>
-            <li><strong>Your whitelist</strong> — handles you never want unfollowed.</li>
-            <li><strong>Your last scan</strong> — the accounts you follow and whether they follow you back.</li>
-            <li><strong>Followers snapshots</strong> — your followers from the last complete check, and changes found between checks (who unfollowed you, new followers, with dates).</li>
-            <li><strong>First-seen dates</strong> — when each account first appeared in a scan, for the “followed recently” Keep rule.</li>
-            <li><strong>Scan totals over time</strong> — following and follower counts, for the growth chart.</li>
-            <li><strong>Saved groups</strong> and <strong>last-active results</strong> for accounts you follow.</li>
-            <li><strong>History</strong> — accounts the extension unfollowed or followed, and when — plus a counter of recent actions for your daily limit.</li>
+            <li><strong>Settings</strong>: speed, daily limit, Keep rules, language, notification and statistics preferences, keyboard shortcuts, and the weekly check-in’s day and time.</li>
+            <li><strong>Your whitelist</strong>: handles you never want unfollowed.</li>
+            <li><strong>Your last scan</strong>: the accounts you follow and whether they follow you back.</li>
+            <li><strong>Followers snapshots</strong>: your followers from the last complete check, and changes found between checks (who unfollowed you, new followers, with dates).</li>
+            <li><strong>First-seen dates</strong>: when each account first appeared in a scan, for the “followed recently” Keep rule.</li>
+            <li><strong>Scan totals over time</strong>: following and follower counts, for the growth chart.</li>
+            <li><strong>Saved groups</strong> (selections you named, and smart groups: the filters you saved) and <strong>last-active results</strong> for accounts you follow.</li>
+            <li><strong>History</strong>: accounts the extension unfollowed, followed, muted, unmuted or removed from your followers, and when (and whether an account was added to your private list before it was unfollowed), plus a counter of recent actions for your daily limit.</li>
+            <li><strong>Your keep-reading list</strong>: the ID and name of the private X list the extension adds accounts to before unfollowing them, if you turned that on. The list itself is on your X account, visible only to you.</li>
+            <li><strong>Weekly check-in</strong>: when it last ran and its summary (how many people unfollowed you, how many accounts are worth a look), if you turned it on.</li>
             <li><strong>A random installation ID</strong>, your answer to the review prompt, and which “What’s new” page you’ve seen.</li>
-            <li><strong>Statistics waiting to be sent</strong> — if statistics are on, up to 200 recent events (event names and counts only) are kept until the server confirms it received them, and for 72 hours at most.</li>
+            <li><strong>Statistics waiting to be sent</strong>: if statistics are on, up to 200 recent events (event names and counts only) are kept until the server confirms it received them, and for 72 hours at most.</li>
           </ul>
           <p>If you use more than one X account, each account’s scan, whitelist, history, groups and counters are kept separately.</p>
+          <p>Files you import (a list of accounts to unfollow, or accounts to add to your whitelist) are read inside your browser. Only the handles found in them are kept, as part of the data above; the files themselves are never uploaded.</p>
+
+          <h2 id="backups">Backup files</h2>
+          <p><strong>Back up everything</strong> (Dashboard → Settings → Data) saves one file on your computer with your whitelists, groups, history, settings and followers data for every X account. The file is made inside your browser and saved where your browser saves downloads; the extension never uploads it and the developer never sees it. It contains handles from your lists, so keep it somewhere safe. Your privacy, notification and language choices are not included. <strong>Restore from a backup</strong> reads a file inside your browser, checks every entry, and adds to what is already there; it never deletes anything.</p>
 
           <h2 id="stats">Anonymous usage statistics</h2>
           <p>To understand how many people use the extension, which features are used and whether they work, the extension can send <strong>anonymous</strong> statistics. There are two separate switches in <strong>Dashboard → Settings → Privacy</strong>.</p>
@@ -79,7 +87,7 @@ export default function PrivacyPage() {
           <h3 id="stats-basic">1. Anonymous usage stats (on by default)</h3>
           <ul>
             <li>a <strong>random install ID</strong> generated on your device — not derived from you or your computer, and reset when you clear extension data;</li>
-            <li>the <strong>extension version</strong> and how it was installed (for example, from the Chrome Web Store);</li>
+            <li>the <strong>extension version</strong>, how it was installed (for example, from the Chrome Web Store) and the <strong>browser type</strong> it runs in (Chrome, Edge or Firefox);</li>
             <li>an <strong>install</strong> event, an <strong>update</strong> event, at most one <strong>active</strong> event per day when you use the extension, and an <strong>uninstall</strong> signal;</li>
             <li>with the daily event, a single <strong>aggregate count</strong> of follow and unfollow actions in the previous 24 hours;</li>
             <li>a <strong>coarse country</strong>, derived on the server from the network request. The IP address itself is not stored and is not passed on.</li>
@@ -88,6 +96,9 @@ export default function PrivacyPage() {
           <h3 id="stats-features">2. Share anonymous feature usage (separate switch)</h3>
           <p>Only if this switch is on, the extension also reports which screens and features are used and whether they work — for example “a scan finished: 230 accounts read, 26 don’t follow back”, “an unfollow run completed: 80 done, 2 failed”, “the followers check found 3 people who left”, or “the speed preset changed to Safe”. Every value is a <strong>count</strong>, a <strong>range</strong> (such as “51–200”) or a choice from a <strong>fixed list</strong> (such as a screen name or “success”/“failed”). The full list of events is published by the developer in the extension’s source (<code>ANALYTICS_EVENTS.md</code>).</p>
           <p>This switch is <strong>on for new installs</strong> (the welcome screen says so) and can be turned off at any time. If you installed the extension <strong>before version 7.3.5</strong>, it stays <strong>off</strong> until you choose — the dashboard asks you once.</p>
+
+          <h3 id="stats-firefox">On Firefox</h3>
+          <p>When you install the add-on, Firefox itself asks whether it may send “technical and interaction data”. If you say no, or turn it off later in Firefox’s add-ons manager, nothing at all is sent, whatever the two switches above say. Turning one of the switches on asks Firefox again.</p>
 
           <h3 id="stats-never">What is never sent</h3>
           <p>Neither switch ever sends your IP address, your X username, handle, display name or account ID, your profile picture, your following or followers lists, your whitelist, your history, your group names, your Keep-rule keywords, any post or message content, cookies or session tokens, or anything typed into the extension. The statistics are never sold and never used for advertising — advertising signals are explicitly marked as denied.</p>
@@ -100,17 +111,17 @@ export default function PrivacyPage() {
           <ul>
             <li>When <strong>Anonymous usage stats</strong> is off, nothing at all is sent (not even that you switched it off), anything waiting to be sent is deleted from your browser, and the uninstall signal is removed.</li>
             <li>When only <strong>Share anonymous feature usage</strong> is off, only the basic events in section 1 are sent.</li>
-            <li>The uninstall signal is best effort: it is sent only if Chrome opens the “sorry to see you go” page when you remove the extension.</li>
+            <li>The uninstall signal is best effort: it is sent only if the browser opens the “sorry to see you go” page when you remove the extension.</li>
           </ul>
 
           <h2 id="permissions">Permissions and why they’re needed</h2>
           <ul>
-            <li><strong>x.com and twitter.com</strong> — read your lists and perform follow and unfollow actions in your signed-in session.</li>
-            <li><strong>abs.twimg.com</strong> — read X’s own app files.</li>
-            <li><strong>storage, unlimitedStorage</strong> — keep settings, scans and history on your device; large lists need more than the default space.</li>
-            <li><strong>alarms</strong> — schedule the next action, breaks and daily-limit pauses.</li>
-            <li><strong>scripting</strong> — start working in an x.com tab that was already open, without making you reload it.</li>
-            <li><strong>notifications (optional)</strong> — requested only if you turn on desktop notifications; shown on your computer, nothing is sent anywhere.</li>
+            <li><strong>x.com and twitter.com</strong>: read your lists and perform follow, unfollow, mute, unmute and remove-follower actions (and add accounts to your private list) in your signed-in session.</li>
+            <li><strong>abs.twimg.com</strong>: read X’s own app files.</li>
+            <li><strong>storage, unlimitedStorage</strong>: keep settings, scans and history on your device; large lists need more than the default space.</li>
+            <li><strong>alarms</strong>: schedule the next action, breaks, daily-limit pauses and the weekly check-in.</li>
+            <li><strong>scripting</strong>: start working in an x.com tab that was already open, without making you reload it.</li>
+            <li><strong>notifications (optional)</strong>: requested only if you turn on desktop notifications; shown on your computer, nothing is sent anywhere.</li>
           </ul>
 
           <h2 id="control">Your choices</h2>
@@ -118,8 +129,9 @@ export default function PrivacyPage() {
             <li>Turn off anonymous usage stats, or only anonymous feature usage, in Settings → Privacy.</li>
             <li>Delete all extension data in Settings, or delete one X account’s saved data.</li>
             <li>Decline or turn off notifications.</li>
+            <li>Leave the weekly check-in off (it stays off unless you turn it on), or turn it off in Settings.</li>
             <li>Pause or stop any run, or press Alt + Shift + S.</li>
-            <li>Remove the extension; Chrome deletes its local storage.</li>
+            <li>Remove the extension; your browser deletes its local storage.</li>
           </ul>
 
           <h2 id="website">This website, Google Analytics and Microsoft Clarity</h2>
@@ -163,7 +175,7 @@ export default function PrivacyPage() {
           <p>The extension and website are not directed at children under 13, and the developer does not knowingly collect personal information from children.</p>
 
           <h2 id="changes">Changes</h2>
-          <p>If what the extension stores or shares changes, or this website’s analytics change, this page and the Chrome Web Store listing will be updated. The date at the top shows the latest revision.</p>
+          <p>If what the extension stores or shares changes, or this website’s analytics change, this page and the store listings will be updated. The date at the top shows the latest revision.</p>
 
           <h2 id="contact">Contact</h2>
           <p>For privacy questions, email <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a> or message <a href={TELEGRAM_URL} target="_blank" rel="noopener">@igfrostt on Telegram</a>. All support options are on the <Link href="/faq#support">contact &amp; support</Link> section. UnfollowX Pro is a product of {PUBLISHER}, developed by <a href={DEVELOPER.url} target="_blank" rel="noopener">{DEVELOPER.name}</a>.</p>

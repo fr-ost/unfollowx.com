@@ -13,7 +13,8 @@ const abs = (p) => SITE_URL + (p === '/' ? '/' : p);
 const absMap = (map) => Object.fromEntries(Object.entries(map).map(([k, v]) => [k, abs(v)]));
 const languages = absMap(LANGUAGE_ALTERNATES);
 // The three tool pages form one hreflang cluster each (English + translations).
-const TOOL_UPDATED = new Date('2026-12-02T00:00:00.000Z');
+// Key facts on every tool page (all languages) moved to 7.4.2 and 10 languages.
+const TOOL_UPDATED = new Date('2026-12-22T00:00:00.000Z');
 // The showcase video (and its section in the privacy policy) went live here.
 const VIDEO_UPDATED = new Date('2026-12-22T00:00:00.000Z');
 const toolLanguages = Object.fromEntries(TOOL_PAGES.map((page) => [page, absMap(toolAlternates(page))]));
@@ -28,10 +29,10 @@ const pages = [
   { path: '/setup', priority: 0.8, changeFrequency: 'monthly', updated: VIDEO_UPDATED, images: [shot('unfollowx-pro-settings-speed-presets'), shot('unfollowx-pro-settings-keep-rules')] },
   { path: '/guides', priority: 0.7, changeFrequency: 'monthly' },
   { path: '/blog', priority: 0.7, changeFrequency: 'weekly' },
-  { path: '/faq', priority: 0.7, changeFrequency: 'monthly', updated: SEO_UPDATED },
+  { path: '/faq', priority: 0.7, changeFrequency: 'monthly', updated: new Date('2026-12-22T00:00:00.000Z') },
   { path: '/alternatives', priority: 0.6, changeFrequency: 'monthly', updated: new Date('2026-12-02T00:00:00.000Z') },
   { path: '/alternatives/circleboom', priority: 0.6, changeFrequency: 'monthly', updated: SEO_UPDATED, images: [shot('unfollowx-pro-dashboard-following-review'), shot('unfollowx-pro-settings-speed-presets')] },
-  { path: '/about', priority: 0.4, changeFrequency: 'yearly', updated: new Date('2026-12-02T00:00:00.000Z') },
+  { path: '/about', priority: 0.4, changeFrequency: 'yearly', updated: new Date('2026-12-22T00:00:00.000Z') },
   { path: '/changelog', priority: 0.5, changeFrequency: 'weekly', updated: new Date(`${latestRelease.date}T00:00:00.000Z`) },
   { path: '/privacy', priority: 0.4, changeFrequency: 'yearly', updated: VIDEO_UPDATED }
 ];

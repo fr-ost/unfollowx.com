@@ -64,9 +64,9 @@ Some people use a “soft block” (block, then immediately unblock) for the sam
 
 ## Cleaning up at scale
 
-Muting and blocking are one-account-at-a-time decisions. Unfollowing is the one you’ll often want to do in bulk — for example, accounts that don’t follow you back, or accounts that haven’t posted in a year.
+Blocking is a one-account-at-a-time decision. Unfollowing is the one you’ll often want to do in bulk, for example for accounts that don’t follow you back or haven’t posted in a year. Muting can be a bulk job too, when you want to keep following people but stop seeing their posts.
 
-[UnfollowX Pro](/features) handles that part: it scans your following list, lets you filter by follow-back status, last post date and more, protects friends with a whitelist, and unfollows only the accounts you select, at a measured pace. It doesn’t mute, block or remove followers — those stay in X’s own menus. Start with [how to see who doesn’t follow you back](/blog/how-to-see-who-doesnt-follow-you-back-on-x) or [how to find inactive accounts](/blog/how-to-find-inactive-accounts-on-x).
+[UnfollowX Pro](/features) handles that part: it scans your following list, lets you filter by follow-back status, last post date and more, protects friends with a whitelist, and unfollows only the accounts you select, at a measured pace. Since version 7.4.0 it can also mute your selection instead of unfollowing it, and remove followers (for example, ones that look like spam), with the same pacing and daily limit. It doesn’t block anyone: blocking stays in X’s own menu. Start with [how to see who doesn’t follow you back](/blog/how-to-see-who-doesnt-follow-you-back-on-x) or [how to find inactive accounts](/blog/how-to-find-inactive-accounts-on-x).
 
 [[cta]]
 

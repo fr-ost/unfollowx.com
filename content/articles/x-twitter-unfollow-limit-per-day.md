@@ -52,7 +52,7 @@ You can also set your own numbers: the delay range between actions, how often to
 
 ## How does a rolling daily limit work?
 
-UnfollowX Pro’s daily limit counts every follow and unfollow it made in the **last 24 hours**, not since midnight. When the count reaches your limit, the run pauses and then continues by itself as older actions drop out of the 24-hour window. Follow backs and follow agains count toward the same limit as unfollows.
+UnfollowX Pro’s daily limit counts every action it made in the **last 24 hours** (follows, unfollows, mutes, unmutes and removed followers), not since midnight. When the count reaches your limit, the run pauses and then continues by itself as older actions drop out of the 24-hour window. Follow backs and follow agains count toward the same limit as unfollows.
 
 Here is what that means for a real cleanup at the Balanced default:
 
@@ -76,4 +76,4 @@ For the full process, read [how to mass unfollow on Twitter (X) safely](/blog/ho
 
 - [About following on X](https://help.x.com/en/using-x/x-follow-limit), X Help Center (checked December 2026).
 - [Automation rules](https://help.x.com/en/rules-and-policies/x-automation), X Help Center (checked December 2026).
-- Presets, the daily limit range and pacing behavior: UnfollowX Pro version 7.3.9 settings. Every release is listed in the [changelog](/changelog).
+- Presets, the daily limit range and pacing behavior: UnfollowX Pro version 7.4.2 settings. Every release is listed in the [changelog](/changelog).

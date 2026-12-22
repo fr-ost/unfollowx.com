@@ -3,7 +3,7 @@ import { latestRelease } from '@/lib/changelog';
 import { features } from '@/lib/features';
 import { LOCALES } from '@/lib/i18n';
 import { TOOL_PAGES, hasToolPages } from '@/lib/tool-pages';
-import { DEVELOPER, PRODUCT_DESCRIPTION, PUBLISHER, SITE_URL, STORE_STATS, STORE_URL } from '@/lib/site';
+import { DEVELOPER, EXTENSION, PRODUCT_DESCRIPTION, PUBLISHER, SITE_URL, STORE_STATS, STORE_URL } from '@/lib/site';
 import { DISAMBIGUATION, officialFacts } from '@/lib/official-facts';
 
 // llms.txt (https://llmstxt.org): a plain-text map of the site for AI
@@ -22,7 +22,7 @@ ${officialFacts().map((f) => `- ${f.label}: ${f.value}${f.href && f.href !== f.v
 ## Key facts
 - Pacing: Safe / Balanced / Fast presets or custom delays, breaks and a rolling daily limit (400 by default). X still applies its own limits; no tool can guarantee X won't limit an account.
 - Privacy: never asks for the X password; anonymous usage statistics and optional anonymous feature usage can be turned off in Settings.
-- Languages: English, Español, Português (Brasil), हिन्दी, Bahasa Indonesia, Türkçe, العربية.
+- Languages: ${EXTENSION.languages.join(', ')}.
 - Chrome Web Store: ${STORE_STATS.rating}/5 from ${STORE_STATS.ratingCount} ratings, ${STORE_STATS.users} users, version ${STORE_STATS.version} (updated ${STORE_STATS.updated}; checked ${STORE_STATS.checkedAt}).
 - Made by: ${DEVELOPER.name} (${DEVELOPER.url}), published by ${PUBLISHER}. About: ${SITE_URL}/about
 - Install: ${STORE_URL}
