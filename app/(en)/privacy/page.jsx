@@ -32,7 +32,7 @@ export default function PrivacyPage() {
       <section className="page-hero">
         <div className="container">
           <Breadcrumbs items={[{ name: 'Privacy policy', path: '/privacy' }]} />
-          <div className="eyebrow" style={{ marginTop: 28 }}>Last updated · December 2, 2026</div>
+          <div className="eyebrow" style={{ marginTop: 28 }}>Last updated · December 22, 2026</div>
           <h1>Your data, <span className="gradient-text">clearly explained.</span></h1>
           <p className="lead">This policy covers the UnfollowX Pro Chrome extension (version {EXTENSION.privacyPolicyFrom} and later) and this website, www.unfollowx.com.</p>
         </div>

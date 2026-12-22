@@ -21,7 +21,7 @@ Branch `seo-geo-2026-12`, based on `main` at `8c31358`. Work done on 2 December 
   - Lighthouse mobile is the same as or better than `main` on every page tested, within noise.
   - Accessibility is 100 on all five pages tested.
 - **Waiting on you:** see [Owner inputs still missing](#owner-inputs-still-missing).
-  - Owner inputs: the video, the Unique Labs URL, profiles, review names, dates and ratings, the 7.2.0 decision, and Japanese.
+  - Owner inputs: the Unique Labs URL, profiles, review names, dates and ratings, the 7.2.0 decision, and Japanese. (The video was added on 2026-12-22.)
   - The four shutdown pages (P2-2), which need their sources opened from a network that allows those sites.
 
 ## Tasks
@@ -80,7 +80,7 @@ New rules added in this pass:
 - an FAQ question marked up on two URLs;
 - the robots groups and the `Host` line;
 - the store-facts age and the changelog version match;
-- VideoObject and Clip shapes;
+- VideoObject and Clip shapes, and (added 2026-12-22) video markup only on pages that show the player;
 - fewer than 3 inbound links;
 - clean `opengraph-image` URLs;
 - hreflang cluster consistency between pages and the sitemap;
@@ -134,7 +134,7 @@ All live in `lib/owner-inputs.js`. Fill a value and the feature appears on the n
 
 | Input | Status | What appears when it is filled |
 | --- | --- | --- |
-| `YOUTUBE_VIDEO` `{ id, uploadDate }` | Empty | The video player with 13 chapters on `/`, `/setup` and `/mass-unfollow-twitter`; VideoObject and Clip markup; `video` on the SoftwareApplication; the YouTube section of the privacy policy |
+| `YOUTUBE_VIDEO` `{ id, uploadDate }` | **Filled 2026-12-22:** `WU-xQ6n5P-w`, public since 2026-11-06 | Live: the video player with 13 chapters on `/`, `/setup` and `/mass-unfollow-twitter`; VideoObject and Clip markup on those three pages (also as `video` on their SoftwareApplication); the YouTube section of the privacy policy, dated December 22, 2026. The title, description and chapters come from the upload kit, so keep `lib/video.js` in step if you edit them on YouTube |
 | `PUBLISHER_URL` | Empty | `url` on the Unique Labs Organization node. Confirm whether it is https://uniquelabs.org |
 | `PRODUCT_PROFILES` | Empty | Official UnfollowX Pro profiles (X, YouTube, GitHub, Product Hunt, AlternativeTo) in Organization `sameAs` |
 | `AUTHOR_PROFILES` | Empty | Shahriar Ahmed's LinkedIn, X and GitHub in Person `sameAs` |

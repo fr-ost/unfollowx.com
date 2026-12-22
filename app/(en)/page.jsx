@@ -15,7 +15,7 @@ import UserReviews from '@/components/UserReviews';
 import { features } from '@/lib/features';
 import { homeFaqs } from '@/lib/faq';
 import { getArticle } from '@/lib/blog';
-import { buildMetadata, softwareSchema } from '@/lib/seo';
+import { buildMetadata, softwareSchemaWithVideo } from '@/lib/seo';
 import StoreRating from '@/components/StoreRating';
 import { LANGUAGE_ALTERNATES } from '@/lib/i18n';
 
@@ -131,7 +131,7 @@ export default function HomePage() {
   return (
     <>
       {/* The FAQ below is visible here; its FAQPage markup lives once, on /faq. */}
-      <JsonLd data={softwareSchema} />
+      <JsonLd data={softwareSchemaWithVideo()} />
 
       {/* ---------- Hero ---------- */}
       <section className="home-hero">

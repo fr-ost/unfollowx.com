@@ -199,6 +199,13 @@ for (const url of urls) {
       nodes.forEach((n) => { types(n).forEach((t) => schemaTypes.add(t)); validateNode(path, n, pageText); });
     } catch (e) { fail(path, `invalid JSON-LD: ${e.message}`); }
   }
+  // Google expects a video in structured data to be visible on the page: a
+  // VideoObject (top level or nested, e.g. SoftwareApplication.video) only
+  // where the player is shown, and the player always with its markup.
+  const videoMarkup = [...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/gi)].some((m) => m[1].includes('"VideoObject"'));
+  const videoPlayer = /class="video-facade"|<iframe[^>]+youtube(?:-nocookie)?\.com\/embed\//.test(body);
+  if (videoMarkup && !videoPlayer) fail(path, 'VideoObject markup but no video player on the page');
+  if (videoPlayer && !videoMarkup) fail(path, 'video player without VideoObject markup');
   if (path !== '/' && !/^\/(es|pt-br|hi|id|tr|ar)$/.test(path) && !schemaTypes.has('BreadcrumbList')) fail(path, 'no BreadcrumbList JSON-LD');
   if (path !== '/' && !/^\/(es|pt-br|hi|id|tr|ar)$/.test(path) && !/aria-label="Breadcrumb"/.test(body)) fail(path, 'no visible breadcrumb');
 
