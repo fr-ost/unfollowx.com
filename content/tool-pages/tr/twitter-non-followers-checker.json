@@ -67,6 +67,25 @@
       }
     ]
   },
+  "more": {
+    "eyebrow": "Takipten çıkmadan önce",
+    "title": "Takip etmeyen herkesin gitmesi gerekmez",
+    "intro": "7.4 sürümünden bu yana emin olmadığın hesaplar için daha yumuşak seçenekler var.",
+    "cards": [
+      {
+        "title": "Önerilen: en net durumlardan başla",
+        "text": "“Önerilen” sekmesi, takipten çıkmaya en değer hesapları (örneğin sessizleşmiş ya da terk edilmiş görünen takip etmeyenleri) sıralar ve her biri için nedenini gösterir. Senin yerine hiçbir hesap seçilmez."
+      },
+      {
+        "title": "Bunun yerine sessize al",
+        "text": "Seni geri takip etmeyen bir hesabı takip etmeye devam et, ama gönderilerini artık görme. Seçtiğin hesapları kontrollü hızda bir işlemle sessize al. Seslerini istediğin zaman Geçmiş'ten açabilirsin."
+      },
+      {
+        "title": "Takipten çıktıktan sonra da okumaya devam et",
+        "text": "“Takipten çıktığın hesapları okumaya devam et” ayarı açıkken her hesap, takipten çıkarılmadan önce gizli bir X listesine eklenir. Böylece onu orada okumaya devam edebilirsin."
+      }
+    ]
+  },
   "methods": {
     "eyebrow": "Seçeneklerin",
     "title": "Kontrol aracı mı, elle kontrol mü?",
@@ -129,6 +148,13 @@
         "q": "Takip etmeyenleri telefonumdan kontrol edebilir miyim?",
         "a": [
           "UnfollowX Pro ile hayır; bu bir masaüstü Chrome eklentisi. Sonuçlar hesabın için her yerde geçerlidir, yani bilgisayarda inceleyip X'i telefonda kullanmaya devam edebilirsin."
+        ]
+      },
+      {
+        "id": "first",
+        "q": "Takip etmeyenlerden hangilerini önce takipten çıkmalıyım?",
+        "a": [
+          "Takip edilenler sayfasındaki “Önerilen” sekmesiyle başla. Bu sekme, takipten çıkmaya en değer hesapları (örneğin seni geri takip etmeyen ve sessizleşmiş ya da terk edilmiş görünen kişileri) sıralar ve her biri için nedenini gösterir. Beyaz listen ve Tutma kuralların yine geçerlidir. Senin yerine hiçbir hesap seçilmez."
         ]
       }
     ]

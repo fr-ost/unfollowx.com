@@ -551,6 +551,17 @@
 }
 /* Long translated install labels may wrap instead of widening the page. */
 .cta-row .btn-lg, .cta-band .btn-lg { white-space: normal; max-width: 100%; text-align: center; padding-block: 10px; }
-@media (max-width: 400px) {
+/* Translated install labels are longer: compact the header up to 440 px
+   (412 px phones overflowed in Portuguese and Indonesian). */
+@media (max-width: 440px) {
   html:not([lang='en']) .site-header .header-actions .btn { font-size: .8125rem; padding-inline: 12px; }
+  html:not([lang='en']) .site-header .header-actions .btn svg { display: none; }
+  html:not([lang='en']) .site-header .brand-pro { display: none; }
+}
+/* The footer's install button carries the long label; let it wrap. */
+.footer-brand .btn { white-space: normal; max-width: 100%; text-align: center; }
+/* Very small phones (320 px): keep the logo, drop the wordmark. The link
+   keeps its accessible name from aria-label. */
+@media (max-width: 350px) {
+  .site-header .brand > span { display: none; }
 }

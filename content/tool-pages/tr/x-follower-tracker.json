@@ -79,6 +79,25 @@
       "caption": "Biri seni takipten çıktığında açılır pencere bunu söyler (koyu mod, örnek hesap)"
     }
   },
+  "more": {
+    "eyebrow": "Her hafta daha az iş",
+    "title": "Haftalık kontrol ve daha temiz bir takipçi listesi",
+    "intro": "7.4 sürümünden bu yana izleme aracı, takipçilerini seçtiğin bir zamanda düzenli olarak kontrol edebilir ve istemediğin takipçileri çıkarmana yardım edebilir.",
+    "cards": [
+      {
+        "title": "Haftalık kontrol (isteğe bağlı)",
+        "text": "Bir gün ve saat seç. UnfollowX Pro haftada bir kez tarama yapıp takipçilerini kontrol eder, ardından seni kimin takipten çıktığını gösterir. Yalnızca okur. O saatte açık bir X sekmesi yoksa sen bir tane açana kadar bekler."
+      },
+      {
+        "title": "Spam ve bot takipçileri çıkar",
+        "text": "“Olası botlar” sekmesi, spam ya da bot gibi görünen takipçileri nedenleriyle birlikte bulur: profil fotoğrafı ya da biyografi olmaması, rakamlarla dolu bir kullanıcı adı, hiç gönderi olmaması ya da yepyeni bir hesap. Onları kontrollü hızda bir işlemle takipçilerinden çıkar. Daha sonra “seni takipten çıktı” olarak görünmezler."
+      },
+      {
+        "title": "Takipçi verilerini yedekle",
+        "text": "“Her şeyi yedekle” düğmesi takipçi anlık görüntülerini, geçmişini, beyaz listelerini, gruplarını ve ayarlarını tek bir dosyaya kaydeder. Böylece bunları başka bir bilgisayara ya da tarayıcıya taşıyabilirsin. Geri yükleme yalnızca ekler, hiçbir şeyi silmez."
+      }
+    ]
+  },
   "faq": {
     "eyebrow": "Sorular",
     "title": "Takipçi izleme aracı hakkında",
@@ -116,6 +135,13 @@
         "q": "Takipçi izleme ücretsiz mi?",
         "a": [
           "Evet. UnfollowX Pro'nun tüm özellikleri sonsuza dek ücretsiz; abonelik ya da premium paket yok."
+        ]
+      },
+      {
+        "id": "checkin",
+        "q": "Takipçilerimi otomatik olarak kontrol edebilir mi?",
+        "a": [
+          "Evet, haftalık kontrolü Ayarlar → Takipçiler ve bildirimler bölümünden açarsan. Haftada bir kez tarama yapıp takipçilerini kontrol eder, ardından seni kimin takipten çıktığını Genel bakış sayfasında, açılır pencerede ve bildirim olarak gösterir (bunlar açıksa). Yalnızca okur: kimseyi asla takipten çıkmaz, sessize almaz ya da takipçilerinden çıkarmaz."
         ]
       }
     ]

@@ -89,6 +89,25 @@
       }
     ]
   },
+  "more": {
+    "eyebrow": "More than unfollowing",
+    "title": "Start with the best candidates, or don’t unfollow at all",
+    "intro": "Since version 7.4, UnfollowX Pro can rank who to unfollow first, mute accounts instead of unfollowing them, and keep the accounts you unfollow readable in a private list.",
+    "cards": [
+      {
+        "title": "Suggested: who to unfollow first",
+        "text": "The Suggested tab ranks the accounts most worth unfollowing: people who don’t follow you back, have gone quiet or look abandoned. Every row says why. Your whitelist and Keep rules still apply, and nothing is selected for you."
+      },
+      {
+        "title": "Mute instead of unfollowing",
+        "text": "Keep following someone but stop seeing their posts and replies. Muting is a paced run with the same breaks and daily limit as unfollowing, they aren’t told, and you can unmute from History."
+      },
+      {
+        "title": "Unfollow, but keep reading",
+        "text": "Turn on “Keep reading the accounts you unfollow” and each account is added to a private X list, visible only to you, before it’s unfollowed. If the list is full or X refuses to add an account, the run stops."
+      }
+    ]
+  },
   "pace": {
     "eyebrow": "Safe pace",
     "title": "Built-in pacing on every bulk unfollow",
@@ -239,6 +258,13 @@
         "q": "Can I pause or stop a run halfway?",
         "a": [
           "Yes. Pause, resume or stop from the popup or dashboard, or press Alt + Shift + S for an emergency stop. Runs continue in the background if you switch tabs or close the popup."
+        ]
+      },
+      {
+        "id": "mute",
+        "q": "Can I mute accounts instead of unfollowing them?",
+        "a": [
+          "Yes, since version 7.4. Select the accounts and press Mute in the bulk bar (or the M key). You keep following them, their posts and replies leave your timeline, and they aren’t told. Muting uses the same pacing, breaks and daily limit as unfollowing, and you can unmute from the Muted tab in History."
         ]
       }
     ]

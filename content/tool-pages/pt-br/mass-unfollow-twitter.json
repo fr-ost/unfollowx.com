@@ -89,6 +89,25 @@
       }
     ]
   },
+  "more": {
+    "eyebrow": "Mais do que deixar de seguir",
+    "title": "Comece pelas contas certas ou nem deixe de seguir",
+    "intro": "Desde a versão 7.4, o UnfollowX Pro pode classificar as contas para mostrar quem deixar de seguir primeiro. Também pode silenciar contas em vez de deixar de segui-las e adicionar as que você deixa de seguir a uma lista privada, para você continuar lendo o que elas postam.",
+    "cards": [
+      {
+        "title": "Sugeridas: quem deixar de seguir primeiro",
+        "text": "A aba “Sugeridas” classifica as contas que mais vale a pena deixar de seguir: as que não seguem você de volta, pararam de postar ou parecem abandonadas. Cada linha mostra o porquê. Sua lista branca e suas Regras para manter continuam valendo, e nada é selecionado automaticamente."
+      },
+      {
+        "title": "Silencie em vez de deixar de seguir",
+        "text": "Continue seguindo alguém, mas pare de ver os posts e as respostas dessa pessoa. Silenciar funciona como uma tarefa em ritmo controlado, com as mesmas pausas e o mesmo limite diário do unfollow. A pessoa não é avisada, e você pode tirar o silêncio no Histórico."
+      },
+      {
+        "title": "Deixe de seguir, mas continue lendo",
+        "text": "Ative “Continuar lendo as contas que você deixa de seguir” e, antes do unfollow, cada conta é adicionada a uma lista privada do X que só você vê. Se a lista estiver cheia ou o X se recusar a adicionar uma conta, a tarefa para."
+      }
+    ]
+  },
   "pace": {
     "eyebrow": "Ritmo seguro",
     "title": "Controle de ritmo integrado em todo unfollow em massa",
@@ -239,6 +258,13 @@
         "q": "Posso pausar ou parar uma tarefa no meio?",
         "a": [
           "Sim. Pause, retome ou pare pelo pop-up ou pelo painel, ou pressione Alt + Shift + S para uma parada de emergência. As tarefas continuam em segundo plano se você trocar de aba ou fechar o pop-up."
+        ]
+      },
+      {
+        "id": "mute",
+        "q": "Posso silenciar contas em vez de deixar de segui-las?",
+        "a": [
+          "Sim, desde a versão 7.4. Selecione as contas e escolha “Silenciar selecionadas” (ou pressione M). Você continua seguindo essas contas, os posts e as respostas delas saem da sua timeline, e elas não são avisadas. Silenciar usa o mesmo ritmo, as mesmas pausas e o mesmo limite diário do unfollow, e você pode tirar o silêncio na aba “Silenciadas” do Histórico."
         ]
       }
     ]

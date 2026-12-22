@@ -182,3 +182,19 @@ Run on the final build of branch `seo-geo-2026-12`. The before numbers come from
 
 - The vendor, X help-center and Chrome Web Store pages could not be opened (the network policy allows only the npm registry), so third-party facts were not re-checked. See `SEO/2026-12-seo-geo-implementation.md`.
 - Rich Results Test, Search Console and PageSpeed Insights on the live site need the deployed preview and a Google account.
+
+## Round 8: extension 7.4 on the site (2026-12-22)
+
+- Content:
+  - `/features` lists 24 features, with the count computed.
+  - The three tool pages have a 7.4 section and FAQ in 7 languages.
+  - The privacy policy matches the extension's 7.4.0 policy.
+  - The showcase video plays on `/`, `/setup` and `/mass-unfollow-twitter`.
+- Translations: a script checked keys, list lengths, placeholders, links, FAQ ids, brand and version against English, and that there are no em dashes. 6 languages × 3 pages: ✅.
+- `npm run build` ✅. `npm run lint` ✅. `npm run seo:check` ✅: 55 URLs, 0 failures, 21 advisory length warnings. A new rule requires video markup only on pages that show the player.
+- axe (WCAG 2.0/2.1 A + AA, serious or critical) on 26 routes (`/`, `/features`, `/privacy`, `/changelog`, the mute article and the 21 tool pages) in light and dark: ✅ none.
+- Horizontal overflow on the same routes at 320, 360, 390, 412, 768, 1024 and 1280 px: ✅ none. This needed two fixes:
+  - **412 px:** the Portuguese and Indonesian header buttons overflowed. Fixed with a compact header for translated pages up to 440 px.
+  - **320 px:** every page overflowed by 3 to 36 px. Fixed by hiding the wordmark under 350 px and letting the footer install button wrap.
+- Video player (27 checks on 3 pages): one player per page with 13 chapters, no YouTube request before play, 16:9 frame, axe on the section, Enter loads youtube-nocookie and moves focus, and chapter buttons start at the right second: ✅ 27/27.
+

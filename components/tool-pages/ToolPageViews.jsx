@@ -63,6 +63,26 @@ function LanguageSwitch({ page, lang, label }) {
   );
 }
 
+/** Three cards about the features added in extension 7.4 (t.more in each page's content). */
+function MoreSection({ data, headingId, looks }) {
+  if (!data) return null;
+  return (
+    <section className="container lp-section" aria-labelledby={headingId}>
+      <div className="section-head" data-reveal="">
+        <div className="eyebrow">{data.eyebrow}</div>
+        <h2 id={headingId}>{data.title}</h2>
+        {data.intro ? <p>{data.intro}</p> : null}
+      </div>
+      <div className="lp-cards" data-stagger="60">
+        {data.cards.map((card, i) => {
+          const look = looks[i] || ['sparkle', ''];
+          return <div className="card" key={card.title}><span className={`icon-tile ${look[1]}`.trim()}><Icon name={look[0]} /></span><h3>{card.title}</h3><p><R text={card.text} k={`${headingId}-${i}`} /></p></div>;
+        })}
+      </div>
+    </section>
+  );
+}
+
 function Guides({ slugs, lang, common, location, eyebrow, title, headingId, note }) {
   const articles = slugs.map(getArticle).filter(Boolean);
   return (
@@ -181,6 +201,8 @@ export function MassUnfollowView({ lang, page, t, common }) {
           })}
         </div>
       </section>
+
+      <MoreSection data={t.more} headingId="more-options" looks={[['compass', 'amber'], ['eyeOff', ''], ['book', 'green']]} />
 
       <section className="container lp-section" aria-labelledby="pace">
         <div className="lp-split">
@@ -322,6 +344,8 @@ export function CheckerView({ lang, page, t, common }) {
         </div>
       </section>
 
+      <MoreSection data={t.more} headingId="more-options" looks={[['compass', 'amber'], ['eyeOff', ''], ['book', 'green']]} />
+
       <section className="container lp-section" aria-labelledby="methods">
         <div className="lp-split">
           <Screenshot shot="following" alt={t.methods.shot.alt} caption={t.methods.shot.caption} sizes="(max-width: 960px) 100vw, 580px" />
@@ -426,6 +450,8 @@ export function TrackerView({ lang, page, t, common }) {
           <Screenshot shot="popupDark" alt={t.act.shot.alt} caption={t.act.shot.caption} sizes="(max-width: 960px) 340px, 380px" className="shot-narrow" />
         </div>
       </section>
+
+      <MoreSection data={t.more} headingId="more-tracker" looks={[['clock', ''], ['bot', 'red'], ['database', '']]} />
 
       <section className="container lp-section" aria-labelledby="tracker-faq">
         <div className="section-head" data-reveal=""><div className="eyebrow">{t.faq.eyebrow}</div><h2 id="tracker-faq">{t.faq.title}</h2></div>

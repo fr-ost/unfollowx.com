@@ -89,6 +89,25 @@
       }
     ]
   },
+  "more": {
+    "eyebrow": "Lebih dari sekadar unfollow",
+    "title": "Mulai dari kandidat terbaik, atau tidak perlu unfollow sama sekali",
+    "intro": "Sejak versi 7.4, UnfollowX Pro bisa mengurutkan siapa yang sebaiknya Anda unfollow lebih dulu, membisukan akun alih-alih berhenti mengikutinya, dan menyimpan akun yang Anda unfollow di daftar pribadi agar tetap bisa Anda baca.",
+    "cards": [
+      {
+        "title": "Disarankan: siapa yang sebaiknya Anda unfollow lebih dulu",
+        "text": "Tab Disarankan mengurutkan akun yang paling layak berhenti diikuti: yang tidak mengikuti Anda balik, sudah lama diam, atau tampak terbengkalai. Setiap baris menyebutkan alasannya. Daftar putih dan Aturan pertahankan Anda tetap berlaku, dan tidak ada yang dipilihkan untuk Anda."
+      },
+      {
+        "title": "Bisukan, alih-alih berhenti mengikuti",
+        "text": "Tetap ikuti seseorang tanpa harus melihat postingan dan balasannya lagi. Proses membisukan berjalan bertahap, dengan istirahat dan batas harian yang sama dengan berhenti mengikuti. Mereka tidak diberi tahu, dan Anda bisa membatalkan bisukan dari Riwayat."
+      },
+      {
+        "title": "Berhenti mengikuti, tetapi tetap membaca",
+        "text": "Jika Anda mengaktifkan “Tetap baca akun yang Anda berhenti ikuti”, setiap akun ditambahkan dulu ke daftar X pribadi yang hanya bisa Anda lihat, baru kemudian berhenti diikuti. Jika daftar sudah penuh atau X menolak menambahkan sebuah akun, proses berhenti."
+      }
+    ]
+  },
   "pace": {
     "eyebrow": "Kecepatan aman",
     "title": "Pengaturan kecepatan bawaan di setiap unfollow massal",
@@ -239,6 +258,13 @@
         "q": "Bisakah saya menjeda atau menghentikan proses di tengah jalan?",
         "a": [
           "Bisa. Jeda, lanjutkan, atau hentikan dari popup atau dasbor, atau tekan Alt + Shift + S untuk berhenti darurat. Proses tetap berjalan di latar belakang meskipun Anda berpindah tab atau menutup popup."
+        ]
+      },
+      {
+        "id": "mute",
+        "q": "Bisakah saya membisukan akun alih-alih berhenti mengikutinya?",
+        "a": [
+          "Bisa, sejak versi 7.4. Pilih akun yang ingin Anda bisukan, lalu klik Bisukan yang dipilih (atau tekan M). Anda tetap mengikuti mereka, postingan dan balasan mereka tidak lagi muncul di linimasa Anda, dan mereka tidak diberi tahu. Membisukan memakai pengaturan kecepatan, istirahat, dan batas harian yang sama dengan berhenti mengikuti. Anda bisa membatalkan bisukan dari tab Dibisukan di Riwayat."
         ]
       }
     ]

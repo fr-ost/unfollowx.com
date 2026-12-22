@@ -79,6 +79,25 @@
       "caption": "Popup memberi tahu Anda saat ada yang berhenti mengikuti Anda (mode gelap, akun contoh)"
     }
   },
+  "more": {
+    "eyebrow": "Lebih hemat tenaga setiap minggu",
+    "title": "Pemeriksaan mingguan dan daftar pengikut yang lebih bersih",
+    "intro": "Sejak versi 7.4, pelacak bisa memeriksa pengikut Anda sesuai jadwal yang Anda pilih dan membantu Anda menghapus pengikut yang tidak Anda inginkan.",
+    "cards": [
+      {
+        "title": "Pemeriksaan mingguan (opsional)",
+        "text": "Setelah Anda memilih hari dan jam, UnfollowX Pro memindai dan memeriksa pengikut Anda seminggu sekali, lalu menampilkan siapa yang berhenti mengikuti Anda. Pemeriksaan ini hanya membaca data. Jika pada jam itu tidak ada tab X yang terbuka, pemeriksaan menunggu sampai Anda membuka tab X."
+      },
+      {
+        "title": "Hapus pengikut spam dan bot",
+        "text": "Tab Kemungkinan bot menemukan pengikut yang tampak seperti spam atau bot, beserta alasannya: tanpa foto profil atau bio, nama pengguna penuh angka, tanpa postingan, atau akun yang baru dibuat. Hapus mereka dalam proses bertahap. Nantinya, mereka tidak akan dilaporkan sebagai “berhenti mengikuti Anda”."
+      },
+      {
+        "title": "Cadangkan data pengikut Anda",
+        "text": "Tombol Cadangkan semuanya menyimpan snapshot pengikut, riwayat, daftar putih, grup, dan pengaturan Anda dalam satu file, jadi Anda bisa memindahkannya ke komputer atau browser lain. Memulihkan hanya menambahkan, tidak pernah menghapus."
+      }
+    ]
+  },
   "faq": {
     "eyebrow": "Pertanyaan",
     "title": "Tentang pelacak pengikut",
@@ -116,6 +135,13 @@
         "q": "Apakah pelacakan pengikut gratis?",
         "a": [
           "Ya. Semua fitur UnfollowX Pro gratis selamanya, tanpa langganan atau paket premium."
+        ]
+      },
+      {
+        "id": "checkin",
+        "q": "Bisakah pelacak memeriksa pengikut saya secara otomatis?",
+        "a": [
+          "Ya, jika Anda mengaktifkan pemeriksaan mingguan di Pengaturan → Pengikut & notifikasi. Seminggu sekali, fitur ini memindai dan memeriksa pengikut Anda, lalu menampilkan siapa yang berhenti mengikuti Anda di halaman Ringkasan, di popup, dan lewat notifikasi jika notifikasi aktif. Fitur ini hanya membaca data: tidak pernah berhenti mengikuti, membisukan, atau menghapus siapa pun."
         ]
       }
     ]

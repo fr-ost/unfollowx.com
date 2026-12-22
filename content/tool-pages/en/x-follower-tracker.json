@@ -79,6 +79,25 @@
       "caption": "The popup tells you when people unfollow you (dark mode, sample account)"
     }
   },
+  "more": {
+    "eyebrow": "Less work every week",
+    "title": "A weekly check-in, and a cleaner follower list",
+    "intro": "Since version 7.4 the tracker can check your followers on a schedule you pick, and help you remove followers you don’t want.",
+    "cards": [
+      {
+        "title": "Weekly check-in (optional)",
+        "text": "Pick a day and time, and once a week UnfollowX Pro scans and checks your followers, then shows who unfollowed you. It only reads, and if no X tab is open at that time, it waits until you open one."
+      },
+      {
+        "title": "Remove spam and bot followers",
+        "text": "The Likely bots tab finds followers that look like spam or bots, with the reasons: no photo or bio, a handle full of numbers, no posts or a brand-new account. Remove them in a paced run; they aren’t reported as “unfollowed you” later."
+      },
+      {
+        "title": "Back up your followers data",
+        "text": "Back up everything saves your followers snapshots, history, whitelists, groups and settings in one file, so you can move them to another computer or browser. Restoring only adds, never deletes."
+      }
+    ]
+  },
   "faq": {
     "eyebrow": "Questions",
     "title": "About the follower tracker",
@@ -116,6 +135,13 @@
         "q": "Is follower tracking free?",
         "a": [
           "Yes. Every UnfollowX Pro feature is free forever, with no subscription or premium tier."
+        ]
+      },
+      {
+        "id": "checkin",
+        "q": "Can it check my followers automatically?",
+        "a": [
+          "Yes, if you turn on the weekly check-in in Settings → Followers & notifications. Once a week it scans and checks your followers, then shows who unfollowed you on the Overview, in the popup and as a notification if those are on. It only reads: it never unfollows, mutes or removes anyone."
         ]
       }
     ]

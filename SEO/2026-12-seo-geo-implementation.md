@@ -196,6 +196,22 @@ What the translators asked a reviewer to check:
 - **Known gap in every language:** pace units come from code as "s" and "min", for example "8–20 s" and "6 min". They are standard symbols, but Turkish readers expect "sn" and "dk", and Hindi, Indonesian and Arabic readers may expect local words too. A reviewer can choose the wording; then add a units entry to each `_common.json`.
 - **Not translated yet:** the analytics consent banner (`components/Analytics.jsx`) is English on every page, including the localized ones. It is a privacy notice, so translate it together with a reviewer.
 
+### Added 2026-12-22: the extension 7.4 features
+
+Each tool page gained a three-card section about the 7.4 features and one FAQ question, in all six languages:
+
+- `/mass-unfollow-twitter` and `/twitter-non-followers-checker`: Suggested, mute instead of unfollowing, and keep reading.
+- `/x-follower-tracker`: the weekly check-in, removing spam and bot followers, and backups.
+
+The interface labels come from the extension's own translations in `shared/i18n/<lang>.js`. The translators asked a reviewer to check:
+
+- **Spanish:** the titles "No todas las cuentas que no te siguen sobran" and "Empieza por las mejores candidatas…". Also "cronología" for timeline, and «te dejaron de seguir» (plural) next to the existing singular.
+- **Portuguese (Brazil):** "Comece pelas contas certas ou nem deixe de seguir", "tirar o silêncio" for unmute, and "unfollow" used as a noun.
+- **Hindi:** "X की एक प्राइवेट लिस्ट" (the site says "सूची" elsewhere), and the extension's "शांत हो गए हैं" for gone quiet. Both "नोटिफ़िकेशन" and "सूचनाएँ" appear in one answer, because the settings label is fixed.
+- **Indonesian:** "kandidat terbaik" may read as "the best people". The extension's label "Tetap baca akun yang Anda berhenti ikuti" reads a little awkwardly; if a reviewer changes it, change `id.js` too.
+- **Turkish:** "Seçilenleri sessize al" is the button's tooltip, while the visible label is "Sessize al". "gizli bir X listesi" for private list ("gizli" also means private accounts). Check that "net durumlar" reads naturally.
+- **Arabic:** the settings path is written without an arrow, which doesn't flip in right-to-left text. Also check «متابعيّ» with a shadda, «سبام» and «المتابعين الوهميين», and the use of نفسها after a list of mixed gender.
+
 ## Not done, and why
 
 ### P2-2: pages for tools that shut down

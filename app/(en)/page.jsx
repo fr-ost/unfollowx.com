@@ -56,6 +56,9 @@ const receipt = [
 ];
 
 const highlightIds = ['non-followers', 'follower-changes', 'inactive', 'keep-rules', 'pacing'];
+// Left out of the homepage grid (still on /features): themes aren't a
+// clean-up tool, and 18 items fill three columns evenly.
+const homeSkipIds = ['themes'];
 
 const comparison = [
   ['Price', '$0, forever', 'Monthly or yearly fee for full access'],
@@ -125,7 +128,7 @@ function FeatureVisual({ id }) {
 
 export default function HomePage() {
   const highlights = highlightIds.map((id) => features.find((f) => f.id === id));
-  const rest = features.filter((f) => !highlightIds.includes(f.id));
+  const rest = features.filter((f) => !highlightIds.includes(f.id) && !homeSkipIds.includes(f.id));
   const posts = blogSlugs.map(getArticle).filter(Boolean);
 
   return (

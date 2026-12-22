@@ -50,7 +50,7 @@ export default function FeaturesPage() {
             <InstallLink location="features_hero" size="lg" />
             <Link className="btn btn-secondary btn-lg" href="/setup" data-cta="Setup guide" data-cta-location="features_hero">Setup guide <Icon name="arrowRight" className="btn-arrow" /></Link>
           </div>
-          <p className="hero-note"><span><Icon name="check" />17 features</span><span><Icon name="check" />No subscription</span><span><Icon name="check" />No usage quotas from UnfollowX Pro</span></p>
+          <p className="hero-note"><span><Icon name="check" />{features.length} features</span><span><Icon name="check" />No subscription</span><span><Icon name="check" />No usage quotas from UnfollowX Pro</span></p>
         </div>
       </section>
 

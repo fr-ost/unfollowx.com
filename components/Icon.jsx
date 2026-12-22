@@ -60,7 +60,9 @@ const paths = {
   smartphone: <><rect x="7" y="3" width="10" height="18" rx="2.5" /><path d="M11 18h2" /></>,
   menu: <path d="M4 7h16M4 12h16M4 17h16" />,
   keyboard: <><rect x="3" y="6" width="18" height="12" rx="2" /><path d="M7 10h.1M10 10h.1M13 10h.1M16 10h.1M8 14h8" /></>,
-  eye: <><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12Z" /><circle cx="12" cy="12" r="3" /></>
+  eye: <><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12Z" /><circle cx="12" cy="12" r="3" /></>,
+  eyeOff: <><path d="M3.5 3.5l17 17" /><path d="M10.4 5.6c.5-.1 1-.1 1.6-.1 6 0 9.5 6.5 9.5 6.5a16.5 16.5 0 0 1-2.7 3.4M6.6 6.7C4 8.4 2.5 12 2.5 12S6 18.5 12 18.5c1.9 0 3.5-.6 4.9-1.5" /><path d="M9.9 9.9a3 3 0 0 0 4.2 4.2" /></>,
+  bot: <><rect x="4.5" y="8" width="15" height="11" rx="2.5" /><path d="M12 5v3M9.5 13h.1M14.5 13h.1M2.5 12.5v3M21.5 12.5v3" /><circle cx="12" cy="4" r="1" /></>
 };
 
 export default function Icon({ name, size, className, title, strokeWidth = 1.75 }) {

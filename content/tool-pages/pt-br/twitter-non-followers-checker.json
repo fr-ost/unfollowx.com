@@ -67,6 +67,25 @@
       }
     ]
   },
+  "more": {
+    "eyebrow": "Antes de deixar de seguir",
+    "title": "Nem todo mundo que não segue você precisa sair",
+    "intro": "Desde a versão 7.4, há opções mais suaves para as contas que deixam você em dúvida.",
+    "cards": [
+      {
+        "title": "Sugeridas: comece pelos casos mais claros",
+        "text": "A aba “Sugeridas” classifica as contas que mais vale a pena deixar de seguir, como as que não seguem você de volta e pararam de postar ou parecem abandonadas. Ela mostra o motivo de cada uma, e nada é selecionado automaticamente."
+      },
+      {
+        "title": "Silencie sem deixar de seguir",
+        "text": "Continue seguindo uma conta que não segue você de volta, mas pare de ver os posts dela. Silencie a sua seleção em uma tarefa em ritmo controlado e tire o silêncio quando quiser, no Histórico."
+      },
+      {
+        "title": "Continue lendo depois de deixar de seguir",
+        "text": "Com a opção “Continuar lendo as contas que você deixa de seguir” ativada, cada conta vai para uma lista privada do X antes do unfollow. Assim, você ainda pode ler os posts dela por lá."
+      }
+    ]
+  },
   "methods": {
     "eyebrow": "Suas opções",
     "title": "Verificador vs. verificação manual",
@@ -129,6 +148,13 @@
         "q": "Posso ver quem não segue de volta pelo celular?",
         "a": [
           "Não com o UnfollowX Pro: ele é uma extensão do Chrome para computador. Os resultados valem para a sua conta em qualquer lugar, então você pode revisar no computador e continuar usando o X no celular."
+        ]
+      },
+      {
+        "id": "first",
+        "q": "Quais contas que não me seguem de volta devo deixar de seguir primeiro?",
+        "a": [
+          "Comece pela aba “Sugeridas”, na página Seguindo. Ela classifica as contas que mais vale a pena deixar de seguir, como as que não seguem você de volta e pararam de postar ou parecem abandonadas, e mostra o motivo de cada uma. Sua lista branca e suas Regras para manter continuam valendo, e nada é selecionado automaticamente."
         ]
       }
     ]

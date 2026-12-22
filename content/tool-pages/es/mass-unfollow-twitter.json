@@ -89,6 +89,25 @@
       }
     ]
   },
+  "more": {
+    "eyebrow": "Más que dejar de seguir",
+    "title": "Empieza por las mejores candidatas, o no dejes de seguir a nadie",
+    "intro": "Desde la versión 7.4, UnfollowX Pro puede ordenar a quién conviene dejar de seguir primero, silenciar cuentas en lugar de dejar de seguirlas y guardar las que dejas de seguir en una lista privada para que puedas seguir leyéndolas.",
+    "cards": [
+      {
+        "title": "Sugeridas: a quién dejar de seguir primero",
+        "text": "La pestaña Sugeridas ordena las cuentas que más conviene dejar de seguir: las que no te siguen, ya no publican o parecen abandonadas. Cada fila explica por qué. Tu lista blanca y tus Reglas para conservar se siguen aplicando, y no se selecciona nada por ti."
+      },
+      {
+        "title": "Silenciar en lugar de dejar de seguir",
+        "text": "Continúa siguiendo a alguien, pero deja de ver sus publicaciones y respuestas. Silenciar también es una tarea a ritmo controlado, con las mismas pausas y el mismo límite diario que dejar de seguir. No se le avisa, y puedes quitarle el silencio desde el Historial."
+      },
+      {
+        "title": "Dejar de seguir, pero seguir leyendo",
+        "text": "Activa «Seguir leyendo las cuentas que dejas de seguir» y cada cuenta se añade a una lista privada de X, visible solo para ti, antes de dejar de seguirla. Si la lista está llena o X se niega a añadir una cuenta, la tarea se detiene."
+      }
+    ]
+  },
   "pace": {
     "eyebrow": "Ritmo seguro",
     "title": "Ritmo controlado cada vez que dejas de seguir en bloque",
@@ -239,6 +258,13 @@
         "q": "¿Puedo pausar o detener una tarea a mitad de camino?",
         "a": [
           "Sí. Pausa, reanuda o detén la tarea desde la ventana emergente o el panel, o pulsa Alt + Shift + S para una parada de emergencia. Las tareas siguen en segundo plano si cambias de pestaña o cierras la ventana emergente."
+        ]
+      },
+      {
+        "id": "mute",
+        "q": "¿Puedo silenciar cuentas en lugar de dejar de seguirlas?",
+        "a": [
+          "Sí, desde la versión 7.4. Selecciona las cuentas y elige Silenciar seleccionadas (o pulsa M). Las sigues siguiendo, sus publicaciones y respuestas dejan de aparecer en tu cronología y no se les avisa. Silenciar usa el mismo ritmo, las mismas pausas y el mismo límite diario que dejar de seguir, y puedes quitarles el silencio desde la pestaña Silenciadas del Historial."
         ]
       }
     ]

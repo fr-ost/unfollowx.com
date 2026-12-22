@@ -79,6 +79,25 @@
       "caption": "La ventana emergente te avisa cuando alguien te deja de seguir (modo oscuro, cuenta de ejemplo)"
     }
   },
+  "more": {
+    "eyebrow": "Menos trabajo cada semana",
+    "title": "Una revisión semanal y una lista de seguidores más limpia",
+    "intro": "Desde la versión 7.4 el rastreador puede revisar tus seguidores en el horario que elijas y ayudarte a quitar a los que no quieras.",
+    "cards": [
+      {
+        "title": "Revisión semanal (opcional)",
+        "text": "Elige un día y una hora: una vez a la semana, UnfollowX Pro escanea y revisa tus seguidores, y luego te muestra quién te dejó de seguir. Solo lee y, si a esa hora no hay ninguna pestaña de X abierta, espera a que abras una."
+      },
+      {
+        "title": "Quitar seguidores spam y bots",
+        "text": "La pestaña Posibles bots encuentra seguidores que parecen spam o bots y te muestra los motivos: sin foto de perfil ni bio, un usuario lleno de números, sin publicaciones o una cuenta recién creada. Quítalos en una tarea a ritmo controlado; después no aparecerán como «te dejaron de seguir»."
+      },
+      {
+        "title": "Copia de seguridad de tus datos de seguidores",
+        "text": "La opción «Hacer copia de seguridad de todo» guarda en un solo archivo tus instantáneas de seguidores, el historial, las listas blancas, los grupos y los ajustes, para que puedas pasarlos a otro equipo o navegador. Restaurar solo añade: nunca borra nada."
+      }
+    ]
+  },
   "faq": {
     "eyebrow": "Preguntas",
     "title": "Sobre el rastreador de seguidores",
@@ -116,6 +135,13 @@
         "q": "¿El rastreo de seguidores es gratis?",
         "a": [
           "Sí. Todas las funciones de UnfollowX Pro son gratis para siempre, sin suscripción ni nivel premium."
+        ]
+      },
+      {
+        "id": "checkin",
+        "q": "¿Puede revisar mis seguidores automáticamente?",
+        "a": [
+          "Sí, siempre que actives la revisión semanal en Ajustes → Seguidores y notificaciones. Una vez a la semana escanea y revisa tus seguidores, y luego te muestra quién te dejó de seguir en la página Resumen, en la ventana emergente y con una notificación, si las tienes activadas. Solo lee: nunca deja de seguir, silencia ni quita a nadie."
         ]
       }
     ]

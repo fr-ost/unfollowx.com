@@ -89,6 +89,25 @@
       }
     ]
   },
+  "more": {
+    "eyebrow": "Takipten çıkmaktan fazlası",
+    "title": "En uygun adaylarla başla ya da hiç takipten çıkma",
+    "intro": "7.4 sürümünden bu yana UnfollowX Pro, önce takipten çıkmaya en değer hesapları sıralayabilir. Ayrıca hesapları takipten çıkmak yerine sessize alabilir ve takipten çıktığın hesapları okumaya devam edebilmen için gizli bir listede tutabilir.",
+    "cards": [
+      {
+        "title": "Önerilen: önce takipten çıkılacaklar",
+        "text": "“Önerilen” sekmesi, takipten çıkmaya en değer hesapları sıralar: seni geri takip etmeyenler, sessizleşenler ya da terk edilmiş görünenler. Her satırda nedeni gösterilir. Beyaz listen ve Tutma kuralların yine geçerlidir. Senin yerine hiçbir hesap seçilmez."
+      },
+      {
+        "title": "Takipten çıkmak yerine sessize al",
+        "text": "Birini takip etmeye devam et, ama gönderilerini ve yanıtlarını artık görme. Sessize alma da kontrollü hızda bir işlemdir: takipten çıkmayla aynı molalar, aynı günlük sınır. Karşı tarafa haber verilmez ve sesini Geçmiş'ten açabilirsin."
+      },
+      {
+        "title": "Takipten çık, ama okumaya devam et",
+        "text": "“Takipten çıktığın hesapları okumaya devam et” ayarını açarsan her hesap, takipten çıkarılmadan önce yalnızca senin görebildiğin gizli bir X listesine eklenir. Liste doluysa ya da X bir hesabı eklemeyi reddederse işlem durur."
+      }
+    ]
+  },
   "pace": {
     "eyebrow": "Güvenli hız",
     "title": "Her toplu takipten çıkmada yerleşik hız kontrolü",
@@ -239,6 +258,13 @@
         "q": "Bir işlemi yarıda duraklatabilir ya da durdurabilir miyim?",
         "a": [
           "Evet. Açılır pencereden ya da panelden duraklat, devam ettir veya durdur; acil durdurma için Alt + Shift + S'ye bas. Sekme değiştirsen ya da açılır pencereyi kapatsan da işlemler arka planda devam eder."
+        ]
+      },
+      {
+        "id": "mute",
+        "q": "Hesapları takipten çıkmak yerine sessize alabilir miyim?",
+        "a": [
+          "Evet, 7.4 sürümünden bu yana. Hesapları seç ve “Seçilenleri sessize al” düğmesine tıkla (ya da M tuşuna bas). Onları takip etmeye devam edersin, gönderileri ve yanıtları zaman akışında görünmez olur ve onlara haber verilmez. Sessize alma, takipten çıkmayla aynı hız ayarlarını, molaları ve günlük sınırı kullanır. Seslerini Geçmiş'teki “Sessize alınanlar” sekmesinden açabilirsin."
         ]
       }
     ]

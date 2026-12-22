@@ -67,6 +67,25 @@
       }
     ]
   },
+  "more": {
+    "eyebrow": "Antes de dejar de seguir",
+    "title": "No todas las cuentas que no te siguen sobran",
+    "intro": "Desde la versión 7.4 hay opciones menos drásticas para las cuentas sobre las que tienes dudas.",
+    "cards": [
+      {
+        "title": "Sugeridas: empieza por los casos más claros",
+        "text": "La pestaña Sugeridas ordena las cuentas que más conviene dejar de seguir, como las que no te siguen y ya no publican o parecen abandonadas, y explica el motivo de cada una. No se selecciona nada por ti."
+      },
+      {
+        "title": "Silenciar sin dejar de seguir",
+        "text": "Continúa siguiendo a una cuenta que no te sigue, pero deja de ver sus publicaciones. Silencia las cuentas seleccionadas en una tarea a ritmo controlado y quítales el silencio cuando quieras desde el Historial."
+      },
+      {
+        "title": "Seguir leyendo después de dejar de seguir",
+        "text": "Con «Seguir leyendo las cuentas que dejas de seguir» activado, cada cuenta se añade a una lista privada de X antes de dejar de seguirla, así que puedes seguir leyéndola allí."
+      }
+    ]
+  },
   "methods": {
     "eyebrow": "Tus opciones",
     "title": "Comprobador frente a revisión manual",
@@ -129,6 +148,13 @@
         "q": "¿Puedo ver quién no me sigue desde el teléfono?",
         "a": [
           "Con UnfollowX Pro no: es una extensión de Chrome para escritorio. Los resultados se aplican a tu cuenta en todas partes, así que puedes revisarlos en tu equipo y seguir usando X en el teléfono."
+        ]
+      },
+      {
+        "id": "first",
+        "q": "¿Qué cuentas que no me siguen debería dejar de seguir primero?",
+        "a": [
+          "Empieza por la pestaña Sugeridas de la página Siguiendo. Ordena las cuentas que más conviene dejar de seguir, como las que no te siguen y ya no publican o parecen abandonadas, y explica el motivo de cada una. Tu lista blanca y tus Reglas para conservar se siguen aplicando, y no se selecciona nada por ti."
         ]
       }
     ]

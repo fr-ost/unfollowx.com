@@ -67,6 +67,25 @@
       }
     ]
   },
+  "more": {
+    "eyebrow": "Sebelum Anda unfollow",
+    "title": "Tidak semua yang tidak mengikuti balik harus Anda unfollow",
+    "intro": "Sejak versi 7.4, ada pilihan yang lebih lunak untuk akun yang masih membuat Anda ragu.",
+    "cards": [
+      {
+        "title": "Disarankan: mulai dari kasus yang paling jelas",
+        "text": "Tab Disarankan mengurutkan akun yang paling layak berhenti diikuti, misalnya akun yang tidak mengikuti balik dan sudah lama diam atau tampak terbengkalai, serta menjelaskan alasan masing-masing. Tidak ada yang dipilihkan untuk Anda."
+      },
+      {
+        "title": "Bisukan saja",
+        "text": "Tetap ikuti akun yang tidak mengikuti Anda balik tanpa harus melihat postingannya lagi. Bisukan akun pilihan Anda dalam proses bertahap, dan batalkan bisukan kapan saja dari Riwayat."
+      },
+      {
+        "title": "Tetap membaca setelah berhenti mengikuti",
+        "text": "Saat “Tetap baca akun yang Anda berhenti ikuti” aktif, setiap akun masuk ke daftar X pribadi sebelum berhenti diikuti, jadi Anda tetap bisa membacanya di sana."
+      }
+    ]
+  },
   "methods": {
     "eyebrow": "Pilihan Anda",
     "title": "Alat cek vs cek manual",
@@ -129,6 +148,13 @@
         "q": "Bisakah saya mengecek siapa yang tidak mengikuti balik di ponsel?",
         "a": [
           "Tidak dengan UnfollowX Pro, karena ini ekstensi Chrome untuk desktop. Hasilnya berlaku untuk akun Anda di mana saja, jadi Anda bisa meninjau di komputer dan tetap memakai X di ponsel."
+        ]
+      },
+      {
+        "id": "first",
+        "q": "Di antara yang tidak mengikuti balik, siapa yang sebaiknya saya unfollow lebih dulu?",
+        "a": [
+          "Mulailah dari tab Disarankan di halaman Mengikuti. Tab ini mengurutkan akun yang paling layak berhenti diikuti, misalnya yang tidak mengikuti Anda balik dan sudah lama diam atau tampak terbengkalai, serta menjelaskan alasan masing-masing. Daftar putih dan Aturan pertahankan Anda tetap berlaku, dan tidak ada yang dipilihkan untuk Anda."
         ]
       }
     ]

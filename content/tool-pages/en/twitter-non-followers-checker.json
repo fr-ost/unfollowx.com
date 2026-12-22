@@ -67,6 +67,25 @@
       }
     ]
   },
+  "more": {
+    "eyebrow": "Before you unfollow",
+    "title": "Not every non-follower has to go",
+    "intro": "Since version 7.4 there are gentler options for the accounts you’re unsure about.",
+    "cards": [
+      {
+        "title": "Suggested: start with the clearest cases",
+        "text": "The Suggested tab ranks the accounts most worth unfollowing, such as non-followers who have gone quiet or look abandoned, and says why for each one. Nothing is selected for you."
+      },
+      {
+        "title": "Mute instead",
+        "text": "Keep following an account that doesn’t follow you back but stop seeing its posts. Mute your selection in a paced run, and unmute any time from History."
+      },
+      {
+        "title": "Keep reading after you unfollow",
+        "text": "With “Keep reading the accounts you unfollow” on, each account goes to a private X list before it’s unfollowed, so you can still read it there."
+      }
+    ]
+  },
   "methods": {
     "eyebrow": "Your options",
     "title": "Checker vs checking by hand",
@@ -129,6 +148,13 @@
         "q": "Can I check non-followers on my phone?",
         "a": [
           "Not with UnfollowX Pro; it’s a desktop Chrome extension. The results apply to your account everywhere, so you can review on a computer and keep using X on mobile."
+        ]
+      },
+      {
+        "id": "first",
+        "q": "Which non-followers should I unfollow first?",
+        "a": [
+          "Start with the Suggested tab on the Following page. It ranks the accounts most worth unfollowing, such as people who don’t follow you back and have gone quiet or look abandoned, and says why for each one. Your whitelist and Keep rules still apply, and nothing is selected for you."
         ]
       }
     ]

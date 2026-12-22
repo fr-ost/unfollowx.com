@@ -79,6 +79,25 @@
       "caption": "O pop-up avisa quando alguém deixa de seguir você (modo escuro, conta de exemplo)"
     }
   },
+  "more": {
+    "eyebrow": "Menos trabalho toda semana",
+    "title": "Uma revisão semanal e uma lista de seguidores mais limpa",
+    "intro": "Desde a versão 7.4, o monitor pode verificar seus seguidores no dia e horário que você escolher e ajudar você a remover seguidores indesejados.",
+    "cards": [
+      {
+        "title": "Revisão semanal (opcional)",
+        "text": "Escolha um dia e um horário. Uma vez por semana, o UnfollowX Pro escaneia e verifica seus seguidores e, em seguida, mostra quem deixou de seguir você. Ele só lê. Se nenhuma aba do X estiver aberta nessa hora, ele espera até você abrir uma."
+      },
+      {
+        "title": "Remova seguidores spam e bots",
+        "text": "A aba “Prováveis bots” encontra seguidores que parecem spam ou bots, com os motivos: sem foto nem bio, nome de usuário cheio de números, nenhum post ou conta recém-criada. Remova esses seguidores em uma tarefa em ritmo controlado. Eles não vão aparecer depois em “Deixaram de seguir você”."
+      },
+      {
+        "title": "Faça backup dos seus dados de seguidores",
+        "text": "A opção “Fazer backup de tudo” salva seus registros de seguidores, histórico, listas brancas, grupos e configurações em um único arquivo. Assim, você pode levar tudo para outro computador ou navegador. Restaurar só adiciona, nunca apaga."
+      }
+    ]
+  },
   "faq": {
     "eyebrow": "Perguntas",
     "title": "Sobre o monitor de seguidores",
@@ -116,6 +135,13 @@
         "q": "O monitoramento de seguidores é grátis?",
         "a": [
           "Sim. Todos os recursos do UnfollowX Pro são grátis para sempre, sem assinatura nem plano premium."
+        ]
+      },
+      {
+        "id": "checkin",
+        "q": "Ele pode verificar meus seguidores automaticamente?",
+        "a": [
+          "Sim, se você ativar a revisão semanal em Configurações → Seguidores e notificações. Uma vez por semana, ela escaneia e verifica seus seguidores. Depois, mostra quem deixou de seguir você na Visão geral, no pop-up e em uma notificação, se as notificações estiverem ativadas. Ela só lê: nunca deixa de seguir, silencia ou remove ninguém."
         ]
       }
     ]
