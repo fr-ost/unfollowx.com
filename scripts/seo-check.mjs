@@ -77,7 +77,23 @@ async function get(url, opts = {}) {
 // ---------- JSON-LD shape validation ----------
 const types = (n) => [].concat(n['@type'] || []);
 const need = (path, node, keys) => keys.forEach((k) => { if (node[k] === undefined || node[k] === '' || (Array.isArray(node[k]) && !node[k].length)) fail(path, `${types(node).join('/')} missing "${k}"`); });
+// Google wants every date in structured data as a date-time with a timezone
+// (Search Console: "Invalid datetime value", "missing a timezone"). Checked at
+// any depth, so a VideoObject nested in SoftwareApplication.video counts too.
+const DATETIME = /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}(?::\d{2}(?:\.\d+)?)?(?:Z|[+-]\d{2}:?\d{2})$/;
+const DATE_PROPS = ['uploadDate', 'datePublished', 'dateModified', 'dateCreated', 'startDate', 'endDate', 'expires'];
+function checkDates(path, value, parentType) {
+  if (Array.isArray(value)) { value.forEach((v) => checkDates(path, v, parentType)); return; }
+  if (!value || typeof value !== 'object') return;
+  const here = [].concat(value['@type'] || parentType || '?').join('/');
+  for (const [k, v] of Object.entries(value)) {
+    if (DATE_PROPS.includes(k) && typeof v === 'string' && !DATETIME.test(v)) fail(path, `${here} ${k} "${v}" needs a time and timezone (ISO 8601 date-time)`);
+    else if (v && typeof v === 'object') checkDates(path, v, here);
+  }
+}
+
 function validateNode(path, node, pageText) {
+  checkDates(path, node, '');
   const t = types(node);
   if (!t.length) { fail(path, 'JSON-LD node without @type'); return; }
   if (t.includes('FAQPage')) {

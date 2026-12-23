@@ -6,6 +6,7 @@ import JsonLd from '@/components/JsonLd';
 import { latestRelease, releaseDate, releases } from '@/lib/changelog';
 import { SOFTWARE_ID, WEBSITE_ID, buildMetadata } from '@/lib/seo';
 import { STORE_URL, absoluteUrl } from '@/lib/site';
+import { isoDateTime } from '@/lib/dates';
 
 const PATH = '/changelog';
 
@@ -26,7 +27,7 @@ export default function ChangelogPage() {
     name: 'UnfollowX Pro changelog',
     isPartOf: { '@id': WEBSITE_ID },
     about: { '@id': SOFTWARE_ID },
-    dateModified: latestRelease.date,
+    dateModified: isoDateTime(latestRelease.date),
     inLanguage: 'en'
   };
 

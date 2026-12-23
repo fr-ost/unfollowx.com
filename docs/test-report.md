@@ -202,3 +202,9 @@ Run on the final build of branch `seo-geo-2026-12`. The before numbers come from
   - File names now end in `-v7-4`, so no cache can serve the 7.3 images. The local image optimizer was still doing so before the rename. The old URLs redirect (308) to the new files.
   - Checked: build, `seo:check` (0 failures) and lint pass, the image sitemap lists all 11 files, and the 7.4 images display on `/mass-unfollow-twitter` and `/features`.
 
+## Round 9: structured-data dates (2026-12-23)
+
+- **What Search Console reported** (Videos): "Invalid datetime value for uploadDate" and "Datetime property uploadDate is missing a timezone". The VideoObject sent the day only (`2026-11-06`). Three other date-only values had the same flaw: the SoftwareApplication, `/changelog` and `/alternatives` `dateModified`.
+- **Fix:** `lib/dates.js` writes a calendar day as the start of that day in UTC (`2026-11-06T00:00:00.000Z`). A value that already has a time and timezone passes through unchanged. Blog dates already had a time and timezone.
+- **New `seo:check` rule:** it fails on any `uploadDate`, `datePublished`, `dateModified`, `dateCreated`, `startDate`, `endDate` or `expires` without a time and timezone, at any depth. Against the previous build it reported the video on `/`, `/setup` and `/mass-unfollow-twitter`, plus the three `dateModified` values. On the fixed build: 55 URLs, 0 failures. Lint: clean.
+

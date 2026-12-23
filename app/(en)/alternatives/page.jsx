@@ -7,6 +7,7 @@ import InstallLink from '@/components/InstallLink';
 import JsonLd from '@/components/JsonLd';
 import { SOFTWARE_ID, WEBSITE_ID, buildMetadata } from '@/lib/seo';
 import { absoluteUrl } from '@/lib/site';
+import { isoDateTime } from '@/lib/dates';
 
 const PATH = '/alternatives';
 
@@ -53,7 +54,7 @@ export default function AlternativesPage() {
       name: 'Twitter (X) unfollow tool alternatives',
       isPartOf: { '@id': WEBSITE_ID },
       about: { '@id': SOFTWARE_ID },
-      dateModified: '2026-12-02',
+      dateModified: isoDateTime('2026-12-02'),
       inLanguage: 'en'
     },
     {

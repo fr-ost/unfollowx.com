@@ -136,6 +136,7 @@ New `seo:check` rules:
 - fewer than 3 inbound links to a sitemap page;
 - a page's own share image missing from `<path>/opengraph-image`;
 - hreflang clusters that differ between the page and the sitemap.
+- (added 2026-12-23) a date in structured data without a time and timezone, after Search Console flagged the video's `uploadDate`.
 
 On `main` the new rules report 32 failures. On this branch: 55 URLs, 0 failures and 21 advisory warnings, all for title or description length.
 
