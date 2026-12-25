@@ -56,6 +56,17 @@ Before you select anything, look for quiet accounts that still earn their place:
 
 Add these to your whitelist (one tap on the shield) or use a Keep rule such as “keep verified accounts” or a keyword match. The [whitelist guide](/blog/how-to-whitelist-accounts-before-unfollowing-on-x) shows how.
 
+## Can you claim an inactive username on X?
+
+Usually not. X’s [inactive accounts page](https://help.x.com/en/rules-and-policies/inactive-x-accounts) says it cannot release inactive usernames at this time (checked December 2026). X asks people to log in at least every 30 days and says long inactivity can lead to an account being permanently removed, but that doesn’t put the username up for grabs.
+
+There are two exceptions:
+
+- **You own the trademark.** X points trademark owners to its trademark policy.
+- **You pay for one of X’s eligible plans.** X’s [Handle Marketplace](https://help.x.com/en/using-x/x-handle-marketplace) lets some paying subscribers request certain unused handles. X reviews each request and doesn’t approve all of them, as [TechCrunch reported](https://techcrunch.com/2025/10/20/x-to-launch-marketplace-for-buying-inactive-handles/) when it was announced in October 2025.
+
+No unfollow tool, ours included, can free up a username.
+
 ## Removing inactive accounts
 
 Select the accounts you want to remove on the Inactive tab and choose **Unfollow selected**. The run uses your usual pacing — random delays, breaks and a daily limit — and skips anyone protected by your whitelist or Keep rules. If you have a lot to remove, the [mass unfollow guide](/blog/how-to-mass-unfollow-accounts-on-x) explains how to choose a pace and what X’s limits mean.
