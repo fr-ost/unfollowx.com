@@ -36,6 +36,11 @@ const tasks = [
     tool: { label: 'Mass unfollow tool', href: '/mass-unfollow-twitter' }
   },
   {
+    icon: 'smartphone', tone: '', title: 'Unfollow from your phone',
+    answer: 'X’s iPhone and Android apps have no bulk unfollow button. Unfollow a few accounts by hand in the app, or do a large cleanup on a computer: the changes apply to the same X account.',
+    guides: ['mass-unfollow-on-x-from-phone', 'how-to-unfollow-on-twitter']
+  },
+  {
     icon: 'shield', tone: 'green', title: 'Protect accounts before a cleanup',
     answer: 'Add friends and must-read accounts to a whitelist and use rules for groups — verified, private, big accounts, keywords, recent follows. Then check which accounts are protected before you start.',
     guides: ['how-to-whitelist-accounts-before-unfollowing-on-x', 'how-to-recover-from-an-accidental-unfollow-on-x']

@@ -84,7 +84,7 @@ Unfollowed someone by accident? Open their profile and tap **Follow** again. Our
 
 ## Need to unfollow hundreds at once?
 
-X’s apps only let you unfollow one account at a time. That’s fine for a few profiles. Clearing out a few hundred by hand means hundreds of clicks, and it’s easy to unfollow someone you meant to keep.
+X’s apps only let you unfollow one account at a time, and [that includes the apps on your phone](/blog/mass-unfollow-on-x-from-phone). That’s fine for a few profiles. Clearing out a few hundred by hand means hundreds of clicks, and it’s easy to unfollow someone you meant to keep.
 
 [UnfollowX Pro](/mass-unfollow-twitter) is a free Chrome extension built for that job. It scans your whole following list in about a minute, marks who doesn’t follow you back, lets you filter by inactivity, missing profile photo or post count, and protects anyone on your whitelist. Then it unfollows your selection at a measured pace, with random delays, breaks and a daily limit you control. No password and no subscription are needed.
 
