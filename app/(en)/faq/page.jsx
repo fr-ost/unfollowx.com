@@ -40,7 +40,7 @@ export default function FaqPage() {
           <aside className="faq-side" aria-label="Help">
             <div className="card">
               <h2>New here?</h2>
-              <p>The setup guide walks through installation and your first scan in about five minutes.</p>
+              <p>The setup guide walks through installation and your first scan in about five minutes. For one job at a time, use the <Link href="/guides">task-by-task guides</Link>.</p>
               <Link className="text-link" href="/setup" data-cta="Setup guide" data-cta-location="faq_aside" style={{ marginTop: 12 }}>Read the setup guide <Icon name="arrowRight" className="arrow" size={15} /></Link>
             </div>
           </aside>

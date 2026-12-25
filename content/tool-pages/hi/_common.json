@@ -13,7 +13,7 @@
     ],
     "platform": [
       "प्लैटफ़ॉर्म",
-      "डेस्कटॉप पर Google Chrome {minChrome} या उसके बाद का वर्ज़न"
+      "कंप्यूटर पर Google Chrome {minChrome} या उसके बाद का वर्ज़न, या Microsoft Edge"
     ],
     "connect": [
       "यह कैसे जुड़ता है",

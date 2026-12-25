@@ -1,0 +1,282 @@
+{
+  "meta": {
+    "title": "Massen-Entfolgen auf Twitter (X), kostenlos | UnfollowX Pro",
+    "description": "Massen-Entfolgen auf Twitter (X), kostenlos: Filtere Nicht-Follower und inaktive Konten, entfolge in sicherem Tempo mit Pausen und Tageslimit. Ohne Passwort."
+  },
+  "breadcrumb": "Massen-Entfolgen auf Twitter",
+  "eyebrow": "Kostenloses Chrome-Tool zum Massen-Entfolgen",
+  "h1": [
+    "Massen-Entfolgen auf ",
+    "Twitter (X)"
+  ],
+  "lead": "Mit UnfollowX Pro kannst du auf Twitter (X) kostenlos massenhaft entfolgen, ohne Bezahlversion. Scanne die Konten, denen du folgst, filtere Nicht-Follower und inaktive Profile, schütze die Menschen, die dir wichtig sind, und entfolge dann vielen Konten auf einmal, in sicherem, menschlichem Tempo. Es läuft in Chrome oder Edge am Computer, nicht auf dem Handy, und fragt nie nach deinem Passwort.",
+  "points": [
+    "Für immer kostenlos: kein Abo, keine Premium-Version",
+    "Zufällige Abstände, Pausen und ein Tageslimit bei jedem Durchlauf",
+    "Konten auf der Whitelist wird nie entfolgt, in keinem Modus"
+  ],
+  "heroShot": {
+    "alt": "Massen-Entfolgen auf Twitter (X) läuft: das Pop-up von UnfollowX Pro während eines Durchlaufs in sicherem Tempo, 127 von 408 entfolgt, nächstes Konto in 12 Sekunden, mit den Knöpfen „Pausieren“ und „Stoppen“",
+    "caption": "Ein Durchlauf in sicherem Tempo (echte Oberfläche, Beispielkonto)"
+  },
+  "what": {
+    "eyebrow": "Was es kann",
+    "title": "Ein Tool zum Massen-Entfolgen auf Twitter, das dir zuerst alles zeigt",
+    "paragraphs": [
+      "Auf der Website von X kannst du immer nur einem Konto auf einmal entfolgen. Für eine Handvoll Profile reicht das. Wenn du aber Hunderten Konten von Hand entfolgen willst, musst du ein Profil nach dem anderen öffnen, nachsehen, ob es dir zurückfolgt, und immer wieder auf „Entfolgen“ klicken.",
+      "UnfollowX Pro ist eine kostenlose Chrome-Erweiterung, die das Durchsehen für dich übernimmt. Ein einziger Scan, der nur liest, geht deine ganze Liste „Folge ich“ durch und markiert jedes Konto als gegenseitig oder als Nicht-Follower. Danach filterst du die Liste, schützt alle, die du behalten willst, und startest einen Durchlauf. Er arbeitet deine Auswahl von selbst ab, während du etwas anderes machst.",
+      "An deinem Konto ändert sich nichts, bis du eine Aktion auswählst. Das Tempo jedes Durchlaufs kannst du sehen und anpassen. Du willst nur wissen, wer dir nicht zurückfolgt? Dann starte mit dem [kostenlosen Nicht-Follower-Check](/twitter-non-followers-checker)."
+    ],
+    "shot": {
+      "alt": "Vielen Twitter-Konten auf einmal entfolgen: Seite „Folge ich“ in UnfollowX Pro mit dem Tab „Folgen dir nicht zurück“, Schnellfiltern, Whitelist-Schilden und einer Leiste, um die ausgewählten Konten zu behalten, zu exportieren oder ihnen zu entfolgen",
+      "caption": "Seite „Folge ich“: erst filtern, auswählen und schützen, dann entfolgen (Beispielkonten)"
+    }
+  },
+  "steps": {
+    "eyebrow": "So funktioniert es",
+    "title": "In 3 Schritten massenhaft entfolgen auf Twitter (X)",
+    "intro": "Die meisten Listen sind in etwa einer Minute gescannt. Das Entfolgen selbst dauert mit Absicht länger. Genau darum geht es.",
+    "items": [
+      {
+        "name": "UnfollowX Pro installieren und X öffnen",
+        "text": "Füge die kostenlose Erweiterung aus dem Chrome Web Store hinzu. Öffne dann x.com (oder twitter.com) in Chrome und sei dabei mit dem Konto angemeldet, das du aufräumen willst. Du gibst kein Passwort weiter und musst dich nirgends registrieren."
+      },
+      {
+        "name": "Scannen und filtern, wem du entfolgen willst",
+        "text": "Klick auf das Symbol der Erweiterung und dann auf „Meine Liste ‚Folge ich‘ scannen“. Der Scan liest nur. Öffne „Prüfen & auswählen“, um die Liste zu filtern (Nicht-Follower, inaktive Konten, kein Profilbild, ohne blauen Haken, wenige Posts), und schütze mit dem Whitelist-Schild, wen du behalten willst."
+      },
+      {
+        "name": "Entfolgen in sicherem Tempo starten",
+        "text": "Klick auf „N Nicht-Followern entfolgen“ oder entfolge nur deiner Auswahl. Der Durchlauf arbeitet im Hintergrund, mit zufälligen Abständen, Pausen und deinem Tageslimit. Konten auf der Whitelist überspringt er, und du kannst ihn jederzeit pausieren oder stoppen."
+      }
+    ],
+    "note": "Du willst es ausführlich, von der Auswahl einer Gruppe bis zum Blick in den Verlauf? Lies die Schritt-für-Schritt-Anleitung: [massenhaft entfolgen auf Twitter (X)](/blog/how-to-mass-unfollow-accounts-on-x). Jeden Knopf und jede Einstellung erklärt die [Anleitung zur Einrichtung von UnfollowX Pro](/setup).",
+    "howToName": "Mit UnfollowX Pro massenhaft entfolgen auf Twitter (X)",
+    "howToDescription": "Scanne deine Liste „Folge ich“, filtere, wem du entfolgen willst, schütze Konten mit einer Whitelist und entfolge auf Twitter (X) vielen Konten in sicherem Tempo.",
+    "howToTools": [
+      "Google Chrome ab Version {minChrome} (Desktop)",
+      "Chrome-Erweiterung UnfollowX Pro"
+    ]
+  },
+  "filters": {
+    "eyebrow": "Filter",
+    "title": "Wähle genau aus, wem du entfolgst",
+    "intro": "Die meisten wollen nicht jedem Nicht-Follower entfolgen. Nachrichtenseiten, Fachleute und Creator folgen selten zurück. Mit Filtern wird aus einer langen Liste eine kurze, durchdachte.",
+    "items": [
+      {
+        "title": "Nicht-Follower",
+        "text": "Der Tab „Folgen dir nicht zurück“ zeigt jedes Konto, das dir nicht folgt. Grundlage ist die Angabe „Folgt dir“ von X selbst. Konten, die dir zurückfolgen, stehen in einem eigenen Tab: „Gegenseitig“."
+      },
+      {
+        "title": "Inaktiv: 30, 90, 180 Tage oder 1 Jahr",
+        "text": "Filtere nach dem neuesten Post, der neuesten Antwort oder dem neuesten Repost, den die Erweiterung lesen kann. Lässt sich das Datum nicht lesen, steht das Konto unter „Nicht verfügbar“. Geraten wird nie."
+      },
+      {
+        "title": "Kein Profilbild",
+        "text": "Ein Schnellfilter findet Konten, die noch das Standardbild nutzen. Oft sind das verlassene Profile oder Wegwerfkonten."
+      },
+      {
+        "title": "Ohne blauen Haken (nicht verifiziert)",
+        "text": "Der Tab „Ohne blauen Haken“ zeigt Konten ohne den blauen Haken von X Premium. Alte Haken und Haken von Organisationen sind markiert, nicht ausgeblendet."
+      },
+      {
+        "title": "Wenige Posts",
+        "text": "Unter 10 Posts, unter 50 Follower oder folgt 10× mehr Konten, als ihm folgen: Schnellfilter für Konten mit wenig Aktivität."
+      },
+      {
+        "title": "Und mehr",
+        "text": "Follower-Zahl von bis, Verhältnis Folgt ÷ Follower, Beitrittsdatum, Bio enthält / enthält nicht, Schriftsystem, Suche nach Name oder Nutzername und gespeicherte Gruppen."
+      }
+    ]
+  },
+  "more": {
+    "eyebrow": "Mehr als Entfolgen",
+    "title": "Fang mit den besten Kandidaten an, oder entfolge gar nicht",
+    "intro": "Seit Version 7.4 kann UnfollowX Pro ordnen, wem du zuerst entfolgen solltest, Konten stummschalten, statt ihnen zu entfolgen, und Konten, denen du entfolgst, in einer privaten Liste für dich lesbar halten.",
+    "cards": [
+      {
+        "title": "Vorgeschlagen: wem du zuerst entfolgen solltest",
+        "text": "Der Tab „Vorgeschlagen“ ordnet die Konten, bei denen sich das Entfolgen am meisten lohnt: Leute, die dir nicht zurückfolgen, still geworden sind oder verlassen wirken. In jeder Zeile steht, warum. Deine Whitelist und deine Behalten-Regeln gelten weiterhin, und nichts wird für dich ausgewählt."
+      },
+      {
+        "title": "Stummschalten statt entfolgen",
+        "text": "Folge jemandem weiter, aber sieh seine Posts und Antworten nicht mehr. Auch das Stummschalten läuft in sicherem Tempo, mit denselben Pausen und demselben Tageslimit wie das Entfolgen. Die Person wird nicht benachrichtigt, und du kannst die Stummschaltung im Verlauf wieder aufheben."
+      },
+      {
+        "title": "Entfolgen, aber weiterlesen",
+        "text": "Schalte „Konten, denen du entfolgst, weiterlesen“ ein. Dann kommt jedes Konto vor dem Entfolgen auf eine private X-Liste, die nur du siehst. Ist die Liste voll oder nimmt X ein Konto nicht an, stoppt der Durchlauf."
+      }
+    ]
+  },
+  "pace": {
+    "eyebrow": "Sicheres Tempo",
+    "title": "Eingebaute Tempobremse bei jedem Durchlauf",
+    "bullets": [
+      "**Zufällige Abstände** zwischen den Aktionen, damit ein Durchlauf nie in einem festen Takt läuft.",
+      "**Pausen** nach einer festgelegten Zahl von Aktionen.",
+      "**Ein Tageslimit** in einem gleitenden Zeitraum von 24 Stunden (standardmäßig {defaultDailyLimit}). Sobald wieder Platz ist, geht es automatisch weiter.",
+      "**Ruhezeit**, wenn X um langsameres Tempo bittet, und **Stopp**, wenn X dich bittet, dein Konto zu bestätigen.",
+      "**Notstopp** mit Alt + Shift + S."
+    ],
+    "table": {
+      "caption": "Tempostufen von UnfollowX Pro",
+      "preset": "Tempo",
+      "between": "Zwischen Aktionen",
+      "break": "Pause",
+      "daily": "Tageslimit",
+      "default": "(Standard)",
+      "every": "{rest} alle {n}"
+    },
+    "note": "**Ganz ehrlich:** X wendet auf jedes Konto eigene Limits und Regeln an, egal welches Tool du nutzt. Kein Tool kann garantieren, dass X ein Konto nie einschränkt. Fang mit „Sicher“ oder „Ausgewogen“ an, entfolge nicht Tausenden Konten auf einmal und hör auf, wenn X eine Warnung zeigt. Mehr dazu: [wie die Limits von X funktionieren](/faq#faq-rate-limits)."
+  },
+  "compare": {
+    "eyebrow": "Vergleich",
+    "title": "Von Hand entfolgen oder mit UnfollowX Pro",
+    "intro": "Von Hand zu entfolgen ist kostenlos und für ein paar Konten völlig in Ordnung. Ab ein paar Dutzend spart ein Tool zum Massen-Entfolgen richtig Zeit.",
+    "caption": "Von Hand entfolgen auf X im Vergleich mit UnfollowX Pro",
+    "headers": [
+      "Aufgabe",
+      "Von Hand auf X",
+      "Mit UnfollowX Pro"
+    ],
+    "rows": [
+      [
+        "Sehen, wer dir zurückfolgt",
+        "Jedes Profil öffnen und nach „Folgt dir“ suchen",
+        "Jedes Konto ist nach einem Scan markiert, der nur liest"
+      ],
+      [
+        "Inaktive Konten finden",
+        "Jedes Profil öffnen und den letzten Post ansehen",
+        "Filter für 30 / 90 / 180 / 365 Tage"
+      ],
+      [
+        "300 Konten entfolgen",
+        "300 einzelne Klicks (plus Bestätigungen)",
+        "Gruppe auswählen, einmal starten"
+      ],
+      [
+        "Wichtige Konten schützen",
+        "Du musst selbst daran denken",
+        "Whitelist und Behalten-Regeln, vor jedem Entfolgen geprüft"
+      ],
+      [
+        "Tempo",
+        "So schnell, wie du klickst",
+        "Zufällige Abstände, Pausen und ein Tageslimit"
+      ],
+      [
+        "Protokoll der Änderungen",
+        "Keins",
+        "Verlauf mit Datum, CSV-Export und „Wieder folgen“"
+      ],
+      [
+        "Funktioniert auf dem Handy",
+        "Ja",
+        "Nein, nur Chrome {minChrome}+ am Desktop"
+      ],
+      [
+        "Kosten",
+        "Kostenlos",
+        "Kostenlos, kein Abo, keine Premium-Version"
+      ]
+    ],
+    "note": "Du vergleichst Tools? Sieh dir [die besten Tools zum Massen-Entfolgen auf Twitter (X)](/blog/best-free-x-unfollow-tools-what-to-look-for) an oder [alle Alternativen zu UnfollowX Pro](/alternatives), auch Circleboom. Du überlegst, Code in die Konsole einzufügen? Lies vorher, [was ein Twitter-Skript zum Massen-Entfolgen wirklich macht](/blog/twitter-mass-unfollow-script-vs-extension)."
+  },
+  "protect": {
+    "eyebrow": "Schutz",
+    "title": "Whitelist und Behalten-Regeln",
+    "paragraphs": [
+      "Klick bei einem Konto auf das Schild, um es auf deine **Whitelist** zu setzen. Konten auf der Whitelist lassen sich nicht auswählen, und ihnen wird nie entfolgt, in keinem Modus, auch nicht bei „Allen entfolgen“. Du kannst mehrere Nutzernamen oder Profillinks auf einmal einfügen oder eine Whitelist aus einer CSV- oder Textdatei importieren. Du siehst, wer hinzugefügt wird, bevor sich etwas ändert.",
+      "**Behalten-Regeln** schützen ganze Gruppen: verifizierte Konten, private Konten, Konten ab einer bestimmten Follower-Zahl, alle, bei denen Name, Nutzername oder Bio ein Stichwort enthält, und Konten, denen du in den letzten N Tagen gefolgt bist. Beides wird vor jedem einzelnen Entfolgen noch einmal geprüft, auch mitten im Durchlauf. Anleitung: [Konten vor dem Entfolgen auf die Whitelist setzen](/blog/how-to-whitelist-accounts-before-unfollowing-on-x)."
+    ],
+    "shot": {
+      "alt": "Behalten-Regeln in den Einstellungen von UnfollowX Pro, dem Entfolgen-Tool für Twitter: verifizierte Konten, private Konten, Konten ab einer Follower-Zahl, kürzlich gefolgte Konten und Treffer für Stichwörter behalten",
+      "caption": "Behalten-Regeln in den Einstellungen (echte Oberfläche)"
+    }
+  },
+  "privacy": {
+    "eyebrow": "Datenschutz",
+    "title": "Kein Passwort. Deine Listen bleiben auf deinem Computer.",
+    "text": "UnfollowX Pro arbeitet in der X-Sitzung, die du in Chrome schon nutzt. Deshalb fragt es nie nach deinem Passwort und meldet sich nie für dich an. Scans, Momentaufnahmen deiner Follower, deine Whitelist, die Einstellungen und der Verlauf liegen im Erweiterungsspeicher von Chrome auf deinem Gerät und werden nicht zum Entwickler hochgeladen. Anonyme Nutzungsstatistiken kannst du in den Einstellungen ausschalten, und ein Knopf löscht alle Daten der Erweiterung. Alle Details stehen in der [Datenschutzerklärung](/privacy)."
+  },
+  "faq": {
+    "eyebrow": "Fragen",
+    "title": "Massen-Entfolgen auf Twitter: häufige Fragen",
+    "items": [
+      {
+        "id": "free",
+        "q": "Ist UnfollowX Pro kostenlos?",
+        "a": [
+          "Ja. Alle Funktionen sind kostenlos, auch das Massen-Entfolgen, die Filter, die Whitelist, die Behalten-Regeln, der Verlauf und CSV. Es gibt keine Testphase, kein Abo, keine Premium-Version, und du musst keine Zahlungsdaten eingeben."
+        ]
+      },
+      {
+        "id": "allowed",
+        "q": "Ist Massen-Entfolgen auf Twitter / X erlaubt?",
+        "a": [
+          "Konten zu entfolgen gehört ganz normal zu X, und du darfst deine Liste „Folge ich“ aufräumen. Die Regeln von X richten sich aber gegen aggressives, massenhaftes oder wahlloses Folgen und Entfolgen und gegen „Follow Churn“ (folgen und wieder entfolgen, um Follower zu gewinnen). Was als aggressiv gilt, entscheidet X. Lies die [Automatisierungsregeln von X](https://help.x.com/en/rules-and-policies/x-automation) (geprüft im Dezember 2026) und räum in gemäßigtem Tempo auf."
+        ]
+      },
+      {
+        "id": "safe",
+        "q": "Ist Massen-Entfolgen auf X sicher?",
+        "a": [
+          "UnfollowX Pro ist darauf ausgelegt, dass du in gemäßigtem Tempo bleibst: zufällige Abstände zwischen den Aktionen, regelmäßige Pausen, ein gleitendes Tageslimit, eine Ruhezeit, wenn X um langsameres Tempo bittet, und ein kompletter Stopp, wenn X dich bittet, dein Konto zu bestätigen. Kein Tool kann garantieren, dass X ein Konto nie einschränkt. Fang deshalb mit dem Tempo „Sicher“ oder „Ausgewogen“ an und hör auf, wenn X eine Warnung zeigt."
+        ]
+      },
+      {
+        "id": "per-day",
+        "q": "Wie vielen Konten kann ich pro Tag entfolgen?",
+        "a": [
+          "UnfollowX Pro setzt keine eigene Obergrenze. Das Tageslimit in den Einstellungen ist eine Tempobremse, über die du selbst bestimmst: {presetList} in einem gleitenden Zeitraum von 24 Stunden (Standard ist „Ausgewogen“ mit {defaultDailyLimit}). Du kannst es anpassen oder ausschalten. Ist das Limit erreicht, wartet der Durchlauf und geht automatisch weiter. Das Hilfe-Center von X nennt ein [technisches Limit von 400 Konten, denen du pro Tag folgen kannst](https://help.x.com/en/using-x/x-follow-limit) (geprüft im Dezember 2026), aber keine eigene Tageszahl für das Entfolgen. Mehr dazu: [das Limit pro Tag beim Entfolgen auf Twitter (X)](/blog/x-twitter-unfollow-limit-per-day)."
+        ]
+      },
+      {
+        "id": "password",
+        "q": "Braucht es mein Passwort für Twitter / X?",
+        "a": [
+          "Nein. Die Erweiterung arbeitet in der X-Sitzung, in der du in Chrome schon angemeldet bist. Sie fragt nie nach deinem Passwort, speichert es nicht und sendet es nicht. Ein eigenes Kontosystem hat sie nicht."
+        ]
+      },
+      {
+        "id": "domains",
+        "q": "Funktioniert es auf twitter.com und x.com?",
+        "a": [
+          "Ja. UnfollowX Pro funktioniert auf x.com und auf twitter.com, mit dem neuen und dem klassischen Layout der X-Website. Es läuft in Chrome ab Version {minChrome} am Desktop. Chrome auf dem Handy unterstützt keine Erweiterungen."
+        ]
+      },
+      {
+        "id": "undo",
+        "q": "Kann ich Massen-Entfolgen rückgängig machen?",
+        "a": [
+          "Du kannst den Konten wieder folgen. Der Verlauf merkt sich jedes Konto, dem du mit der Erweiterung entfolgt bist, mit Datum. Wähle aus, wem du wieder folgen willst, und klick auf „Wieder folgen“. Damit folgst du dem Konto wieder, mehr von der alten Verbindung kommt nicht zurück. Private Konten erhalten eine neue Follower-Anfrage."
+        ]
+      },
+      {
+        "id": "stop",
+        "q": "Kann ich einen Durchlauf mittendrin pausieren oder stoppen?",
+        "a": [
+          "Ja. Pausiere, setze fort oder stoppe im Pop-up oder im Dashboard, oder drück Alt + Shift + S für den Notstopp. Durchläufe laufen im Hintergrund weiter, wenn du den Tab wechselst oder das Pop-up schließt."
+        ]
+      },
+      {
+        "id": "mute",
+        "q": "Kann ich Konten stummschalten, statt ihnen zu entfolgen?",
+        "a": [
+          "Ja, seit Version 7.4. Wähle die Konten aus und klick in der Auswahlleiste auf „Stummschalten“ (oder drück die Taste M). Du folgst ihnen weiter, ihre Posts und Antworten verschwinden aus deiner Timeline, und sie werden nicht benachrichtigt. Beim Stummschalten gelten dasselbe Tempo, dieselben Pausen und dasselbe Tageslimit wie beim Entfolgen. Aufheben kannst du es im Verlauf, im Tab „Stummgeschaltet“."
+        ]
+      }
+    ]
+  },
+  "guides": {
+    "eyebrow": "Passende Anleitungen",
+    "title": "Mehr wissen, bevor du groß aufräumst",
+    "note": "Auch nützlich: [allen auf einmal entfolgen](/blog/how-to-unfollow-everyone-on-x), [inaktive Konten finden](/blog/how-to-find-inactive-accounts-on-x) und [sehen, wer dir entfolgt ist](/x-follower-tracker)."
+  },
+  "cta": {
+    "title": "Massen-Entfolgen auf Twitter (X), in deinem Tempo.",
+    "text": "Für immer kostenlos. Zuerst ein Scan, der nur liest. Die Whitelist gilt immer, ein Passwort ist nicht nötig.",
+    "secondary": "Alle Funktionen ansehen"
+  }
+}

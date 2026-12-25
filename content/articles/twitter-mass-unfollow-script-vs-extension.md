@@ -19,11 +19,7 @@ The script then looks for every “Following” button on the page, clicks it, c
 - **No real pacing.** Many scripts use one fixed delay, or none at all. X’s [automation rules](https://help.x.com/en/rules-and-policies/x-automation) (checked December 2026) are against following or unfollowing in an aggressive, bulk or indiscriminate way, and clicking as fast as possible is exactly that pattern.
 - **No history and no undo.** When the page reloads, there is no record of who was unfollowed, so a mistake is hard to fix.
 - **They break when X changes its website.** Scripts depend on button labels and page structure. When X updates its web app, a script can stop working, or click something you didn’t intend.
-- **Pasting code is a security risk.** Code you paste into the console runs with your signed-in X session, so a malicious script could act as you. That is why browsers warn people not to paste code they don’t understand into the console.
-
-<!-- TODO(owner): link a primary source for the browser warning once it can be
-     opened (Chrome DevTools self-XSS protection, developer.chrome.com/blog/self-xss).
-     It could not be opened from this build environment (checked 2026-12-02). -->
+- **Pasting code is a security risk.** Code you paste into the console runs with your signed-in X session, so a malicious script could act as you. This trick has a name, self-XSS, and [Chrome’s developer tools stop and show a warning](https://developer.chrome.com/blog/self-xss) when someone who doesn’t normally use the console pastes code into it.
 
 ## When is a script fine to use?
 

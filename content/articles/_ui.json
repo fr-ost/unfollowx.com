@@ -1,0 +1,30 @@
+{
+  "_note": "Labels of the article page. Translations: content/articles/<locale>/_ui.json, same keys. {n}, {date} and {name} are filled by the page.",
+  "minRead": "{n} min read",
+  "updated": "Updated {date}",
+  "published": "Published {date}",
+  "byline": "By {name}, developer of UnfollowX Pro",
+  "onThisPage": "On this page",
+  "asideText": "Free forever. No subscription, no premium plan.",
+  "asideButton": "Add to Chrome: Free",
+  "ctaAria": "Try UnfollowX Pro",
+  "ctaTitle": "Try it with UnfollowX Pro, free forever",
+  "ctaText": "An extension for X in Chrome and Edge on a computer. No sign-up, no X password, no premium plan.",
+  "aboutAuthor": "About the author",
+  "writtenBy": "Written by",
+  "role": "Developer of UnfollowX Pro",
+  "aboutLink": "About UnfollowX Pro and its developer",
+  "disclaimer": "UnfollowX Pro is an independent product and is not affiliated with or endorsed by X Corp. X’s features, rules and limits can change; check [X’s help center](https://help.x.com) for the latest.",
+  "tools": {
+    "mass": ["Mass unfollow tool", "Bulk unfollow on Twitter (X) at a safe pace"],
+    "checker": ["Non-followers checker", "See who doesn’t follow you back"],
+    "setup": ["Setup guide", "Install and run your first scan"]
+  },
+  "read": "Read article",
+  "relatedEyebrow": "Keep reading",
+  "relatedTitle": "Related articles",
+  "endEyebrow": "Free forever",
+  "endTitle": "Do this in minutes with UnfollowX Pro.",
+  "endText": "Find non-followers, track unfollowers and clean up your following list at your own pace. No subscription, no premium unlocks.",
+  "languages": "Read this in"
+}

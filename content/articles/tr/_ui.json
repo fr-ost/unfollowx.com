@@ -1,0 +1,39 @@
+{
+  "_note": "Labels of the article page. Translations: content/articles/<locale>/_ui.json, same keys. {n}, {date} and {name} are filled by the page.",
+  "minRead": "{n} dk okuma",
+  "updated": "Güncelleme: {date}",
+  "published": "Yayın tarihi: {date}",
+  "byline": "Yazan: {name}, UnfollowX Pro geliştiricisi",
+  "onThisPage": "Bu sayfada",
+  "asideText": "Sonsuza dek ücretsiz. Abonelik yok, premium plan yok.",
+  "asideButton": "Chrome’a ekle: ücretsiz",
+  "ctaAria": "UnfollowX Pro’yu dene",
+  "ctaTitle": "UnfollowX Pro ile dene, sonsuza dek ücretsiz",
+  "ctaText": "X için bir eklenti, bilgisayarda Chrome ve Edge’de çalışır. Kayıt yok, X şifresi yok, premium plan yok.",
+  "aboutAuthor": "Yazar hakkında",
+  "writtenBy": "Yazan",
+  "role": "UnfollowX Pro geliştiricisi",
+  "aboutLink": "UnfollowX Pro ve geliştiricisi hakkında",
+  "disclaimer": "UnfollowX Pro bağımsız bir üründür. X Corp. ile bağlantılı değildir ve X Corp. tarafından onaylanmamıştır. X’in özellikleri, kuralları ve sınırları değişebilir; en güncel bilgi için [X’in yardım merkezine](https://help.x.com) bak.",
+  "tools": {
+    "mass": [
+      "Toplu takipten çıkma aracı",
+      "Twitter (X) üzerinde güvenli bir hızda toplu takipten çık"
+    ],
+    "checker": [
+      "Takip etmeyenleri bulma aracı",
+      "Seni kimin geri takip etmediğini gör"
+    ],
+    "setup": [
+      "Kurulum rehberi",
+      "Kur ve ilk taramanı yap"
+    ]
+  },
+  "read": "Yazıyı oku",
+  "relatedEyebrow": "Okumaya devam et",
+  "relatedTitle": "İlgili yazılar",
+  "endEyebrow": "Sonsuza dek ücretsiz",
+  "endTitle": "Bunu UnfollowX Pro ile dakikalar içinde yap.",
+  "endText": "Takip etmeyenleri bul, takibi bırakanları izle ve takip listeni kendi hızında temizle. Abonelik yok, parayla açılan özellik yok.",
+  "languages": "Bu yazıyı şu dillerde oku"
+}

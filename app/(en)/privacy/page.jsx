@@ -5,10 +5,11 @@ import Icon from '@/components/Icon';
 import { ConsentSettingsButton } from '@/components/Analytics';
 import { buildMetadata } from '@/lib/seo';
 import { hasVideo } from '@/lib/video';
+import { PUBLISHER_URL } from '@/lib/owner-inputs';
 import { CONTACT_EMAIL, DEVELOPER, EXTENSION, PUBLISHER, TELEGRAM_URL } from '@/lib/site';
 
 export const metadata = buildMetadata({
-  title: 'Privacy Policy – Extension & Website Data',
+  title: 'Privacy Policy: Extension & Website Data',
   description: 'How UnfollowX Pro handles data: X lists stay in your browser, two anonymous statistics switches, permissions, and Google Analytics on this site.',
   path: '/privacy'
 });
@@ -33,7 +34,7 @@ export default function PrivacyPage() {
       <section className="page-hero">
         <div className="container">
           <Breadcrumbs items={[{ name: 'Privacy policy', path: '/privacy' }]} />
-          <div className="eyebrow" style={{ marginTop: 28 }}>Last updated · December 22, 2026</div>
+          <div className="eyebrow" style={{ marginTop: 28 }}>Last updated · December 25, 2026</div>
           <h1>Your data, <span className="gradient-text">clearly explained.</span></h1>
           <p className="lead">This policy covers the UnfollowX Pro browser extension (version {EXTENSION.privacyPolicyFrom} and later) and this website, www.unfollowx.com.</p>
         </div>
@@ -86,7 +87,7 @@ export default function PrivacyPage() {
 
           <h3 id="stats-basic">1. Anonymous usage stats (on by default)</h3>
           <ul>
-            <li>a <strong>random install ID</strong> generated on your device — not derived from you or your computer, and reset when you clear extension data;</li>
+            <li>a <strong>random install ID</strong> generated on your device, not derived from you or your computer, and reset when you clear extension data;</li>
             <li>the <strong>extension version</strong>, how it was installed (for example, from the Chrome Web Store) and the <strong>browser type</strong> it runs in (Chrome, Edge or Firefox);</li>
             <li>an <strong>install</strong> event, an <strong>update</strong> event, at most one <strong>active</strong> event per day when you use the extension, and an <strong>uninstall</strong> signal;</li>
             <li>with the daily event, a single <strong>aggregate count</strong> of follow and unfollow actions in the previous 24 hours;</li>
@@ -94,17 +95,17 @@ export default function PrivacyPage() {
           </ul>
 
           <h3 id="stats-features">2. Share anonymous feature usage (separate switch)</h3>
-          <p>Only if this switch is on, the extension also reports which screens and features are used and whether they work — for example “a scan finished: 230 accounts read, 26 don’t follow back”, “an unfollow run completed: 80 done, 2 failed”, “the followers check found 3 people who left”, or “the speed preset changed to Safe”. Every value is a <strong>count</strong>, a <strong>range</strong> (such as “51–200”) or a choice from a <strong>fixed list</strong> (such as a screen name or “success”/“failed”). The full list of events is published by the developer in the extension’s source (<code>ANALYTICS_EVENTS.md</code>).</p>
-          <p>This switch is <strong>on for new installs</strong> (the welcome screen says so) and can be turned off at any time. If you installed the extension <strong>before version 7.3.5</strong>, it stays <strong>off</strong> until you choose — the dashboard asks you once.</p>
+          <p>Only if this switch is on, the extension also reports which screens and features are used and whether they work, for example “a scan finished: 230 accounts read, 26 don’t follow back”, “an unfollow run completed: 80 done, 2 failed”, “the followers check found 3 people who left”, or “the speed preset changed to Safe”. Every value is a <strong>count</strong>, a <strong>range</strong> (such as “51–200”) or a choice from a <strong>fixed list</strong> (such as a screen name or “success”/“failed”). The full list of events is published by the developer in the extension’s source (<code>ANALYTICS_EVENTS.md</code>).</p>
+          <p>This switch is <strong>on for new installs</strong> (the welcome screen says so) and can be turned off at any time. If you installed the extension <strong>before version 7.3.5</strong>, it stays <strong>off</strong> until you choose: the dashboard asks you once.</p>
 
           <h3 id="stats-firefox">On Firefox</h3>
           <p>When you install the add-on, Firefox itself asks whether it may send “technical and interaction data”. If you say no, or turn it off later in Firefox’s add-ons manager, nothing at all is sent, whatever the two switches above say. Turning one of the switches on asks Firefox again.</p>
 
           <h3 id="stats-never">What is never sent</h3>
-          <p>Neither switch ever sends your IP address, your X username, handle, display name or account ID, your profile picture, your following or followers lists, your whitelist, your history, your group names, your Keep-rule keywords, any post or message content, cookies or session tokens, or anything typed into the extension. The statistics are never sold and never used for advertising — advertising signals are explicitly marked as denied.</p>
+          <p>Neither switch ever sends your IP address, your X username, handle, display name or account ID, your profile picture, your following or followers lists, your whitelist, your history, your group names, your Keep-rule keywords, any post or message content, cookies or session tokens, or anything typed into the extension. The statistics are never sold and never used for advertising. Advertising signals are explicitly marked as denied.</p>
 
           <h3 id="stats-where">Where statistics go</h3>
-          <p>Statistics are sent, without browser credentials, to the developer’s own server (a Cloudflare Worker). The server keeps the basic counts, checks every event against the published list, drops anything else, and forwards the allowed events to <strong>Google Analytics 4</strong>, which the developer uses to see totals and trends such as active users, retention and feature use. Google receives the random install ID (as the analytics “client ID”), the event names and values above, the extension version and the coarse country — not your IP address.</p>
+          <p>Statistics are sent, without browser credentials, to the developer’s own server (a Cloudflare Worker). The server keeps the basic counts, checks every event against the published list, drops anything else, and forwards the allowed events to <strong>Google Analytics 4</strong>, which the developer uses to see totals and trends such as active users, retention and feature use. Google receives the random install ID (as the analytics “client ID”), the event names and values above, the extension version and the coarse country, not your IP address.</p>
           <p>Google Analytics data is kept under the developer’s retention setting (14 months at most). The server’s own copy of events waiting to be forwarded is deleted after 4 days. See <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google’s privacy policy</a>. These statements describe the extension’s published code and the developer’s disclosure; server-side handling can’t be verified from the extension itself.</p>
 
           <h3 id="stats-off">Turning statistics off</h3>
@@ -137,9 +138,9 @@ export default function PrivacyPage() {
           <h2 id="website">This website, Google Analytics and Microsoft Clarity</h2>
           <p>This website doesn’t require an account and has no newsletter form or advertising trackers. It is hosted on Vercel, which processes standard request logs to serve and secure the site.</p>
           <h3>Google Analytics 4 and Google Tag Manager with Consent Mode</h3>
-          <p>This website uses <strong>Google Analytics 4</strong> (measurement ID G-DEEP3H3Q83) to understand how visitors find and use the site — for example, which pages are visited, where visits come from, and how many people click “Add to Chrome”. It also uses <strong>Google Tag Manager</strong> (container GTM-M4QHPXQV), a Google tool for managing measurement tags, which loads on every page and runs Google Analytics. Both follow <a href="https://support.google.com/analytics/answer/9976101" target="_blank" rel="noopener">Google Consent Mode</a>:</p>
+          <p>This website uses <strong>Google Analytics 4</strong> (measurement ID G-DEEP3H3Q83) to understand how visitors find and use the site, for example, which pages are visited, where visits come from, and how many people click “Add to Chrome”. It also uses <strong>Google Tag Manager</strong> (container GTM-M4QHPXQV), a Google tool for managing measurement tags, which loads on every page and runs Google Analytics. Both follow <a href="https://support.google.com/analytics/answer/9976101" target="_blank" rel="noopener">Google Consent Mode</a>:</p>
           <ul>
-            <li><strong>Before you choose:</strong> analytics and all advertising consent types are set to “denied”. No Google Analytics cookies are set. Google’s tags may send <strong>cookieless pings</strong> — page and interaction information without cookies or identifiers — which Google may use to model aggregate statistics.</li>
+            <li><strong>Before you choose:</strong> analytics and all advertising consent types are set to “denied”. No Google Analytics cookies are set. Google’s tags may send <strong>cookieless pings</strong> (page and interaction information without cookies or identifiers), which Google may use to model aggregate statistics.</li>
             <li><strong>If you accept:</strong> analytics consent is “granted” and Google Analytics may set its cookies. Advertising consent stays “denied”.</li>
             <li><strong>If you decline</strong>, or your browser sends a <strong>Global Privacy Control</strong> signal and you haven’t chosen otherwise: Google Analytics is switched off for this site, so it sends nothing, and any Tag Manager tag sees analytics and advertising consent as “denied”. The Tag Manager script itself still loads.</li>
           </ul>
@@ -147,7 +148,7 @@ export default function PrivacyPage() {
           <ul>
             <li>pages viewed, the referring page or search source, and campaign parameters in the URL;</li>
             <li>device, browser, screen size, language and approximate location (city or region, derived by Google from your IP address);</li>
-            <li>interactions on this site: clicks on Chrome Web Store links, call-to-action and navigation links, outbound links, FAQ questions opened, theme changes and use of the interactive demo;</li>
+            <li>interactions on this site: clicks on Chrome Web Store and Microsoft Edge Add-ons links, use of “Send to my computer” on a phone (only which option you used, never where you send it), call-to-action and navigation links, outbound links, FAQ questions opened, theme changes and use of the interactive demo;</li>
             <li>whether a visit came from an AI assistant such as ChatGPT or Perplexity (only the assistant’s website name, never the address of the conversation).</li>
           </ul>
           <p>We don’t send names, email addresses, X usernames, X account data or anything you type into the demo. Google signals and ad personalization are disabled in our configuration, and advertising consent types are set to “denied”. Google states that <a href="https://support.google.com/analytics/answer/12017362" target="_blank" rel="noopener">Google Analytics 4 does not log or store IP addresses</a>.</p>
@@ -164,12 +165,12 @@ export default function PrivacyPage() {
           {hasVideo() ? (
             <>
               <h3 id="youtube">Embedded YouTube video</h3>
-              <p>Some pages show our product video from YouTube. Until you press play, the page only loads a preview image from YouTube’s image server (i.ytimg.com), which receives your IP address like any web request. Pressing play loads YouTube’s player from youtube-nocookie.com, YouTube’s privacy-enhanced mode; YouTube then processes data as described in the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>.</p>
+              <p>Some pages show our product video from YouTube. Until you press play, nothing is loaded from YouTube: the preview image is stored on our own site. Pressing play loads YouTube’s player from youtube-nocookie.com, YouTube’s privacy-enhanced mode; YouTube then processes data as described in the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>.</p>
             </>
           ) : null}
           <h3>Small preferences stored in your browser</h3>
           <p>The site stores your theme choice (<code>unfollowx-theme</code>) and your analytics choice (<code>unfollowx-analytics-consent</code>) in your browser’s local storage. They never leave your device.</p>
-          <p>Links to the Chrome Web Store, X, Telegram and other services take you to sites with their own privacy practices.</p>
+          <p>Links to the Chrome Web Store, Microsoft Edge Add-ons, X, Telegram and other services take you to sites with their own privacy practices.</p>
 
           <h2 id="children">Children</h2>
           <p>The extension and website are not directed at children under 13, and the developer does not knowingly collect personal information from children.</p>
@@ -178,7 +179,7 @@ export default function PrivacyPage() {
           <p>If what the extension stores or shares changes, or this website’s analytics change, this page and the store listings will be updated. The date at the top shows the latest revision.</p>
 
           <h2 id="contact">Contact</h2>
-          <p>For privacy questions, email <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a> or message <a href={TELEGRAM_URL} target="_blank" rel="noopener">@igfrostt on Telegram</a>. All support options are on the <Link href="/faq#support">contact &amp; support</Link> section. UnfollowX Pro is a product of {PUBLISHER}, developed by <a href={DEVELOPER.url} target="_blank" rel="noopener">{DEVELOPER.name}</a>.</p>
+          <p>For privacy questions, email <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a> or message <a href={TELEGRAM_URL} target="_blank" rel="noopener">@igfrostt on Telegram</a>. All support options are on the <Link href="/faq#support">contact &amp; support</Link> section. UnfollowX Pro is a product of <a href={PUBLISHER_URL} target="_blank" rel="noopener">{PUBLISHER}</a>, developed by <a href={DEVELOPER.url} target="_blank" rel="noopener">{DEVELOPER.name}</a>.</p>
           <div className="callout"><Icon name="info" /><p>X, Twitter and related marks belong to their respective owners. UnfollowX Pro is independent and is not affiliated with, endorsed by or sponsored by X Corp.</p></div>
         </article>
       </div>

@@ -1,6 +1,6 @@
 {
   "meta": {
-    "title": "Mass Unfollow on Twitter (X) – Free Bulk Unfollow | UnfollowX Pro",
+    "title": "Mass Unfollow on Twitter (X): Free Bulk Unfollow | UnfollowX Pro",
     "description": "Mass unfollow on Twitter (X) for free: filter non-followers and inactive accounts, bulk unfollow at a safe pace with breaks and a daily limit. No password."
   },
   "breadcrumb": "Mass unfollow on Twitter",
@@ -9,7 +9,7 @@
     "Mass Unfollow on ",
     "Twitter (X)"
   ],
-  "lead": "UnfollowX Pro lets you mass unfollow on Twitter (X) for free. Scan the accounts you follow, filter non-followers and inactive profiles, protect the people who matter, then bulk unfollow at a safe, human pace. You never share your password.",
+  "lead": "UnfollowX Pro lets you mass unfollow on Twitter (X) for free, with no paid plan. Scan the accounts you follow, filter non-followers and inactive profiles, protect the people who matter, then bulk unfollow at a safe, human pace. It runs in Chrome or Edge on a computer, not on a phone, and it never asks for your password.",
   "points": [
     "Free forever: no subscription, no premium tier",
     "Random delays, breaks and a daily limit on every run",
@@ -50,7 +50,7 @@
         "text": "Press “Unfollow N non-followers” or unfollow your selection. The run works in the background with random delays, breaks and your daily limit, skips whitelisted accounts, and can be paused or stopped at any time."
       }
     ],
-    "note": "Prefer a full walkthrough with every button and setting? Read the step-by-step [UnfollowX Pro setup guide](/setup).",
+    "note": "Want the long version, from choosing a group to checking your history? Read the step-by-step guide: [how to mass unfollow on Twitter (X)](/blog/how-to-mass-unfollow-accounts-on-x). For every button and setting, see the [UnfollowX Pro setup guide](/setup).",
     "howToName": "How to mass unfollow on Twitter (X) with UnfollowX Pro",
     "howToDescription": "Scan your following list, filter who to unfollow, protect accounts with a whitelist and run a paced bulk unfollow on Twitter (X).",
     "howToTools": [
@@ -181,7 +181,7 @@
         "Free, no subscription or premium tier"
       ]
     ],
-    "note": "Comparing tools? See [the best mass unfollow tools for Twitter (X)](/blog/best-free-x-unfollow-tools-what-to-look-for) or our [free Circleboom alternative](/alternatives/circleboom) page."
+    "note": "Comparing tools? See [the best mass unfollow tools for Twitter (X)](/blog/best-free-x-unfollow-tools-what-to-look-for) or [every alternative to UnfollowX Pro](/alternatives), including Circleboom. Tempted by code you paste into the console? Read [what a Twitter mass unfollow script really does](/blog/twitter-mass-unfollow-script-vs-extension) first."
   },
   "protect": {
     "eyebrow": "Protection",

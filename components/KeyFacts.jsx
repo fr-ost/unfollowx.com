@@ -9,7 +9,7 @@ const EN = {
   title: 'Key facts',
   caption: 'Key facts about UnfollowX Pro',
   price: ['Price', 'Free. No paid tier, subscription or trial.'],
-  platform: ['Platform', 'Google Chrome {minChrome} or later on desktop'],
+  platform: ['Platform', 'Google Chrome {minChrome} or later, or Microsoft Edge, on a computer'],
   connect: ['How it connects', 'Works inside the X session you are already signed in to in Chrome. It never asks for your password.'],
   data: ['Where your data is stored', 'In Chrome extension storage on your computer, not on the developer’s servers.'],
   pacing: ['Pacing defaults', '{delay} between actions, a {rest} break every {every} actions, and up to {daily} actions per rolling 24 hours (Balanced preset). All adjustable.'],

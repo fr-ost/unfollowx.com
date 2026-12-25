@@ -1,8 +1,8 @@
 import RootDocument, { rootMetadata, rootViewport } from '@/app/_root/RootDocument';
 import { LOCALES, LOCALE_SLUGS } from '@/lib/i18n';
 
-// Root layout for the localized landing pages (/es, /pt-br, /hi, /id, /tr,
-// /ar): <html lang> and dir come from the route, e.g. lang="pt-BR",
+// Root layout for the localized landing pages (/es, /pt-br, … /fr, /de,
+// lib/i18n.js): <html lang> and dir come from the route, e.g. lang="pt-BR",
 // and lang="ar" dir="rtl" for Arabic.
 export const metadata = rootMetadata;
 export const viewport = rootViewport;

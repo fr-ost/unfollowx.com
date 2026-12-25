@@ -1,0 +1,171 @@
+{
+  "meta": {
+    "title": "Nicht-Followern auf Twitter (X) entfolgen: kostenloser Check",
+    "description": "Finde Nicht-Follower auf Twitter (X) mit einer kostenlosen Chrome-Erweiterung: Der Check liest nur. Danach entfolgst du ihnen gesammelt, in sicherem Tempo."
+  },
+  "breadcrumbs": [
+    "Funktionen",
+    "Nicht-Follower-Check"
+  ],
+  "eyebrow": "Nicht-Follower-Check für Twitter / X",
+  "h1": [
+    "Nicht-Followern auf Twitter (X) entfolgen: ",
+    "kostenloser Check"
+  ],
+  "lead": "UnfollowX Pro zeigt dir, wer dir auf Twitter (X) nicht zurückfolgt. Dafür reicht ein Scan der Konten, denen du folgst, und der liest nur. Du siehst die Liste durch, schützt alle, die du behalten willst, und entfolgst dem Rest gesammelt, in sicherem Tempo. Es ist kostenlos, ohne Bezahlversion und ohne Anmeldung, und läuft in Chrome oder Edge am Computer, nicht auf dem Handy.",
+  "points": [
+    "Nutzt für jedes Konto die Angabe „Folgt dir“ von X selbst",
+    "Scannt im Hintergrund, bei den meisten Listen etwa eine Minute",
+    "Ergebnisse bleiben im Erweiterungsspeicher von Chrome auf deinem Computer"
+  ],
+  "heroShot": {
+    "alt": "Nicht-Follower-Check für Twitter: das Pop-up von UnfollowX Pro nach einem Scan, mit 432 Konten, die nicht zurückfolgen, und dem Knopf „Nicht-Follower entfolgen“",
+    "caption": "Das Pop-up direkt nach einem Scan (echte Oberfläche, Beispielkonto)"
+  },
+  "how": {
+    "eyebrow": "So funktioniert der Check",
+    "title": "Drei Zahlen, dann eine Liste, mit der du arbeiten kannst.",
+    "paragraphs": [
+      "Ein Nicht-Follower-Check vergleicht zwei Seiten: wem du folgst und ob dir jedes dieser Konten auch folgt. UnfollowX Pro liest deine Liste Seite für Seite über die Liste „Folge ich“ von X. Dort steht bei jedem Konto die Angabe „Folgt dir“. Es muss also nichts geraten und keine zweite Liste abgeglichen werden.",
+      "Ist der Scan fertig, zeigt das Pop-up **Folge ich**, **Folgen dir nicht zurück** und **Gegenseitig**. Mit **Prüfen & auswählen** öffnest du die ganze Liste im Dashboard."
+    ],
+    "steps": [
+      {
+        "b": "x.com in Chrome öffnen",
+        "span": "Angemeldet mit dem Konto, das du prüfen willst. Du gibst kein Passwort weiter."
+      },
+      {
+        "b": "„Meine Liste ‚Folge ich‘ scannen“ anklicken",
+        "span": "Im Pop-up von UnfollowX Pro. Der Scan liest nur."
+      },
+      {
+        "b": "„Folgen dir nicht zurück“ durchsehen",
+        "span": "Suche, filtere und sortiere. Mit dem Schild schützt du, wen du behalten willst."
+      },
+      {
+        "b": "Entscheiden",
+        "span": "Behalte Konten, exportiere sie als CSV oder entfolge den ausgewählten in deinem Tempo."
+      }
+    ]
+  },
+  "refine": {
+    "eyebrow": "Mehr als eine lange Liste",
+    "title": "Mach aus Hunderten Nicht-Followern eine kurze, sinnvolle Liste.",
+    "intro": "Die meisten wollen nicht jedem Nicht-Follower entfolgen. Nachrichtenseiten, Fachleute und Creator folgen selten zurück. Diese Werkzeuge helfen dir, die zu finden, die du wirklich meinst.",
+    "cards": [
+      {
+        "title": "Filter, auf die es ankommt",
+        "text": "Kein Profilbild, unter 10 Posts, unter 50 Follower, folgt 10× mehr, als ihm folgen, verifiziert, privat. Dazu Follower-Zahl von bis, Verhältnis Folgt ÷ Follower, Beitrittsdatum, Stichwörter in der Bio und Schriftsystem."
+      },
+      {
+        "title": "Inaktiv und ohne blauen Haken",
+        "text": "Prüfe, wann ein Nicht-Follower zuletzt gepostet hat (30, 90, 180 Tage oder ein Jahr), und sieh, wer keinen blauen Haken hat. Konten, die sich nicht lesen lassen, stehen extra. Geraten wird nie."
+      },
+      {
+        "title": "Schutz zuerst",
+        "text": "Konten auf der Whitelist und Konten, für die eine Behalten-Regel gilt (verifiziert, privat, große Konten, Stichwörter, kürzlich gefolgt), lassen sich in keinem Modus auswählen, und ihnen wird nie entfolgt."
+      }
+    ]
+  },
+  "more": {
+    "eyebrow": "Bevor du entfolgst",
+    "title": "Nicht jeder Nicht-Follower muss gehen",
+    "intro": "Seit Version 7.4 gibt es sanftere Möglichkeiten für Konten, bei denen du dir nicht sicher bist.",
+    "cards": [
+      {
+        "title": "Vorgeschlagen: mit den klarsten Fällen anfangen",
+        "text": "Der Tab „Vorgeschlagen“ ordnet die Konten, bei denen sich das Entfolgen am meisten lohnt, zum Beispiel Nicht-Follower, die still geworden sind oder verlassen wirken. Bei jedem steht, warum. Nichts wird für dich ausgewählt."
+      },
+      {
+        "title": "Stattdessen stummschalten",
+        "text": "Folge einem Konto weiter, das dir nicht zurückfolgt, aber sieh seine Posts nicht mehr. Schalte deine Auswahl in sicherem Tempo stumm und heb die Stummschaltung jederzeit im Verlauf wieder auf."
+      },
+      {
+        "title": "Nach dem Entfolgen weiterlesen",
+        "text": "Ist „Konten, denen du entfolgst, weiterlesen“ eingeschaltet, kommt jedes Konto vor dem Entfolgen auf eine private X-Liste. Dort kannst du es weiterlesen."
+      }
+    ]
+  },
+  "methods": {
+    "eyebrow": "Deine Möglichkeiten",
+    "title": "Check mit Tool oder von Hand",
+    "paragraphs": [
+      "Du kannst immer auf jedem Profil nach dem Hinweis **Folgt dir** sehen. Oder du vergleichst die Dateien mit deinen Followern und den Konten, denen du folgst, im [Datenarchiv von X](https://help.x.com/en/managing-your-account/accessing-your-x-data). Beides ist kostenlos und genau. Ab etwa hundert Konten wird aber beides langsam, und keins von beiden lässt sich leicht wiederholen.",
+      "Ein Tool macht denselben Vergleich in einer Minute, und du kannst mit dem Ergebnis gleich weiterarbeiten. Unsere Schritt-für-Schritt-Anleitung erklärt alle drei Wege: [sehen, wer dir auf X nicht zurückfolgt](/blog/how-to-see-who-doesnt-follow-you-back-on-x)."
+    ],
+    "shot": {
+      "alt": "Seite „Folge ich“ im Dashboard von UnfollowX Pro: Tab „Folgen dir nicht zurück“, Schnellfilter, Kontenliste mit Followern, Posts und Beitrittsdatum, Whitelist-Schilde und eine Leiste, um ausgewählte Konten zu speichern, zu behalten, zu exportieren oder ihnen zu entfolgen",
+      "caption": "Seite „Folge ich“: Tab „Folgen dir nicht zurück“, Filter und Auswahl (Beispielkonten)"
+    }
+  },
+  "bulk": {
+    "eyebrow": "Nächster Schritt",
+    "title": "Nicht-Followern gesammelt entfolgen",
+    "paragraphs": [
+      "Wenn die Liste passt, klick im Pop-up auf **N Nicht-Followern entfolgen**. Oder wähle im Dashboard bestimmte Konten aus und entfolge nur diesen. Konten auf der Whitelist und alles, was unter eine Behalten-Regel fällt, werden automatisch übersprungen.",
+      "Der Durchlauf arbeitet im Hintergrund, mit zufälligen Abständen, Pausen und einem Tageslimit (standardmäßig {defaultDailyLimit}). Er ruht, wenn X um langsameres Tempo bittet, und stoppt, wenn X dich um eine Bestätigung bittet. Du kannst ihn jederzeit pausieren oder stoppen. Wie das geht, steht auf der [Seite zum Massen-Entfolgen auf Twitter](/mass-unfollow-twitter). Vor einem großen Durchlauf hilft dir die [Schritt-für-Schritt-Anleitung zum Massen-Entfolgen](/blog/how-to-mass-unfollow-accounts-on-x)."
+    ],
+    "shot": {
+      "alt": "Vielen Nicht-Followern auf Twitter (X) auf einmal entfolgen: das Pop-up von UnfollowX Pro während eines Durchlaufs in sicherem Tempo, 127 von 408 entfolgt, mit „Pausieren“ und „Stoppen“",
+      "caption": "Ein Durchlauf in sicherem Tempo entfolgt Nicht-Followern (echte Oberfläche, Beispielkonto)"
+    },
+    "warning": "X wendet auf jedes Konto eigene Limits und Regeln an. Deshalb kann kein Tool garantieren, dass X ein Konto nie einschränkt. Fang mit dem Tempo „Sicher“ oder „Ausgewogen“ an und hör auf, wenn X eine Warnung zeigt."
+  },
+  "faq": {
+    "eyebrow": "Fragen",
+    "title": "Fragen zum Nicht-Follower-Check",
+    "items": [
+      {
+        "id": "accurate",
+        "q": "Wie genau ist der Nicht-Follower-Check?",
+        "a": [
+          "Er nutzt für jedes Konto in deiner Liste „Folge ich“ die Angabe „Folgt dir“ von X selbst. Gelesen wird sie über dieselbe Liste, die auch die Website von X nutzt. Liefert X eine unvollständige Liste, scanne neu, bevor du etwas tust. Die Ergebnisse zeigen den Stand zum Zeitpunkt des Scans."
+        ]
+      },
+      {
+        "id": "read-only",
+        "q": "Entfolgt der Check jemandem?",
+        "a": [
+          "Nein. Der Scan liest nur. An deinem Konto ändert sich nichts, bis du selbst Konten auswählst und eine Aktion startest."
+        ]
+      },
+      {
+        "id": "size",
+        "q": "Funktioniert es mit sehr langen Listen?",
+        "a": [
+          "Ja. UnfollowX Pro setzt keine Obergrenze für die Länge der Liste. Sehr lange Listen brauchen einfach mehr Zeit. Wie schnell X antwortet, hängt auch davon ab, wie gut X gerade erreichbar ist."
+        ]
+      },
+      {
+        "id": "free",
+        "q": "Ist der Check kostenlos?",
+        "a": [
+          "Ja, wie jede Funktion von UnfollowX Pro. Kein Abo, keine Premium-Version, keine Gebühr pro Check."
+        ]
+      },
+      {
+        "id": "mobile",
+        "q": "Kann ich Nicht-Follower auf dem Handy prüfen?",
+        "a": [
+          "Mit UnfollowX Pro nicht, es ist eine Chrome-Erweiterung für den Desktop. Die Ergebnisse gelten aber für dein Konto auf allen Geräten: Du kannst am Computer aufräumen und X weiter auf dem Handy nutzen."
+        ]
+      },
+      {
+        "id": "first",
+        "q": "Welchen Nicht-Followern sollte ich zuerst entfolgen?",
+        "a": [
+          "Fang mit dem Tab „Vorgeschlagen“ auf der Seite „Folge ich“ an. Er ordnet die Konten, bei denen sich das Entfolgen am meisten lohnt, zum Beispiel Leute, die dir nicht zurückfolgen und still geworden sind oder verlassen wirken. Bei jedem steht, warum. Deine Whitelist und deine Behalten-Regeln gelten weiterhin, und nichts wird für dich ausgewählt."
+        ]
+      }
+    ]
+  },
+  "guides": {
+    "eyebrow": "Passende Anleitungen",
+    "title": "Mehr erfahren"
+  },
+  "cta": {
+    "title": "Finde heraus, wer dir nicht zurückfolgt.",
+    "text": "Für immer kostenlos. Der Scan liest nur. Kein Passwort, kein Abo, keine Premium-Funktionen zum Freischalten.",
+    "secondary": "Alle Funktionen ansehen"
+  }
+}

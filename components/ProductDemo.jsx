@@ -165,7 +165,7 @@ export default function ProductDemo() {
     if (!ids.length) return;
     if (view === 'following') {
       setRemoved((current) => new Set([...current, ...ids]));
-      setNotice(`Demo: ${ids.length} sample ${ids.length === 1 ? 'account' : 'accounts'} removed. In UnfollowX Pro this starts a paced run using your delays, breaks and daily limit — and you can pause or stop it.`);
+      setNotice(`Demo: ${ids.length} sample ${ids.length === 1 ? 'account' : 'accounts'} removed. In UnfollowX Pro this starts a paced run using your delays, breaks and daily limit, and you can pause or stop it.`);
       interact('simulate_unfollow');
     } else {
       setNotice(`Demo: in UnfollowX Pro this would ${filter === 'lost' ? 'unfollow' : 'follow back'} ${ids.length} selected ${ids.length === 1 ? 'account' : 'accounts'} at your chosen pace.`);
@@ -305,7 +305,7 @@ export default function ProductDemo() {
         ) : (
           <div className="demo-empty">
             <b>No sample accounts match.</b>
-            <span>{removed.size ? 'You removed some in the demo — ' : 'Try another filter or search — '}<button type="button" className="link-btn" onClick={reset}>reset the demo</button>.</span>
+            <span>{removed.size ? 'You removed some in the demo: ' : 'Try another filter or search, or '}<button type="button" className="link-btn" onClick={reset}>reset the demo</button>.</span>
           </div>
         )}
       </div>

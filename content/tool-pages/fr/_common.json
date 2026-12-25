@@ -1,0 +1,48 @@
+{
+  "_note": "Strings shared by the three tool pages and the localized page frame.",
+  "home": "Accueil",
+  "install": "Ajouter à Chrome, gratuit pour toujours",
+  "updated": "Mis à jour le {date}",
+  "rating": "{rating}/{best} · {count} évaluations · {users} utilisateurs sur le Chrome Web Store",
+  "keyFacts": {
+    "title": "L’essentiel",
+    "caption": "L’essentiel sur UnfollowX Pro",
+    "price": [
+      "Prix",
+      "Gratuit. Ni formule payante, ni abonnement, ni période d’essai."
+    ],
+    "platform": [
+      "Plateforme",
+      "Google Chrome {minChrome} ou version ultérieure, ou Microsoft Edge, sur un ordinateur"
+    ],
+    "connect": [
+      "Mode de connexion",
+      "Fonctionne dans la session X déjà ouverte dans Chrome. Il ne vous demande jamais votre mot de passe."
+    ],
+    "data": [
+      "Où sont stockées vos données",
+      "Dans le stockage d’extension de Chrome, sur votre ordinateur, pas sur les serveurs du développeur."
+    ],
+    "pacing": [
+      "Rythme par défaut",
+      "{delay} entre deux actions, une pause de {rest} toutes les {every} actions et jusqu’à {daily} actions sur 24 heures glissantes (vitesse Équilibrée). Tout est réglable."
+    ],
+    "languages": [
+      "Langues",
+      "{count} langues d’interface : {list}"
+    ],
+    "version": [
+      "Dernière version",
+      "{version}, mise à jour le {date}"
+    ],
+    "changelog": "journal des modifications"
+  },
+  "presetNames": {
+    "Safe": "Sûre",
+    "Balanced": "Équilibrée",
+    "Fast": "Rapide"
+  },
+  "guidesInEnglish": "Ces guides sont en anglais.",
+  "moreInLanguage": "Plus de pages en français",
+  "moreInEnglish": "Autres guides, en anglais :"
+}

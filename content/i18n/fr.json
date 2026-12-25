@@ -1,0 +1,171 @@
+{
+  "slug": "fr",
+  "hreflang": "fr",
+  "title": "UnfollowX Pro – Désabonnement en masse gratuit et illimité sur X (Twitter)",
+  "summary": "Outil gratuit et illimité de désabonnement en masse sur X (Twitter). Faites le tri dans vos abonnements et retirez ceux qui ne vous suivent pas en retour.",
+  "intro": [
+    "UnfollowX Pro vous montre qui ne vous suit pas en retour sur X (Twitter), qui s’est désabonné de vous et quels comptes ne publient plus. Ensuite, il vous désabonne des comptes que vous choisissez, à un rythme sûr, pendant que vous continuez à naviguer. C’est gratuit, sans limite, sans inscription et sans abonnement payant.",
+    "Fonctionne avec la nouvelle et l’ancienne version du site X, dans Chrome et Microsoft Edge."
+  ],
+  "sections": {
+    "features": {
+      "heading": "Ce qu’il fait",
+      "paragraphs": [],
+      "items": [
+        "Liste tous les comptes que vous suivez et qui ne vous suivent pas en retour",
+        "Vous désabonne de tous en un clic, ou seulement de ceux que vous choisissez",
+        "Suggère de qui vous désabonner en premier, et explique pourquoi",
+        "Montre qui s’est désabonné depuis votre dernière vérification, et vos nouveaux abonnés",
+        "Trouve les comptes qui n’ont rien publié depuis 30 jours, 90 jours, 6 mois ou un an",
+        "Trouve les comptes sans badge bleu",
+        "Masque des comptes à la place, si vous préférez ne pas vous désabonner",
+        "Trouve les abonnés qui ressemblent à des bots, pour que vous puissiez les retirer de vos abonnés",
+        "Vous permet de suivre en retour, ou de suivre à nouveau un compte retiré par erreur",
+        "Protège les personnes qui comptent pour vous grâce à une liste blanche et des règles simples",
+        "Continue en arrière-plan, avec des pauses et une limite quotidienne",
+        "Fait un bilan chaque semaine, si vous le souhaitez, et vous dit qui est parti"
+      ],
+      "steps": [],
+      "faq": []
+    },
+    "how": {
+      "heading": "Comment ça marche",
+      "paragraphs": [
+        "C’est tout. Vous pouvez fermer la fenêtre de l’extension ou changer d’onglet : la session continue. Mettez-la en pause ou arrêtez-la quand vous voulez."
+      ],
+      "items": [],
+      "steps": [
+        "Ouvrez x.com et connectez-vous comme d’habitude.",
+        "Cliquez sur l’icône de l’extension et appuyez sur « Analyser mes abonnements ». Cela prend environ une minute et ne modifie rien.",
+        "Parcourez les résultats. Ajoutez à la liste blanche les comptes que vous voulez garder.",
+        "Appuyez sur « Se désabonner des non-abonnés », ou ouvrez le tableau de bord et choisissez exactement qui part."
+      ],
+      "faq": []
+    },
+    "unfollowers": {
+      "heading": "Voyez qui s’est désabonné",
+      "paragraphs": [
+        "X ne vous prévient pas quand quelqu’un s’en va. UnfollowX Pro, si. À chaque analyse, il compare vos abonnés avec la vérification précédente et vous montre qui est parti, qui est nouveau et qui vous n’avez pas encore suivi en retour. Si X renvoie une liste incomplète, rien n’est comparé : personne n’apparaît par erreur.",
+        "Activez le bilan hebdomadaire et vous n’aurez même plus besoin d’y penser. Choisissez un jour et une heure : une fois par semaine, dès que X est ouvert dans votre navigateur, il analyse vos abonnements et vérifie vos abonnés, puis vous indique qui s’est désabonné et combien de comptes méritent un coup d’œil. Lecture seule : il ne se désabonne jamais de personne, ne masque personne et ne retire personne."
+      ],
+      "items": [],
+      "steps": [],
+      "faq": []
+    },
+    "suggested": {
+      "heading": "De qui se désabonner en premier",
+      "paragraphs": [
+        "Vous ne savez pas par où commencer ? L’onglet Suggérés place en tête les comptes dont il vaut le plus la peine de vous désabonner : ceux qui ne vous suivent pas en retour, qui ne publient plus depuis des mois ou qui semblent abandonnés. Chaque ligne indique pourquoi, et c’est vous qui décidez. Rien n’est coché à votre place, et votre liste blanche et vos règles de conservation passent toujours en premier."
+      ],
+      "items": [],
+      "steps": [],
+      "faq": []
+    },
+    "choose": {
+      "heading": "Choisissez exactement qui part",
+      "paragraphs": [
+        "Le tableau de bord liste tous vos abonnements. Cherchez par nom ou par bio, et affinez la liste : sans photo de profil, très peu de posts, très peu d’abonnés, comptes qui suivent beaucoup plus de monde qu’ils n’ont d’abonnés, comptes privés ou certifiés, date d’arrivée sur X et mots dans la bio.",
+        "Sélectionnez un compte ou mille. Enregistrez une sélection comme groupe pour la réutiliser plus tard, ou exportez-la en fichier CSV. Vous avez déjà une liste d’identifiants ? Collez-la ou importez un CSV : seuls ces comptes seront retirés de vos abonnements.",
+        "Les filtres que vous utilisez souvent peuvent être enregistrés comme groupe intelligent, qui se met à jour tout seul après chaque analyse : les nouveaux comptes correspondants y apparaissent d’eux-mêmes. Et les raccourcis clavier accélèrent les longues listes : J et K pour vous déplacer, X pour cocher, U pour vous désabonner des comptes cochés, M pour les masquer. Appuyez sur la touche « ? » pour tous les voir."
+      ],
+      "items": [],
+      "steps": [],
+      "faq": []
+    },
+    "mute": {
+      "heading": "Masquer, continuer à lire ou retirer",
+      "paragraphs": [
+        "Se désabonner n’est pas la seule option.",
+        "Masquer : continuez à suivre quelqu’un, mais ne voyez plus ses posts ni ses réponses. La personne n’est pas prévenue, et vous pouvez ne plus la masquer depuis l’Historique.",
+        "Continuer à lire : activez-le dans les Paramètres, et chaque compte est ajouté à une liste X privée avant le désabonnement, pour que vous puissiez continuer à le lire là-bas. Elle n’est visible que par vous.",
+        "Retirer des abonnés : Bots probables, sur la page Abonnés, montre les abonnés que vous ne suivez pas et qui ressemblent à du spam (ni photo ni bio, un identifiant plein de chiffres, aucun post, compte tout récent, des milliers d’abonnements), avec les raisons. Retirez de vos abonnés ceux que vous choisissez, au même rythme sûr."
+      ],
+      "items": [],
+      "steps": [],
+      "faq": []
+    },
+    "keep": {
+      "heading": "Gardez les personnes qui comptent",
+      "paragraphs": [
+        "Aucun compte de votre liste blanche n’est jamais retiré de vos abonnements. Ajoutez des personnes une par une, ou importez toute une liste depuis un fichier CSV ou texte (vous voyez d’abord qui sera ajouté), et exportez-la pour l’utiliser sur un autre ordinateur. Vous pouvez aussi garder automatiquement des groupes entiers : comptes certifiés, comptes privés, gros comptes, toute personne dont la bio contient un mot de votre choix, et les personnes que vous avez suivies récemment, pour leur laisser le temps de vous suivre en retour.",
+        "Un désabonnement par erreur ? Ouvrez l’Historique et appuyez sur « Suivre à nouveau »."
+      ],
+      "items": [],
+      "steps": [],
+      "faq": []
+    },
+    "safe": {
+      "heading": "Conçu pour la sécurité",
+      "paragraphs": [
+        "X restreint les comptes qui se désabonnent trop vite, alors UnfollowX Pro travaille à un rythme humain : des délais aléatoires entre chaque compte, des pauses régulières et une limite quotidienne (400 par défaut). Une fois la limite atteinte, il se repose et reprend tout seul. Si X lui demande de ralentir, il attend. Si X vous demande de vérifier votre compte, il s’arrête et vous attend.",
+        "Choisissez la vitesse Sûre, Équilibrée ou Rapide, ou réglez vos propres valeurs. Appuyez sur Alt + Maj + S pour tout arrêter immédiatement.",
+        "Aucun outil ne peut garantir que X ne limitera jamais un compte, mais des réglages raisonnables gardent le risque faible."
+      ],
+      "items": [],
+      "steps": [],
+      "faq": []
+    },
+    "also": {
+      "heading": "Également inclus",
+      "paragraphs": [],
+      "items": [
+        "Une sauvegarde de tout dans un seul fichier, à restaurer sur un autre ordinateur",
+        "Un graphique de vos abonnements et abonnés au fil du temps",
+        "Des données séparées pour chaque compte X que vous utilisez",
+        "Des notifications de bureau, si vous le souhaitez",
+        "Mode clair et mode sombre",
+        "{languages}"
+      ],
+      "steps": [],
+      "faq": []
+    },
+    "data": {
+      "heading": "Vos données restent chez vous",
+      "paragraphs": [
+        "Vos abonnements, vos abonnés, votre liste blanche et votre historique restent dans votre navigateur. Ils ne sont jamais envoyés nulle part, et une sauvegarde est un fichier enregistré sur votre propre ordinateur. L’extension utilise votre session X déjà ouverte et ne vous demande jamais votre mot de passe.",
+        "Pour compter les installations et repérer les bugs, elle envoie des statistiques d’utilisation anonymes : un identifiant aléatoire, la version, votre navigateur et votre pays. Jamais votre adresse IP, votre compte X ni vos listes. Vous pouvez désactiver cela dans les Paramètres."
+      ],
+      "items": [],
+      "steps": [],
+      "faq": []
+    },
+    "faq": {
+      "heading": "Questions",
+      "paragraphs": [],
+      "items": [],
+      "steps": [],
+      "faq": [
+        {
+          "q": "C’est vraiment gratuit ?",
+          "a": "Oui. Toutes les fonctionnalités sont gratuites, et il n’y a aucun plafond sur le nombre de comptes que vous pouvez traiter."
+        },
+        {
+          "q": "De combien de comptes puis-je me désabonner par jour ?",
+          "a": "X publie une limite de 400 abonnements par jour, mais aucun chiffre pour les désabonnements. Dans UnfollowX Pro, la limite par défaut est de 400 actions sur 24 heures glissantes, et vous pouvez la modifier."
+        },
+        {
+          "q": "Va-t-il me désabonner de mes amis ?",
+          "a": "Non. Les personnes qui vous suivent en retour ne sont retirées de vos abonnements que si vous choisissez « Se désabonner de tout le monde ». Les comptes de la liste blanche ne sont jamais retirés."
+        },
+        {
+          "q": "Est-ce que ça marche avec la nouvelle interface de X ?",
+          "a": "Oui. Il fonctionne avec la nouvelle et l’ancienne version du site X."
+        },
+        {
+          "q": "Le bilan hebdomadaire vous désabonne-t-il de quelqu’un ?",
+          "a": "Non. Il lit seulement vos listes et vous dit ce qui a changé. Le désabonnement, le masquage et le retrait n’ont lieu que lorsque vous les lancez vous-même."
+        }
+      ]
+    },
+    "support": {
+      "heading": "Assistance",
+      "paragraphs": [
+        "Vous avez trouvé un bug ou vous avez une idée ? Utilisez « Signaler un bug » dans l’extension. Indiquez la version de l’extension et ce qui s’est passé ; une capture d’écran aide.",
+        "UnfollowX Pro est une extension indépendante. Elle n’est ni créée par X Corp., ni affiliée à X Corp., ni approuvée par X Corp. X et Twitter sont des marques de leurs propriétaires respectifs."
+      ],
+      "items": [],
+      "steps": [],
+      "faq": []
+    }
+  }
+}

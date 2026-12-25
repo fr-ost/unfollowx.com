@@ -1,5 +1,7 @@
 # SEO and GEO implementation, December 2026
 
+> **Round 2 update, 2026-12-25:** Japanese (P3-4), the shutdown pages (P2-2, except Unfollower Stats), `PUBLISHER_URL`, `PRODUCT_PROFILES` and `AUTHOR_PROFILES` are done. See `SEO/2026-12-round-2-report.md`.
+
 Branch `seo-geo-2026-12`, based on `main` at `8c31358`. Work done on 2 December 2026 from the SEO/GEO brief. The brief was uploaded rather than committed, so it was not moved to `SEO/2026-12-seo-geo-brief.md`. Save it there if you want it in the repository.
 
 ## Summary

@@ -1,0 +1,158 @@
+{
+  "meta": {
+    "title": "Qui s’est désabonné de moi sur Twitter (X) ? | UnfollowX Pro",
+    "description": "Voyez qui s’est désabonné de vous sur Twitter (X) avec un suivi d’abonnés gratuit pour Chrome : pas de fausses alertes, données gardées sur votre appareil."
+  },
+  "breadcrumbs": [
+    "Fonctionnalités",
+    "Suivi des abonnés"
+  ],
+  "eyebrow": "Suivi des abonnés X / Twitter",
+  "h1": [
+    "Voir qui s’est désabonné de vous sur ",
+    "Twitter (X)"
+  ],
+  "lead": "Pour voir qui s’est désabonné de vous sur Twitter (X), il faut comparer vos abonnés d’aujourd’hui à une liste plus ancienne, car X n’envoie pas de notification de désabonnement. UnfollowX Pro le fait pour vous : chaque vérification complète des abonnés est comparée à la précédente, et chaque changement est listé sur votre propre appareil. Il est gratuit, sans formule payante, et fonctionne dans Chrome ou Edge sur un ordinateur, pas sur téléphone.",
+  "points": [
+    "Onglets « Se sont désabonnés », « Nouveaux abonnés » et « Vous ne suivez pas »",
+    "Les lectures partielles ne sont jamais comparées : pas de fausses alertes",
+    "Les instantanés restent dans le stockage d’extension de Chrome"
+  ],
+  "heroShot": {
+    "alt": "Page Abonnés du tableau de bord d’UnfollowX Pro avec les onglets « Se sont désabonnés » (23), « Nouveaux abonnés » (12), « Vous ne suivez pas » (56) et « Bots probables » (8), trois comptes sélectionnés",
+    "caption": "Page Abonnés : « Se sont désabonnés », « Nouveaux abonnés », « Vous ne suivez pas » (comptes d’exemple)"
+  },
+  "how": {
+    "eyebrow": "Comment fonctionne le suivi",
+    "title": "Des instantanés d’un côté, les changements de l’autre.",
+    "paragraphs": [
+      "Après chaque analyse, UnfollowX Pro lit vos abonnés (en lecture seule, à rythme contrôlé, et avec reprise en cas d’interruption) et enregistre un instantané. À la vérification suivante, il compare la nouvelle liste complète à la précédente.",
+      "Les comptes qui y étaient et n’y sont plus apparaissent dans **Se sont désabonnés**, avec les dates des deux vérifications. Les nouveaux comptes apparaissent dans **Nouveaux abonnés**. Un troisième onglet, **Vous ne suivez pas**, montre les abonnés que vous ne suivez pas en retour.",
+      "La première vérification sert de point de départ : elle ne liste donc jamais de désabonnements. Pour une explication plus complète, lisez [comment repérer les abonnés gagnés et perdus sur X](/blog/what-an-x-follower-tracker-can-and-cannot-tell-you)."
+    ],
+    "steps": [
+      {
+        "b": "Analysez une fois pour enregistrer un point de départ",
+        "span": "Appuyez sur « Analyser mes abonnements » sur x.com. Vos abonnés sont lus juste après."
+      },
+      {
+        "b": "Vérifiez à nouveau plus tard",
+        "span": "Relancez une analyse, ou appuyez sur « Vérifier maintenant » sur la page Abonnés du tableau de bord."
+      },
+      {
+        "b": "Voyez chaque changement",
+        "span": "« Se sont désabonnés », « Nouveaux abonnés » et « Vous ne suivez pas », avec recherche et export CSV."
+      },
+      {
+        "b": "Agissez si vous le voulez",
+        "span": "Désabonnez-vous de ceux qui sont partis, ou suivez en retour vos nouveaux abonnés, à votre rythme."
+      }
+    ]
+  },
+  "why": {
+    "eyebrow": "Conçu pour être fiable",
+    "title": "Un suivi qui ne crie pas au loup.",
+    "cards": [
+      {
+        "title": "Lectures complètes uniquement",
+        "text": "Si X renvoie une liste d’abonnés incomplète, rien n’est comparé : personne n’apparaît par erreur dans « Se sont désabonnés »."
+      },
+      {
+        "title": "L’évolution au fil du temps",
+        "text": "La Vue d’ensemble affiche un graphique de vos abonnements et abonnés sur 30 jours, 90 jours ou toute la période, à partir de vos analyses, avec un affichage en tableau pour les lecteurs d’écran."
+      },
+      {
+        "title": "Privé par conception",
+        "text": "Les instantanés et les changements enregistrés restent dans le stockage d’extension de Chrome. Vos listes d’abonnés ne sont pas envoyées au développeur."
+      }
+    ]
+  },
+  "act": {
+    "eyebrow": "Suivre en retour et faire le tri",
+    "title": "Des changements aux décisions.",
+    "paragraphs": [
+      "Sélectionnez de nouveaux abonnés pour les suivre en retour, ou sélectionnez ceux qui sont partis et que vous suivez encore pour vous en désabonner. Abonnements et désabonnements partagent le même rythme, les mêmes pauses et la même limite quotidienne, et les [limites d’abonnement](https://help.x.com/en/using-x/x-follow-limit) de X s’appliquent toujours.",
+      "Vous préférez être alerté plutôt que vérifier ? Activez les notifications de bureau, facultatives, pour les nouveaux désabonnements."
+    ],
+    "shot": {
+      "alt": "Fenêtre d’UnfollowX Pro en mode sombre avec les résultats de l’analyse et « 23 personnes se sont désabonnées · Voir qui »",
+      "caption": "La fenêtre de l’extension vous dit quand des personnes se désabonnent de vous (mode sombre, compte d’exemple)"
+    }
+  },
+  "more": {
+    "eyebrow": "Moins de travail chaque semaine",
+    "title": "Un bilan hebdomadaire et une liste d’abonnés plus propre",
+    "intro": "Depuis la version 7.4, le suivi peut vérifier vos abonnés au moment que vous choisissez, et vous aider à retirer les abonnés dont vous ne voulez pas.",
+    "cards": [
+      {
+        "title": "Bilan hebdomadaire (facultatif)",
+        "text": "Choisissez un jour et une heure : une fois par semaine, UnfollowX Pro analyse vos abonnements et vérifie vos abonnés, puis vous montre qui s’est désabonné. Il ne fait que lire et, si aucun onglet X n’est ouvert à ce moment-là, il attend que vous en ouvriez un."
+      },
+      {
+        "title": "Retirer les abonnés spam et les bots",
+        "text": "L’onglet « Bots probables » trouve les abonnés qui ressemblent à du spam ou à des bots, avec les raisons : pas de photo ni de bio, un identifiant plein de chiffres, aucun post ou un compte tout neuf. Retirez-les dans une session à rythme contrôlé ; ils n’apparaîtront pas ensuite dans « Se sont désabonnés »."
+      },
+      {
+        "title": "Sauvegarder vos données d’abonnés",
+        "text": "« Tout sauvegarder » enregistre vos instantanés d’abonnés, votre historique, vos listes blanches, vos groupes et vos paramètres dans un seul fichier, pour les transférer sur un autre ordinateur ou navigateur. La restauration ne fait qu’ajouter, elle ne supprime jamais rien."
+      }
+    ]
+  },
+  "faq": {
+    "eyebrow": "Questions",
+    "title": "À propos du suivi des abonnés",
+    "items": [
+      {
+        "id": "past",
+        "q": "Le suivi peut-il montrer les désabonnements d’avant l’installation ?",
+        "a": [
+          "Aucun outil de suivi ne le peut. X ne garde pas d’historique des désabonnements : le suivi commence donc avec votre premier instantané complet de vos abonnés et montre les changements à partir de là."
+        ]
+      },
+      {
+        "id": "big",
+        "q": "Est-ce que ça marche pour les gros comptes ?",
+        "a": [
+          "Oui. Pour les comptes de plus de 20 000 abonnés, la vérification des abonnés se lance quand vous appuyez sur « Vérifier maintenant » sur la page Abonnés, et non après chaque analyse, car lire une très grande liste prend du temps."
+        ]
+      },
+      {
+        "id": "notify",
+        "q": "Peut-il me prévenir quand quelqu’un se désabonne de moi ?",
+        "a": [
+          "Oui, si vous le souhaitez. Les notifications de bureau sont désactivées par défaut ; activez-les dans les Paramètres et Chrome vous demandera l’autorisation. Elles s’affichent sur votre ordinateur. Rien n’est envoyé ailleurs."
+        ]
+      },
+      {
+        "id": "why",
+        "q": "Pourquoi quelqu’un apparaît-il dans « Se sont désabonnés » sans s’être désabonné ?",
+        "a": [
+          "Les comptes suspendus, désactivés et supprimés disparaissent des listes d’abonnés, tout comme les personnes qui vous bloquent. Le suivi indique qu’un compte n’est plus parmi vos abonnés ; ouvrez le profil si vous avez besoin de savoir pourquoi."
+        ]
+      },
+      {
+        "id": "free",
+        "q": "Le suivi des abonnés est-il gratuit ?",
+        "a": [
+          "Oui. Toutes les fonctionnalités d’UnfollowX Pro sont gratuites pour toujours, sans abonnement payant ni formule premium."
+        ]
+      },
+      {
+        "id": "checkin",
+        "q": "Peut-il vérifier mes abonnés automatiquement ?",
+        "a": [
+          "Oui, si vous activez le bilan hebdomadaire dans Paramètres → Abonnés et notifications. Une fois par semaine, il analyse vos abonnements et vérifie vos abonnés, puis vous montre qui s’est désabonné dans la Vue d’ensemble, dans la fenêtre de l’extension et par une notification, si vous les avez activées. Il ne fait que lire : il ne se désabonne jamais de personne, ne masque personne et ne retire personne."
+        ]
+      }
+    ]
+  },
+  "guides": {
+    "eyebrow": "Guides associés",
+    "title": "En savoir plus"
+  },
+  "cta": {
+    "title": "Commencez le suivi de vos abonnés dès aujourd’hui.",
+    "text": "Tous les changements à partir de votre premier instantané. Gratuit pour toujours, sans abonnement payant ni formule premium.",
+    "secondary": "Voir toutes les fonctionnalités"
+  }
+}

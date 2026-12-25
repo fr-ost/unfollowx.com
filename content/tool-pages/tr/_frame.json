@@ -7,10 +7,10 @@
   "nav": {
     "features": "Özellikler",
     "massUnfollow": "Toplu takipten çıkma",
+    "tracker": "Takibi bırakanlar",
     "guides": "Rehberler",
     "blog": "Blog",
     "faq": "SSS",
-    "privacy": "Gizlilik",
     "setup": "Kurulum rehberi"
   },
   "themeToggle": "Koyu modu aç/kapat",
@@ -24,6 +24,21 @@
   "darkTheme": "Koyu temaya geç",
   "lightTheme": "Açık temaya geç",
   "mobileNote": "Sonsuza dek ücretsiz · Abonelik yok · Premium plan yok",
+  "send": {
+    "button": "Bilgisayarıma gönder",
+    "short": "PC'ye gönder",
+    "copy": "Bağlantıyı kopyala",
+    "copied": "Bağlantı kopyalandı",
+    "email": "Bana e-postayla gönder",
+    "note": "UnfollowX Pro ücretsizdir ve bilgisayarda Chrome veya Edge'de çalışır. Telefonda çalışmaz.",
+    "store": "Chrome Web Store'da gör"
+  },
+  "edge": {
+    "cta": "Edge'e ekle: ücretsiz",
+    "short": "Edge'e ekle",
+    "also": "Microsoft Edge Add-ons'ta da var",
+    "opens": "(Microsoft Edge Add-ons'u yeni sekmede açar)"
+  },
   "footer": {
     "blurb": "Twitter (X) üzerinde toplu takipten çıkmak için ücretsiz bir Chrome eklentisi: takip etmeyenleri bul, takipçi değişikliklerini izle ve güvenli bir hızda toplu takipten çık. Sonsuza dek ücretsiz, premium plan yok.",
     "columns": {
@@ -42,6 +57,7 @@
       "features": "Özellikler",
       "howItWorks": "Nasıl çalışır",
       "setup": "Kurulum rehberi",
+      "video": "Video anlatım",
       "changelog": "Sürüm notları",
       "store": "Chrome Web Store",
       "guides": "Nasıl yapılır rehberleri",
@@ -60,5 +76,12 @@
     "promise": "Sonsuza dek ücretsiz. Abonelik yok. Premium ödeme duvarı yok.",
     "independent": "UnfollowX Pro bağımsızdır ve X Corp. ile bağlantılı değildir. X ve Twitter, sahiplerinin ticari markalarıdır.",
     "englishPages": "Çevirisi olmayan sayfalar İngilizce açılır."
+  },
+  "consent": {
+    "title": "Bu web sitesini geliştirmemize yardım eder misin?",
+    "text": "Ziyaretleri ve “Chrome’a ekle” tıklamalarını anlamak için Google Analytics ve Microsoft Clarity (ısı haritaları ve oturum kayıtları) kullanıyoruz. Analiz çerezlerine izin vermek için kabul et. Sen seçim yapana kadar hiçbir analiz çerezi kaydedilmez ve ikisi de yalnızca çerezsiz ölçümler alır. Reddedersen ikisi de bu sitede kapanır. Fikrini istediğin zaman sayfanın altından değiştirebilirsin. Bu seçim web sitesiyle ilgilidir, eklentiyle değil.",
+    "details": "Ayrıntılar (İngilizce)",
+    "decline": "Reddet",
+    "accept": "Analizi kabul et"
   }
 }

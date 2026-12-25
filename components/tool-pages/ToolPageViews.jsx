@@ -6,7 +6,7 @@ import Breadcrumbs from '@/components/Breadcrumbs';
 import CtaBand from '@/components/CtaBand';
 import FaqAccordion from '@/components/FaqAccordion';
 import Icon from '@/components/Icon';
-import InstallLink from '@/components/InstallLink';
+import InstallLink, { AlsoOnEdge } from '@/components/InstallLink';
 import JsonLd from '@/components/JsonLd';
 import KeyFacts from '@/components/KeyFacts';
 import Screenshot from '@/components/Screenshot';
@@ -15,10 +15,10 @@ import UserReviews from '@/components/UserReviews';
 import VideoEmbed from '@/components/VideoEmbed';
 import { TrackEvent } from '@/components/Analytics';
 import { richText } from '@/components/RichText';
-import { getArticle } from '@/lib/blog';
+import { articlePath, getArticle, getLocalArticles } from '@/lib/blog';
 import { faqPageSchema } from '@/lib/faq';
 import { LOCALES, getLocale } from '@/lib/i18n';
-import { SOFTWARE_ID, WEBSITE_ID, softwareSchema, softwareSchemaWithVideo } from '@/lib/seo';
+import { SOFTWARE_REF, WEBSITE_ID, softwareSchema } from '@/lib/seo';
 import { EXTENSION, absoluteUrl } from '@/lib/site';
 import { fill, getFrame, intlTag, toolLocales, toolPath } from '@/lib/tool-pages';
 
@@ -27,7 +27,7 @@ import { fill, getFrame, intlTag, toolLocales, toolPath } from '@/lib/tool-pages
 // Localized pages link to English guides (marked as English) and skip the
 // English-only reviews and video blocks.
 
-export const PAGE_UPDATED = '2026-12-22';
+export const PAGE_UPDATED = '2026-12-25';
 
 const R = ({ text, k }) => <>{richText(text, k)}</>;
 
@@ -83,6 +83,26 @@ function MoreSection({ data, headingId, looks }) {
   );
 }
 
+// Translated guides (all of them) first, then this page's English ones.
+function LocalGuides({ lang, slugs, common }) {
+  const local = getLocalArticles(lang);
+  const english = slugs.filter((slug) => !local.some((a) => a.slug === slug)).map(getArticle).filter(Boolean);
+  return (
+    <>
+      {local.length ? (
+        <ul className="tool-guides" role="list">
+          {local.map((a) => <li key={a.slug}><Link href={articlePath(a.slug, lang)}>{a.title}</Link></li>)}
+        </ul>
+      ) : null}
+      {local.length && english.length ? <p className="lp-note tool-guides-label">{common.moreInEnglish}</p> : null}
+      <ul className="tool-guides" role="list">
+        {english.map((a) => <li key={a.slug}><Link href={`/blog/${a.slug}`} hrefLang="en" lang="en">{a.title}</Link></li>)}
+      </ul>
+      {local.length ? null : <p className="lp-note">{common.guidesInEnglish}</p>}
+    </>
+  );
+}
+
 function Guides({ slugs, lang, common, location, eyebrow, title, headingId, note }) {
   const articles = slugs.map(getArticle).filter(Boolean);
   return (
@@ -91,24 +111,19 @@ function Guides({ slugs, lang, common, location, eyebrow, title, headingId, note
       {lang === 'en' ? (
         <div className="article-grid">{articles.map((a) => <ArticleCard key={a.slug} article={a} location={location} />)}</div>
       ) : (
-        <>
-          <ul className="tool-guides" role="list">
-            {articles.map((a) => <li key={a.slug}><Link href={`/blog/${a.slug}`} hrefLang="en" lang="en">{a.title}</Link></li>)}
-          </ul>
-          <p className="lp-note">{common.guidesInEnglish}</p>
-        </>
+        <LocalGuides lang={lang} slugs={slugs} common={common} />
       )}
       {note ? <p className="lp-note"><R text={note} k={`${headingId}-note`} /></p> : null}
     </section>
   );
 }
 
-function pageSchemas({ lang, page, t, faqId, extra = [], withVideo = false }) {
+function pageSchemas({ lang, page, t, faqId, extra = [] }) {
   const url = absoluteUrl(toolPath(page, lang));
   const l = lang === 'en' ? null : getLocale(lang);
   const base = lang === 'en'
-    ? [withVideo ? softwareSchemaWithVideo() : softwareSchema]
-    : [{ '@context': 'https://schema.org', '@type': 'WebPage', '@id': `${url}#webpage`, url, name: t.meta.title, inLanguage: l.hreflang, isPartOf: { '@id': WEBSITE_ID }, about: { '@id': SOFTWARE_ID } }];
+    ? [softwareSchema]
+    : [{ '@context': 'https://schema.org', '@type': 'WebPage', '@id': `${url}#webpage`, url, name: t.meta.title, inLanguage: l.hreflang, isPartOf: { '@id': WEBSITE_ID }, about: SOFTWARE_REF }];
   const faq = faqPageSchema(t.faq.items, url);
   if (l) faq.inLanguage = l.hreflang;
   return [...base, ...extra, { ...faq, '@id': `${url}#${faqId}` }];
@@ -131,14 +146,14 @@ export function MassUnfollowView({ lang, page, t, common }) {
     estimatedCost: { '@type': 'MonetaryAmount', currency: 'USD', value: '0' },
     tool: t.steps.howToTools.map((name) => ({ '@type': 'HowToTool', name })),
     step: t.steps.items.map((s, i) => ({ '@type': 'HowToStep', position: i + 1, name: s.name, text: s.text, url: `${url}#step-${i + 1}` })),
-    about: { '@id': SOFTWARE_ID }
+    about: SOFTWARE_REF
   };
   const number = new Intl.NumberFormat(f.tag);
   const presetName = (name) => common.presetNames[name] || name;
 
   return (
     <>
-      <JsonLd data={pageSchemas({ lang, page, t, faqId: 'faq', extra: [howTo], withVideo: true })} />
+      <JsonLd data={pageSchemas({ lang, page, t, faqId: 'faq', extra: [howTo] })} />
       <TrackEvent name="feature_page_view" params={{ feature_name: 'mass_unfollow' }} withPath />
 
       <section className="container lp-hero">
@@ -149,6 +164,7 @@ export function MassUnfollowView({ lang, page, t, common }) {
           <h1>{t.h1[0]}<span className="gradient-text">{t.h1[1]}</span></h1>
           <p className="lead">{t.lead}</p>
           <div className="cta-row"><InstallLink location="mass_hero" size="lg" srLabel={f.srLabel}>{common.install}</InstallLink></div>
+          <AlsoOnEdge location="mass_hero" />
           <StoreRating location="mass_hero" className="lp-rating" template={lang === 'en' ? undefined : common.rating} lang={f.tag} />
           <ul className="lp-points" role="list">
             {t.points.map((point) => <li key={point}><Icon name="check" />{point}</li>)}
@@ -211,7 +227,7 @@ export function MassUnfollowView({ lang, page, t, common }) {
             <h2 id="pace">{t.pace.title}</h2>
             <div className="prose"><ul>{t.pace.bullets.map((b, i) => <li key={i}><R text={b} k={`pace-${i}`} /></li>)}</ul></div>
           </div>
-          <div className="table-wrap" data-reveal="">
+          <div className="table-wrap" role="group" tabIndex={0} aria-label={t.pace.table.caption} data-reveal="">
             <table>
               <caption className="visually-hidden">{t.pace.table.caption}</caption>
               <thead><tr><th scope="col">{t.pace.table.preset}</th><th scope="col">{t.pace.table.between}</th><th scope="col">{t.pace.table.break}</th><th scope="col">{t.pace.table.daily}</th></tr></thead>
@@ -240,7 +256,7 @@ export function MassUnfollowView({ lang, page, t, common }) {
           <h2 id="compare">{t.compare.title}</h2>
           <p>{t.compare.intro}</p>
         </div>
-        <div className="table-wrap" data-reveal="">
+        <div className="table-wrap" role="group" tabIndex={0} aria-label={t.compare.caption} data-reveal="">
           <table>
             <caption className="visually-hidden">{t.compare.caption}</caption>
             <thead><tr>{t.compare.headers.map((h) => <th key={h} scope="col">{h}</th>)}</tr></thead>
@@ -280,7 +296,8 @@ export function MassUnfollowView({ lang, page, t, common }) {
         <FaqAccordion items={t.faq.items} idPrefix="mass-faq" />
       </section>
 
-      <Guides slugs={['how-to-mass-unfollow-accounts-on-x', 'how-to-unfollow-on-twitter', 'how-to-whitelist-accounts-before-unfollowing-on-x']} lang={lang} common={common} location="mass_guides" eyebrow={t.guides.eyebrow} title={t.guides.title} headingId="mass-guides" note={t.guides.note} />
+      {/* The English page links to the step-by-step guide once, in the steps note. */}
+      <Guides slugs={[lang === 'en' ? 'x-twitter-unfollow-limit-per-day' : 'how-to-mass-unfollow-accounts-on-x', 'how-to-unfollow-on-twitter', 'how-to-whitelist-accounts-before-unfollowing-on-x']} lang={lang} common={common} location="mass_guides" eyebrow={t.guides.eyebrow} title={t.guides.title} headingId="mass-guides" note={t.guides.note} />
 
       <CtaBand location="mass_cta" title={t.cta.title} text={t.cta.text} secondary={{ label: t.cta.secondary, href: '/features' }} ctaLabel={common.install} srLabel={f.srLabel} eyebrow={f.ctaEyebrow} note={f.ctaNote} />
     </>

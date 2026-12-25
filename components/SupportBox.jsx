@@ -11,7 +11,7 @@ export default function SupportBox({ id = 'support', headingLevel = 2, compact =
       <div className="support-intro">
         <div className="eyebrow">Contact &amp; support</div>
         <Heading id={`${id}-title`}>Questions or problems? Talk to the developer.</Heading>
-        <p>UnfollowX Pro is built and supported by {DEVELOPER.name}. For bug reports, include your extension version (bottom of the dashboard sidebar), your Chrome version and what happened — a screenshot helps.</p>
+        <p>UnfollowX Pro is built and supported by {DEVELOPER.name}. For bug reports, include your extension version (bottom of the dashboard sidebar), your Chrome version and what happened. A screenshot helps.</p>
       </div>
       <ul className="support-channels" role="list">
         <li className="support-channel primary">

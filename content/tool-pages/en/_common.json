@@ -1,7 +1,7 @@
 {
   "_note": "Strings shared by the three tool pages and the localized page frame.",
   "home": "Home",
-  "install": "Add to Chrome — Free Forever",
+  "install": "Add to Chrome: Free Forever",
   "updated": "Updated {date}",
   "rating": "{rating}/{best} · {count} ratings · {users} users on the Chrome Web Store",
   "keyFacts": {
@@ -13,7 +13,7 @@
     ],
     "platform": [
       "Platform",
-      "Google Chrome {minChrome} or later on desktop"
+      "Google Chrome {minChrome} or later, or Microsoft Edge, on a computer"
     ],
     "connect": [
       "How it connects",

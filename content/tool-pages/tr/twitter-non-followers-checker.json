@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Twitter (X) Takip Etmeyenleri Ücretsiz Takipten Çık | UnfollowX Pro",
-    "description": "Twitter (X) üzerinde seni takip etmeyenleri ücretsiz Chrome eklentisiyle bul: önce yalnızca okuyan bir kontrol, sonra kontrollü hızda toplu takipten çıkma."
+    "title": "Twitter (X) Takip Etmeyenleri Bulma ve Çıkarma: Ücretsiz",
+    "description": "Twitter takip etmeyenleri bulma ve çıkarma: ücretsiz Chrome eklentisi önce yalnızca okuyan bir kontrol yapar, sonra kontrollü hızda toplu takipten çıkar."
   },
   "breadcrumbs": [
     "Özellikler",
@@ -9,10 +9,10 @@
   ],
   "eyebrow": "Twitter / X takip etmeyenleri bulma aracı",
   "h1": [
-    "Twitter (X) Hesabında Takip Etmeyenleri Takipten Çık – ",
-    "Ücretsiz Kontrol Aracı"
+    "Twitter (X) ",
+    "Takip Etmeyenleri Bulma ve Çıkarma"
   ],
-  "lead": "Ücretsiz bir Chrome eklentisi olan UnfollowX Pro, takip ettiğin hesapları yalnızca okuyan tek bir taramayla Twitter (X) üzerinde seni kimin geri takip etmediğini gösterir. Listeyi incelersin, tutmak istediklerini korursun ve geri kalanları güvenli bir hızda toplu olarak takipten çıkarsın. Şifre yok, kayıt yok.",
+  "lead": "Twitter’da (X) takip etmeyenleri bulma ve çıkarma işini ücretsiz bir Chrome eklentisi olan UnfollowX Pro yapar: takip ettiğin hesapları yalnızca okuyan tek bir taramayla seni kimin geri takip etmediğini gösterir. Listeyi incelersin, tutmak istediklerini korursun ve geri kalanları güvenli bir hızda toplu olarak takipten çıkarsın. Şifre yok, kayıt yok. Ücretsizdir, ücretli planı yoktur ve telefonda değil, bilgisayarda Chrome veya Edge’de çalışır.",
   "points": [
     "Her hesap için X'in kendi “seni takip ediyor” işaretini kullanır",
     "Arka planda tarar: çoğu liste için yaklaşık bir dakika",

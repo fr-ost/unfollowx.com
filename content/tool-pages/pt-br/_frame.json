@@ -7,10 +7,10 @@
   "nav": {
     "features": "Recursos",
     "massUnfollow": "Unfollow em massa",
+    "tracker": "Quem deixou de me seguir",
     "guides": "Guias",
     "blog": "Blog",
     "faq": "FAQ",
-    "privacy": "Privacidade",
     "setup": "Guia de configuração"
   },
   "themeToggle": "Alternar modo escuro",
@@ -24,6 +24,21 @@
   "darkTheme": "Mudar para o tema escuro",
   "lightTheme": "Mudar para o tema claro",
   "mobileNote": "Grátis para sempre · Sem assinatura · Sem plano premium",
+  "send": {
+    "button": "Enviar para o meu computador",
+    "short": "Enviar ao PC",
+    "copy": "Copiar link",
+    "copied": "Link copiado",
+    "email": "Enviar para o meu e-mail",
+    "note": "O UnfollowX Pro é grátis e funciona no Chrome ou no Edge, no computador. Ele não funciona no celular.",
+    "store": "Ver na Chrome Web Store"
+  },
+  "edge": {
+    "cta": "Adicionar ao Edge: grátis",
+    "short": "Adicionar ao Edge",
+    "also": "Também no Microsoft Edge Add-ons",
+    "opens": "(abre o Microsoft Edge Add-ons em uma nova aba)"
+  },
   "footer": {
     "blurb": "Uma extensão grátis do Chrome para deixar de seguir em massa no Twitter (X): encontre quem não segue você de volta, acompanhe as mudanças nos seus seguidores e deixe de seguir várias contas de uma vez, em um ritmo seguro. Grátis para sempre, sem plano premium.",
     "columns": {
@@ -42,6 +57,7 @@
       "features": "Recursos",
       "howItWorks": "Como funciona",
       "setup": "Guia de configuração",
+      "video": "Vídeo passo a passo",
       "changelog": "Histórico de versões",
       "store": "Chrome Web Store",
       "guides": "Guias práticos",
@@ -60,5 +76,12 @@
     "promise": "Grátis para sempre. Sem assinatura. Sem recursos bloqueados por pagamento.",
     "independent": "O UnfollowX Pro é independente e não é afiliado à X Corp. X e Twitter são marcas de seus respectivos donos.",
     "englishPages": "Páginas sem tradução abrem em inglês."
+  },
+  "consent": {
+    "title": "Quer ajudar a melhorar este site?",
+    "text": "Usamos o Google Analytics e o Microsoft Clarity (mapas de calor e gravações de sessão) para entender as visitas e os cliques em “Adicionar ao Chrome”. Aceite para permitir cookies de análise. Até você escolher, nenhum cookie de análise é gravado e os dois só recebem medições sem cookies. Recusar desativa ambos neste site. Você pode mudar de ideia a qualquer momento no rodapé. Essa escolha é sobre o site, não sobre a extensão.",
+    "details": "Detalhes (em inglês)",
+    "decline": "Recusar",
+    "accept": "Aceitar análise"
   }
 }

@@ -1,4 +1,4 @@
-An X follower tracker shows how your followers change over time: who’s new, who left, and who follows you without being followed back. Every tracker — free or paid, app or extension — works by saving your followers list and comparing it with a later one. Understanding that one idea tells you what a tracker can measure, what it can’t, and how to read its results without jumping to conclusions.
+An X follower tracker shows how your followers change over time: who’s new, who left, and who follows you without being followed back. Every tracker, free or paid, app or extension, works by saving your followers list and comparing it with a later one. Understanding that one idea tells you what a tracker can measure, what it can’t, and how to read its results without jumping to conclusions.
 
 Trackers usually come with the reverse view too: [UnfollowX Pro](/) pairs its follower tracker with a [non-followers checker](/twitter-non-followers-checker) and a [paced bulk unfollow](/mass-unfollow-twitter), all free.
 
@@ -15,13 +15,13 @@ Because X doesn’t keep a history of who unfollowed you, nothing can be compare
 
 - **New followers since your last check**, so you can follow back the people you want.
 - **Lost followers since your last check**, with the window between the two checks.
-- **Followers you don’t follow back** — the mirror image of a non-follower list.
+- **Followers you don’t follow back**: the mirror image of a non-follower list.
 - **Growth over time**, if the tracker keeps a history of totals.
 
 ## What a tracker can’t tell you
 
 - **Why someone left.** A tracker reports a change, never the reason.
-- **The exact moment** of an unfollow — only that it happened between two checks.
+- **The exact moment** of an unfollow: only that it happened between two checks.
 - **Anything before your first snapshot.** No tool can reconstruct past unfollows.
 - **Whether a “lost” follower actually chose to unfollow.** Suspended, deactivated and deleted accounts drop out of follower lists too, and so does anyone who blocks you.
 
@@ -33,7 +33,7 @@ Because X doesn’t keep a history of who unfollowed you, nothing can be compare
 
 1. [Install it](/setup), open x.com in Chrome signed in, and press **Scan my following**.
 2. After the scan, it reads your followers in the background (read-only and paced, resuming where it stopped if interrupted). This first read is your baseline.
-3. Next time you scan — or press **Check now** on the dashboard’s **Followers** page — it reads again and compares.
+3. Next time you scan, or press **Check now** on the dashboard’s **Followers** page, it reads again and compares.
 4. The Followers page shows **Unfollowed you**, **New followers** and **You don’t follow back**, each with search, selection and CSV export.
 
 The dashboard’s Overview also includes a **growth chart** of following and followers over time (30 days, 90 days or all), built from your scans. Desktop notifications for new unfollowers are available but off by default.
@@ -50,7 +50,7 @@ A short list of lost followers is normal for almost any account. Before acting o
 
 ## What to do with tracker results
 
-- **Follow back** new followers you want to connect with — select them on the New followers tab.
+- **Follow back** new followers you want to connect with: select them on the New followers tab.
 - **Unfollow** accounts that left, if you prefer a mutual list. Accounts you still follow are marked so you can select them.
 - **Export** changes to CSV for your own records.
 
@@ -58,7 +58,7 @@ Follows and unfollows use the same pacing, breaks and daily limit, and X’s own
 
 ## Where the data lives
 
-UnfollowX Pro stores follower snapshots and change records in Chrome extension storage on your computer. They aren’t uploaded to the developer. Optional anonymous usage statistics are separate, never include your account or lists, and can be turned off in Settings — the [privacy policy](/privacy) has the exact details.
+UnfollowX Pro stores follower snapshots and change records in Chrome extension storage on your computer. They aren’t uploaded to the developer. Optional anonymous usage statistics are separate, never include your account or lists, and can be turned off in Settings. The [privacy policy](/privacy) has the exact details.
 
 [[cta]]
 

@@ -4,8 +4,9 @@ import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { useCallback, useEffect, useRef, useState } from 'react';
 import Icon from '@/components/Icon';
+import InstallLink from '@/components/InstallLink';
 import { track } from '@/lib/analytics';
-import { NAV_ITEMS, STORE_URL } from '@/lib/site';
+import { NAV_ITEMS } from '@/lib/site';
 
 const THEME_KEY = 'unfollowx-theme';
 
@@ -24,10 +25,10 @@ function localizedNav(locale, labels, localTools) {
   return [
     { label: n.features, href: '/features', match: (p) => p === '/features' },
     { label: n.massUnfollow, href: tool('mass-unfollow-twitter'), match: (p) => p.endsWith('/mass-unfollow-twitter') },
+    { label: n.tracker, href: tool('x-follower-tracker'), match: (p) => p.endsWith('/x-follower-tracker') },
     { label: n.guides, href: '/guides', match: (p) => p === '/guides' || p === '/setup' },
     { label: n.blog, href: '/blog', match: (p) => p.startsWith('/blog') },
-    { label: n.faq, href: '/faq', match: (p) => p === '/faq' },
-    { label: n.privacy, href: '/privacy', match: (p) => p === '/privacy' }
+    { label: n.faq, href: '/faq', match: (p) => p === '/faq' }
   ];
 }
 
@@ -97,7 +98,7 @@ export default function SiteHeader({ locale = null, labels = null, localTools = 
       else if (!event.shiftKey && document.activeElement === last) { event.preventDefault(); first.focus(); }
     };
     document.addEventListener('keydown', onKey);
-    const close = () => { if (window.innerWidth >= 1080) setOpen(false); };
+    const close = () => { if (window.innerWidth >= 1180) setOpen(false); };
     window.addEventListener('resize', close);
     return () => {
       document.body.style.overflow = previousOverflow;
@@ -178,12 +179,10 @@ export default function SiteHeader({ locale = null, labels = null, localTools = 
             <Icon name="moon" className="icon-moon" />
             <Icon name="sun" className="icon-sun" />
           </button>
-          <a className="btn btn-primary btn-sm" href={STORE_URL} target="_blank" rel="noopener" data-install="" data-location="header_nav">
-            <Icon name="install" />
-            <span className="header-cta-full">{L.ctaFull || 'Add to Chrome — Free'}</span>
+          <InstallLink location="header_nav" size="sm" phone="header" srLabel={L.opensStore}>
+            <span className="header-cta-full">{L.ctaFull || 'Add to Chrome: Free'}</span>
             <span className="header-cta-short">{L.ctaShort || 'Add to Chrome'}</span>
-            <span className="visually-hidden"> {L.opensStore || '(opens the Chrome Web Store in a new tab)'}</span>
-          </a>
+          </InstallLink>
           <button
             ref={toggleRef}
             type="button"
@@ -204,10 +203,7 @@ export default function SiteHeader({ locale = null, labels = null, localTools = 
           {navLink(setupItem, 'mobile_menu', items.length)}
         </nav>
         <div className="mobile-menu-foot">
-          <a className="btn btn-primary btn-lg" href={STORE_URL} target="_blank" rel="noopener" data-install="" data-location="mobile_menu">
-            <Icon name="install" /> {L.mobileCta || 'Add to Chrome — Free Forever'}
-            <span className="visually-hidden"> {L.opensStore || '(opens the Chrome Web Store in a new tab)'}</span>
-          </a>
+          <InstallLink location="mobile_menu" size="lg" srLabel={L.opensStore}>{L.mobileCta}</InstallLink>
           <button type="button" className="menu-theme" onClick={toggleTheme}>
             <Icon name="moon" className="icon-moon" />
             <Icon name="sun" className="icon-sun" />

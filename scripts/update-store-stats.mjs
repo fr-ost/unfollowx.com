@@ -71,9 +71,12 @@ const first = (...patterns) => {
   return null;
 };
 const rating = Number(first([text, /(\d(?:\.\d)?)\s*out of\s*5/i], [html, /"ratingValue"\s*:\s*"?(\d(?:\.\d+)?)/], [text, /\b(\d\.\d)\s*★/]));
-const ratingCountRaw = first([text, /(\d[\d,.]*)\s+ratings?\b/i], [html, /"ratingCount"\s*:\s*"?(\d+)/]);
+// A whole number right before "ratings": the header prints "5.0 rating …" first,
+// and that average must not be read as a count.
+const ratingCountRaw = first([text, /(?<![\d.,])(\d{1,3}(?:,\d{3})+|\d+)\s+ratings?\b/i], [html, /"ratingCount"\s*:\s*"?(\d+)/]);
 const ratingCount = ratingCountRaw ? Number(ratingCountRaw.replace(/[,.]/g, '')) : NaN;
-const users = first([text, /(\d[\d,.]*\+?)\s+users\b/i]);
+// The store rounds the number and may shorten it: "1,000 users", "1K users".
+const users = first([text, /(\d[\d,.]*\s?[KM]?\+?)\s+users\b/i]);
 const version = first([text, /\bVersion\s*:?\s*(\d+(?:\.\d+){1,3})\b/i], [html, /"version"\s*:\s*"(\d+(?:\.\d+){1,3})"/]);
 const updatedRaw = first([text, /\bUpdated\s*:?\s*([A-Z][a-z]+ \d{1,2}, \d{4})/]);
 const updatedDate = updatedRaw ? new Date(`${updatedRaw} 12:00 UTC`) : null;

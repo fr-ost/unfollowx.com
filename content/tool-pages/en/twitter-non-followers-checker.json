@@ -1,6 +1,6 @@
 {
   "meta": {
-    "title": "Unfollow Non-Followers on Twitter (X) – Free Checker",
+    "title": "Unfollow Non-Followers on Twitter (X): Free Checker",
     "description": "Find and unfollow non-followers on Twitter (X) with a free Chrome extension: a read-only check of who doesn’t follow you back, then a paced bulk unfollow."
   },
   "breadcrumbs": [
@@ -9,10 +9,10 @@
   ],
   "eyebrow": "Twitter / X non-followers checker",
   "h1": [
-    "Unfollow Non-Followers on Twitter (X) – ",
+    "Unfollow Non-Followers on Twitter (X): ",
     "Free Checker"
   ],
-  "lead": "UnfollowX Pro, a free Chrome extension, shows who doesn’t follow you back on Twitter (X) after one read-only scan of the accounts you follow. You review the list, protect anyone you want to keep, and unfollow the rest in bulk at a safe pace. No password and no sign-up.",
+  "lead": "UnfollowX Pro shows who doesn’t follow you back on Twitter (X) after one read-only scan of the accounts you follow. You review the list, protect anyone you want to keep, and unfollow the rest in bulk at a safe pace. It is free, with no paid plan and no sign-up, and it runs in Chrome or Edge on a computer, not on a phone.",
   "points": [
     "Uses X’s own “follows you” flag for every account",
     "Scans in the background, about a minute for most lists",

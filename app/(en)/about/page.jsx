@@ -6,13 +6,14 @@ import Icon from '@/components/Icon';
 import JsonLd from '@/components/JsonLd';
 import { DISAMBIGUATION, officialFacts } from '@/lib/official-facts';
 import SupportBox from '@/components/SupportBox';
-import { AUTHOR_ID, ORGANIZATION_ID, SOFTWARE_ID, WEBSITE_ID, buildMetadata } from '@/lib/seo';
-import { DEVELOPER, EXTENSION, PRODUCT_DESCRIPTION, PUBLISHER, STORE_URL, absoluteUrl } from '@/lib/site';
+import { AUTHOR_ID, ORGANIZATION_ID, SOFTWARE_REF, WEBSITE_ID, buildMetadata } from '@/lib/seo';
+import { PUBLISHER_URL } from '@/lib/owner-inputs';
+import { DEVELOPER, EDGE_STORE_URL, EXTENSION, PRODUCT_DESCRIPTION, PUBLISHER, STORE_URL, absoluteUrl } from '@/lib/site';
 
 const PATH = '/about';
 
 export const metadata = buildMetadata({
-  title: 'About UnfollowX Pro – Who Makes It',
+  title: 'About UnfollowX Pro: Who Makes It',
   description: 'Who makes UnfollowX Pro: an independent, free Chrome extension for Twitter (X), built by Shahriar Ahmed and published by Unique Labs. Not affiliated with X.',
   path: PATH
 });
@@ -27,7 +28,7 @@ export default function AboutPage() {
     name: 'About UnfollowX Pro',
     isPartOf: { '@id': WEBSITE_ID },
     about: { '@id': ORGANIZATION_ID },
-    mainEntity: { '@id': SOFTWARE_ID },
+    mainEntity: SOFTWARE_REF,
     author: { '@id': AUTHOR_ID },
     inLanguage: 'en'
   };
@@ -62,14 +63,14 @@ export default function AboutPage() {
         <p>{DISAMBIGUATION} Check the <Link href="/changelog">changelog</Link> for every release.</p>
 
         <h2>The developer</h2>
-        <p>UnfollowX Pro is built and maintained by <a href={DEVELOPER.url} target="_blank" rel="noopener author">{DEVELOPER.name}</a> and published by {PUBLISHER}. The same person answers support messages, so bug reports and feature ideas reach the person who writes the code.</p>
+        <p>UnfollowX Pro is built and maintained by <a href={DEVELOPER.url} target="_blank" rel="noopener author">{DEVELOPER.name}</a> and published by <a href={PUBLISHER_URL} target="_blank" rel="noopener">{PUBLISHER}</a>. The same person answers support messages, so bug reports and feature ideas reach the person who writes the code.</p>
 
         <h2>What UnfollowX Pro is</h2>
         <ul>
-          <li><strong>A Chrome extension</strong> for x.com and twitter.com (desktop Chrome {EXTENSION.minChrome}+), currently version {EXTENSION.version}, available on the <a href={STORE_URL} target="_blank" rel="noopener" data-install="" data-location="about">Chrome Web Store</a>.</li>
+          <li><strong>A Chrome extension</strong> for x.com and twitter.com (Chrome {EXTENSION.minChrome}+ or Microsoft Edge, on a computer), currently version {EXTENSION.version}, available on the <a href={STORE_URL} target="_blank" rel="noopener" data-install="" data-location="about">Chrome Web Store</a> and <a href={EDGE_STORE_URL} target="_blank" rel="noopener" data-install="" data-location="about">Microsoft Edge Add-ons</a>.</li>
           <li><strong>Free forever:</strong> no subscription, no premium tier and no paywalled features. An optional donation page inside the extension supports development.</li>
           <li><strong>Private by design:</strong> it works in your existing X session, never asks for your password, and keeps your lists in Chrome storage on your computer. See the <Link href="/privacy">privacy policy</Link>.</li>
-          <li><strong>Seven languages:</strong> {EXTENSION.languages.join(', ')}.</li>
+          <li><strong>{EXTENSION.languages.length} languages:</strong> {EXTENSION.languages.join(', ')}.</li>
         </ul>
 
         <h2>What it helps you do</h2>
@@ -83,7 +84,7 @@ export default function AboutPage() {
         <SupportBox id="support" />
       </div>
 
-      <CtaBand location="about_cta" title="Try UnfollowX Pro — it’s free." text="No sign-up, no password, no subscription." secondary={{ label: 'How mass unfollow works', href: '/mass-unfollow-twitter' }} />
+      <CtaBand location="about_cta" title="Try UnfollowX Pro: it’s free." text="No sign-up, no password, no subscription." secondary={{ label: 'How mass unfollow works', href: '/mass-unfollow-twitter' }} />
     </>
   );
 }

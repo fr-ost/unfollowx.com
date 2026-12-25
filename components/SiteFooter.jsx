@@ -2,8 +2,9 @@ import Link from 'next/link';
 import Icon from '@/components/Icon';
 import InstallLink from '@/components/InstallLink';
 import { ConsentSettingsButton } from '@/components/Analytics';
-import { CONTACT_EMAIL, PUBLISHER, STORE_URL, TELEGRAM_URL } from '@/lib/site';
+import { CONTACT_EMAIL, EDGE_STORE_URL, PUBLISHER, STORE_URL, TELEGRAM_URL } from '@/lib/site';
 import { LOCALES } from '@/lib/i18n';
+import { PUBLISHER_URL } from '@/lib/owner-inputs';
 
 // Footer columns as [label key, href]. English labels are the defaults; the
 // localized pages pass translated labels (content/tool-pages/<locale>/_frame.json)
@@ -18,8 +19,10 @@ const EN_LINKS = {
   features: 'Features',
   howItWorks: 'How it works',
   setup: 'Setup guide',
+  video: 'Video walkthrough',
   changelog: 'Changelog',
   store: 'Chrome Web Store',
+  edgeStore: 'Microsoft Edge Add-ons',
   guides: 'How-to guides',
   blog: 'Blog',
   faq: 'FAQ',
@@ -35,7 +38,7 @@ const EN_COLUMNS = { tools: 'Twitter (X) tools', product: 'Product', learn: 'Lea
 
 const columns = (tool) => [
   { key: 'tools', links: [['massUnfollow', tool('mass-unfollow-twitter')], ['checker', tool('twitter-non-followers-checker')], ['tracker', tool('x-follower-tracker')], ['alternatives', '/alternatives'], ['circleboom', '/alternatives/circleboom'], ['howToUnfollow', '/blog/how-to-unfollow-on-twitter']] },
-  { key: 'product', links: [['features', '/features'], ['howItWorks', '/#how-it-works'], ['setup', '/setup'], ['changelog', '/changelog'], ['store', STORE_URL]] },
+  { key: 'product', links: [['features', '/features'], ['howItWorks', '/#how-it-works'], ['setup', '/setup'], ['video', '/video'], ['changelog', '/changelog'], ['store', STORE_URL], ['edgeStore', EDGE_STORE_URL]] },
   { key: 'learn', links: [['guides', '/guides'], ['blog', '/blog'], ['faq', '/faq'], ['promise', '/#free-forever']] },
   { key: 'company', links: [['about', '/about'], ['privacy', '/privacy'], ['contact', '/faq#support'], ['telegram', TELEGRAM_URL], ['email', `mailto:${CONTACT_EMAIL}`]] }
 ];
@@ -56,7 +59,7 @@ export default function SiteFooter({ locale = null, labels = null, localTools = 
             <span>UnfollowX <span className="brand-pro">PRO</span></span>
           </Link>
           <p>{F.blurb || 'A free Chrome extension to mass unfollow on Twitter (X): find non-followers, track follower changes and bulk unfollow at a safe pace. Free forever, with no premium plan.'}</p>
-          <InstallLink location="footer" size="sm" srLabel={labels?.opensStore}>{labels ? labels.mobileCta : undefined}</InstallLink>
+          <InstallLink location="footer" size="sm" phone="compact" srLabel={labels?.opensStore}>{labels ? labels.mobileCta : undefined}</InstallLink>
         </div>
         {columns(tool).map((column) => (
           <div className="footer-col" key={column.key}>
@@ -68,7 +71,7 @@ export default function SiteFooter({ locale = null, labels = null, localTools = 
                 return (
                   <li key={key}>
                     {external ? (
-                      href === STORE_URL ? (
+                      href === STORE_URL || href === EDGE_STORE_URL ? (
                         <a href={href} target="_blank" rel="noopener" data-install="" data-location="footer_links">{label}</a>
                       ) : (
                         <a href={href} {...(href.startsWith('http') ? { target: '_blank', rel: 'noopener' } : {})}>{label}</a>
@@ -90,7 +93,7 @@ export default function SiteFooter({ locale = null, labels = null, localTools = 
         {otherLanguages.map((l) => <Link key={l.slug} href={`/${l.slug}`} hrefLang={l.hreflang} lang={l.hreflang} data-nav="footer" data-nav-item={l.name}>{l.name}</Link>)}
       </nav>
       <div className="container footer-bottom">
-        <span>© {year} UnfollowX Pro · {F.productOf || 'A product of'} {PUBLISHER}</span>
+        <span>© {year} UnfollowX Pro {F.productOf ? `· ${F.productOf}` : 'by'} <a href={PUBLISHER_URL} target="_blank" rel="noopener">{PUBLISHER}</a></span>
         <span className="footer-promise"><Icon name="infinity" /> {F.promise || 'Free forever. No subscription. No premium paywall.'}</span>
         <span>{F.independent || 'UnfollowX Pro is independent and not affiliated with X Corp. X and Twitter are trademarks of their owners.'}</span>
         {locale && F.englishPages ? <span>{F.englishPages}</span> : null}

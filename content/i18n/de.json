@@ -1,0 +1,171 @@
+{
+  "slug": "de",
+  "hreflang": "de",
+  "title": "UnfollowX Pro – Kostenlos & unbegrenzt auf X (Twitter) massenhaft entfolgen",
+  "summary": "Kostenloses, unbegrenztes Tool zum Massen-Entfolgen auf X (Twitter). Räume deine Liste auf und entfolge Nicht-Followern einfach, in sicherem Tempo.",
+  "intro": [
+    "UnfollowX Pro zeigt dir, wer dir auf X (Twitter) nicht zurückfolgt, wer dir entfolgt ist und welche Konten nichts mehr posten. Dann entfolgt es den Konten, die du auswählst, in sicherem Tempo, während du einfach weitersurfst. Kostenlos, ohne Limits, ohne Anmeldung und ohne Abo.",
+    "Funktioniert mit der neuen und der klassischen X-Website, in Chrome und Microsoft Edge."
+  ],
+  "sections": {
+    "features": {
+      "heading": "Was es kann",
+      "paragraphs": [],
+      "items": [
+        "Listet alle auf, denen du folgst und die dir nicht zurückfolgen",
+        "Entfolgt allen mit einem Klick oder nur denen, die du auswählst",
+        "Schlägt vor, wem du am ehesten zuerst entfolgen solltest, und sagt dir, warum",
+        "Zeigt, wer dir seit deiner letzten Prüfung entfolgt ist, und deine neuen Follower",
+        "Findet Konten, die seit 30 Tagen, 90 Tagen, 6 Monaten oder einem Jahr nichts gepostet haben",
+        "Findet Konten ohne blauen Haken",
+        "Schaltet Konten stattdessen stumm, wenn du ihnen nicht entfolgen möchtest",
+        "Findet Follower, die wie Bots aussehen, damit du sie als Follower entfernen kannst",
+        "Lässt dich zurückfolgen oder versehentlich entfernten Konten wieder folgen",
+        "Schützt die Menschen, die dir wichtig sind, mit einer Whitelist und einfachen Regeln",
+        "Arbeitet im Hintergrund weiter, mit Pausen und einem Tageslimit",
+        "Macht auf Wunsch einmal pro Woche einen Check und sagt dir, wer gegangen ist"
+      ],
+      "steps": [],
+      "faq": []
+    },
+    "how": {
+      "heading": "So funktioniert es",
+      "paragraphs": [
+        "Das war’s. Du kannst das Popup schließen oder den Tab wechseln, der Durchlauf geht weiter. Pausiere oder stoppe ihn, wann immer du willst."
+      ],
+      "items": [],
+      "steps": [
+        "Öffne x.com und melde dich wie gewohnt an.",
+        "Klick auf das Symbol der Erweiterung und dann auf „Meine Liste ‚Folge ich‘ scannen“. Das dauert etwa eine Minute und ändert nichts.",
+        "Sieh dir die Ergebnisse an. Füge alle, die du behalten willst, zur Whitelist hinzu.",
+        "Klick auf „Nicht-Follower entfolgen“ oder öffne das Dashboard und wähle genau aus, wer gehen soll."
+      ],
+      "faq": []
+    },
+    "unfollowers": {
+      "heading": "Sieh, wer dir entfolgt ist",
+      "paragraphs": [
+        "X sagt dir nicht, wenn jemand geht. UnfollowX Pro schon. Bei jedem Scan vergleicht es deine Follower mit der letzten Prüfung und zeigt, wer gegangen ist, wer neu ist und wem du noch nicht zurückfolgst. Liefert X eine unvollständige Liste, wird nichts verglichen, so taucht niemand fälschlich auf.",
+        "Schalte den Wochen-Check ein, dann musst du nicht einmal daran denken. Wähle einen Tag und eine Uhrzeit: Einmal pro Woche, sobald X in deinem Browser geöffnet ist, scannt er deine Liste „Folge ich“, prüft deine Follower und sagt dir dann, wer dir entfolgt ist und wie viele Konten einen Blick wert sind. Er liest nur: Er entfolgt niemandem, schaltet niemanden stumm und entfernt niemanden."
+      ],
+      "items": [],
+      "steps": [],
+      "faq": []
+    },
+    "suggested": {
+      "heading": "Wem du zuerst entfolgen solltest",
+      "paragraphs": [
+        "Du weißt nicht, wo du anfangen sollst? Der Tab „Vorgeschlagen“ stellt die Konten nach oben, bei denen sich das Entfolgen am meisten lohnt: Leute, die dir nicht zurückfolgen, seit Monaten nichts gepostet haben oder verlassen wirken. Jede Zeile sagt dir, warum. Die Entscheidung bleibt bei dir. Nichts wird für dich ausgewählt, und deine Whitelist und deine Behalten-Regeln haben immer Vorrang."
+      ],
+      "items": [],
+      "steps": [],
+      "faq": []
+    },
+    "choose": {
+      "heading": "Wähle genau aus, wer geht",
+      "paragraphs": [
+        "Das Dashboard listet alle auf, denen du folgst. Suche nach Name oder Bio und grenze die Liste ein: kein Profilbild, sehr wenige Posts, sehr wenige Follower, Konten, die viel mehr Leuten folgen, als ihnen folgen, private oder verifizierte Konten, wann sie X beigetreten sind und Wörter in ihrer Bio.",
+        "Wähle ein Konto aus oder tausend. Speichere eine Auswahl als Gruppe, um sie später wiederzuverwenden, oder exportiere sie als CSV-Datei. Du hast schon eine Liste mit Nutzernamen? Füge sie ein oder importiere eine CSV-Datei, und nur diesen Konten wird entfolgt.",
+        "Filter, die du oft nutzt, kannst du als smarte Gruppe speichern. Sie aktualisiert sich nach jedem Scan von selbst, sodass neue passende Konten automatisch auftauchen. Und Tastenkürzel machen lange Listen schnell: J und K zum Bewegen, X zum Ankreuzen, U, um den angekreuzten Konten zu entfolgen, M, um sie stummzuschalten. Mit ? siehst du alle."
+      ],
+      "items": [],
+      "steps": [],
+      "faq": []
+    },
+    "mute": {
+      "heading": "Stummschalten, weiterlesen oder entfernen",
+      "paragraphs": [
+        "Entfolgen ist nicht die einzige Möglichkeit.",
+        "Stummschalten: Folge jemandem weiter, aber sieh seine Posts und Antworten nicht mehr. Die Person wird nicht benachrichtigt, und du kannst die Stummschaltung im Verlauf wieder aufheben.",
+        "Weiterlesen: Schalte es in den Einstellungen ein, und jedes Konto wird vor dem Entfolgen zu einer privaten X-Liste hinzugefügt, sodass du es dort weiterlesen kannst. Nur du siehst diese Liste.",
+        "Follower entfernen: „Wahrscheinlich Bots“ auf der Seite „Follower“ zeigt Follower, denen du nicht folgst und die nach Spam aussehen (kein Foto und keine Bio, ein Nutzername voller Ziffern, keine Posts, brandneu, folgt Tausenden), mit den Gründen. Entferne die, die du auswählst, als Follower, im selben sicheren Tempo."
+      ],
+      "items": [],
+      "steps": [],
+      "faq": []
+    },
+    "keep": {
+      "heading": "Behalte, wer dir wichtig ist",
+      "paragraphs": [
+        "Niemandem auf deiner Whitelist wird jemals entfolgt. Füge Leute einzeln hinzu oder importiere eine ganze Liste aus einer CSV- oder Textdatei (du siehst vorher, wer hinzugefügt wird), und exportiere sie, um sie auf einem anderen Computer zu nutzen. Du kannst auch ganze Gruppen automatisch behalten: verifizierte Konten, private Konten, große Konten, alle, in deren Bio ein Wort deiner Wahl vorkommt, und Leute, denen du erst kürzlich gefolgt bist, damit sie Zeit haben, dir zurückzufolgen.",
+        "Versehentlich jemandem entfolgt? Öffne den Verlauf und klick auf „Wieder folgen“."
+      ],
+      "items": [],
+      "steps": [],
+      "faq": []
+    },
+    "safe": {
+      "heading": "Auf Sicherheit ausgelegt",
+      "paragraphs": [
+        "X schränkt Konten ein, die zu schnell entfolgen. Deshalb arbeitet UnfollowX Pro in menschlichem Tempo: zufällige Abstände zwischen den Konten, regelmäßige Pausen und ein Tageslimit (standardmäßig 400). Ist das Limit erreicht, pausiert es und macht danach von selbst weiter. Bittet X darum, langsamer zu werden, wartet es. Fordert X dich auf, dein Konto zu bestätigen, stoppt es und wartet auf dich.",
+        "Wähle Sicher, Ausgewogen oder Schnell oder lege eigene Werte fest. Mit Alt + Umschalt + S stoppst du sofort.",
+        "Kein Tool kann versprechen, dass X ein Konto nie einschränkt, aber vernünftige Einstellungen halten das Risiko gering."
+      ],
+      "items": [],
+      "steps": [],
+      "faq": []
+    },
+    "also": {
+      "heading": "Außerdem dabei",
+      "paragraphs": [],
+      "items": [
+        "Eine Sicherung von allem in einer Datei, zum Wiederherstellen auf einem anderen Computer",
+        "Ein Diagramm, das zeigt, wie sich „Folge ich“ und deine Follower über die Zeit entwickeln",
+        "Getrennte Daten für jedes X-Konto, das du nutzt",
+        "Optionale Desktop-Benachrichtigungen",
+        "Heller und dunkler Modus",
+        "{languages}"
+      ],
+      "steps": [],
+      "faq": []
+    },
+    "data": {
+      "heading": "Deine Daten bleiben bei dir",
+      "paragraphs": [
+        "Deine Liste „Folge ich“, deine Follower, deine Whitelist und dein Verlauf bleiben in deinem Browser. Sie werden nirgendwohin hochgeladen, und eine Sicherung ist eine Datei auf deinem eigenen Computer. Die Erweiterung nutzt die X-Sitzung, in der du schon angemeldet bist, und fragt nie nach deinem Passwort.",
+        "Um Installationen zu zählen und Fehler zu finden, sendet sie anonyme Nutzungsstatistiken: eine zufällige ID, die Version, deinen Browser und dein Land. Niemals deine IP-Adresse, dein X-Konto oder deine Listen. Du kannst das in den Einstellungen ausschalten."
+      ],
+      "items": [],
+      "steps": [],
+      "faq": []
+    },
+    "faq": {
+      "heading": "Fragen",
+      "paragraphs": [],
+      "items": [],
+      "steps": [],
+      "faq": [
+        {
+          "q": "Ist es wirklich kostenlos?",
+          "a": "Ja. Alle Funktionen sind kostenlos, und es gibt keine Obergrenze dafür, wie viele Konten du durchgehen kannst."
+        },
+        {
+          "q": "Wie vielen Konten kann ich pro Tag entfolgen?",
+          "a": "X nennt ein Limit von 400 Konten, denen du pro Tag folgen kannst, aber keine Zahl für das Entfolgen. Das Standardlimit in UnfollowX Pro liegt bei 400 Aktionen in einem gleitenden Zeitraum von 24 Stunden, und du kannst es ändern."
+        },
+        {
+          "q": "Entfolgt es auch meinen Freunden?",
+          "a": "Nein. Leuten, die dir zurückfolgen, wird nur entfolgt, wenn du „Allen entfolgen“ wählst. Konten auf der Whitelist wird nie entfolgt."
+        },
+        {
+          "q": "Funktioniert es mit dem neuen X-Design?",
+          "a": "Ja. Es funktioniert mit der neuen und der klassischen X-Website."
+        },
+        {
+          "q": "Entfolgt der Wochen-Check jemandem?",
+          "a": "Nein. Er liest nur deine Listen und sagt dir, was sich geändert hat. Entfolgen, Stummschalten und Entfernen passieren nur, wenn du sie selbst startest."
+        }
+      ]
+    },
+    "support": {
+      "heading": "Support",
+      "paragraphs": [
+        "Einen Fehler gefunden oder eine Idee? Nutze „Fehler melden“ in der Erweiterung. Nenne uns deine Erweiterungsversion und was passiert ist; ein Screenshot hilft.",
+        "UnfollowX Pro ist eine unabhängige Erweiterung. Sie wird nicht von X Corp. entwickelt, ist nicht mit X Corp. verbunden und wird nicht von X Corp. unterstützt. X und Twitter sind Marken ihrer jeweiligen Inhaber."
+      ],
+      "items": [],
+      "steps": [],
+      "faq": []
+    }
+  }
+}

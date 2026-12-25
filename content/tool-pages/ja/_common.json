@@ -1,0 +1,48 @@
+{
+  "_note": "Strings shared by the three tool pages and the localized page frame.",
+  "home": "ホーム",
+  "install": "Chrome に追加（無料）",
+  "updated": "更新日：{date}",
+  "rating": "{rating}/{best} · 評価 {count} 件 · Chrome ウェブストアのユーザー {users} 人",
+  "keyFacts": {
+    "title": "基本情報",
+    "caption": "UnfollowX Pro の基本情報",
+    "price": [
+      "料金",
+      "無料。有料プラン、サブスクリプション、お試し期間はありません。"
+    ],
+    "platform": [
+      "動作環境",
+      "パソコンの Google Chrome {minChrome} 以降、または Microsoft Edge"
+    ],
+    "connect": [
+      "接続のしくみ",
+      "Chrome ですでにログインしている X のセッション内で動作します。パスワードを求めることはありません。"
+    ],
+    "data": [
+      "データの保存場所",
+      "お使いのパソコンにある Chrome 拡張機能のストレージ。開発者のサーバーには保存されません。"
+    ],
+    "pacing": [
+      "初期設定のペース",
+      "アクションの間隔は {delay}、{every} 件ごとに {rest} の休憩、上限は直近 24 時間で {daily} 件（「バランス」プリセット）。すべて変更できます。"
+    ],
+    "languages": [
+      "対応言語",
+      "{count} 言語に対応：{list}"
+    ],
+    "version": [
+      "最新バージョン",
+      "{version}、{date}更新"
+    ],
+    "changelog": "変更履歴"
+  },
+  "presetNames": {
+    "Safe": "安全",
+    "Balanced": "バランス",
+    "Fast": "高速"
+  },
+  "guidesInEnglish": "これらのガイドは英語です。",
+  "moreInLanguage": "その他の日本語ページ",
+  "moreInEnglish": "英語のガイド"
+}

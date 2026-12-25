@@ -13,7 +13,7 @@
     ],
     "platform": [
       "Platform",
-      "Masaüstünde Google Chrome {minChrome} veya üzeri"
+      "Bilgisayarda Google Chrome {minChrome} veya üzeri ya da Microsoft Edge"
     ],
     "connect": [
       "Nasıl bağlanır",
@@ -43,5 +43,6 @@
     "Fast": "Hızlı"
   },
   "guidesInEnglish": "Bu rehberler İngilizce.",
-  "moreInLanguage": "Türkçe diğer sayfalar"
+  "moreInLanguage": "Türkçe diğer sayfalar",
+  "moreInEnglish": "İngilizce diğer rehberler:"
 }

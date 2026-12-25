@@ -3,67 +3,56 @@ import '@/app/styles/pages.css';
 import ArticleCard from '@/components/ArticleCard';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import CtaBand from '@/components/CtaBand';
+import ExtensionTable from '@/components/ExtensionTable';
 import FaqAccordion from '@/components/FaqAccordion';
 import Icon from '@/components/Icon';
 import InstallLink from '@/components/InstallLink';
 import JsonLd from '@/components/JsonLd';
 import Screenshot from '@/components/Screenshot';
 import { getArticle } from '@/lib/blog';
+import { CIRCLEBOOM, COMPETITORS_CHECKED } from '@/lib/competitors';
 import { faqPageSchema } from '@/lib/faq';
-import { SOFTWARE_ID, WEBSITE_ID, buildMetadata } from '@/lib/seo';
+import { SOFTWARE_REF, WEBSITE_ID, buildMetadata } from '@/lib/seo';
 import { EXTENSION, absoluteUrl } from '@/lib/site';
 
 const PATH = '/alternatives/circleboom';
-const TITLE = 'Free Circleboom Alternative for Mass Unfollow on Twitter (X)';
+const TITLE = 'Circleboom Alternatives for Unfollowing on X (Twitter)';
 
 export const metadata = buildMetadata({
   title: TITLE,
   absoluteTitle: true,
-  description: 'Looking for a free Circleboom alternative to mass unfollow on Twitter (X)? Compare UnfollowX Pro: free Chrome extension, no password, whitelist, safe pace.',
+  description: 'Circleboom alternatives for unfollowing on X (Twitter): four browser extensions compared by free plan, protect list and pacing, and when Circleboom is better.',
   path: PATH
 });
 
-// ---------------------------------------------------------------------------
-// Competitor facts. TODO(owner): re-verify every Circleboom cell on
-// circleboom.com before each update and change `checked` below.
-// Checked 2026-11-22 from search results only (circleboom.com could not be
-// opened from the build environment):
-//   - Pricing page: a free plan with limits and several paid plans. Prices are
-//     deliberately NOT quoted (they change and differ between sources).
-//   - Help center, "What are the limitations of your app": the freemium plan
-//     excludes some modules including Whitelist/Blacklist; unfollows are
-//     limited to 50 per 15 minutes and 800 per 24 hours (corrected 2026-11-22).
-//   - Account connection: assumed to be X's official app authorisation
-//     (OAuth) — TODO confirm.
-// Unverified cells say "check Circleboom’s site" instead of guessing.
-// ---------------------------------------------------------------------------
-const checked = 'November 2026';
+// Circleboom facts live in lib/competitors.js, with their sources.
+const checked = COMPETITORS_CHECKED;
 
 const rows = [
-  ['What it is', 'A Chrome extension focused on your following list', 'A web-based social media management tool (Twitter/X and other networks)'],
-  ['Price', 'Free forever — no paid tier, no trial', 'Free plan with limits; paid plans for more (see Circleboom’s pricing page)'],
-  ['How it reaches your account', 'Inside the X session already signed in to Chrome; never asks for your password', 'You connect your X account to Circleboom’s web app (check the permissions it requests)'],
-  ['Find non-followers and inactive accounts', 'Yes — Don’t follow back, Mutuals, Inactive 30d / 90d / 180d / 1y, Not blue', 'Yes (check Circleboom’s site for current filters)'],
-  ['Whitelist', 'Included, respected in every mode, plus Keep rules', 'Listed by Circleboom’s help center as not included in the free plan'],
-  ['Pacing', `Random delays, breaks and a daily limit you set (${EXTENSION.defaultDailyLimit} by default); rests or stops when X asks`, 'Up to 800 unfollows per 24 hours (50 per 15 minutes), per its help center (checked Nov 2026)'],
-  ['Where your lists are kept', 'Chrome extension storage on your computer', 'Processed by Circleboom’s online service (see its privacy policy)'],
-  ['Undo', 'History with Follow again', 'Check Circleboom’s site'],
-  ['Posting, scheduling, analytics', 'No — following management only', 'Yes — part of its wider toolset'],
-  ['Works on phone', 'No — desktop Chrome 116+', 'In a browser (check Circleboom’s site for mobile apps)']
+  ['What it is', 'A Chrome and Edge extension for your following list', 'A web app for managing an X account, with a separate posting tool for other networks'],
+  ['Price', 'Free, with no paid plan and no trial', `${CIRCLEBOOM.free}. ${CIRCLEBOOM.paid} (see Circleboom’s pricing page)`],
+  ['How it reaches your account', 'Inside the X session already open in your browser. It never asks for your password', CIRCLEBOOM.connects],
+  ['Lists you can clean up', 'Not following back, mutuals, inactive for 30, 90, 180 days or a year, not blue, few posts', CIRCLEBOOM.filters],
+  ['Protected accounts', 'Whitelist in every mode, plus Keep rules for groups', CIRCLEBOOM.protect],
+  ['Pacing', `Random gaps, breaks and a daily limit you set (${EXTENSION.defaultDailyLimit} by default)`, CIRCLEBOOM.pacing],
+  ['Where your lists are kept', 'In extension storage on your computer', 'Collected by Circleboom’s online service (see its privacy policy)'],
+  ['Undo', 'History with Follow again', 'We could not confirm this on its help pages'],
+  ['Posting, scheduling, analytics', 'No, it only manages who you follow', 'Yes'],
+  ['Works on a phone', 'No, only on a computer', CIRCLEBOOM.phone]
 ];
 
 const switchSteps = [
-  { name: 'Install UnfollowX Pro', text: 'Add the free extension from the Chrome Web Store and open x.com in Chrome while signed in. There is no account to create.' },
+  { name: 'Install UnfollowX Pro', text: 'Add the free extension to Chrome or Edge on a computer, then open x.com while signed in. There is no account to create.' },
   { name: 'Scan and protect', text: 'Press “Scan my following”, then whitelist the accounts you always want to keep and turn on any Keep rules you need.' },
-  { name: 'Review and unfollow at a safe pace', text: 'Filter the list, select the accounts to remove and start a paced run. If you no longer use another tool, remove its access in X’s settings under connected apps.' }
+  { name: 'Review and unfollow at a safe pace', text: 'Filter the list, select the accounts to remove and start a paced run. If you no longer need Circleboom, remove its access in X’s settings under connected apps.' }
 ];
 
 const faqs = [
-  { id: 'free', q: 'Is UnfollowX Pro really a free Circleboom alternative?', a: ['For following management, yes. UnfollowX Pro is free forever with no paid tier: non-follower and inactive filters, whitelist, Keep rules, CSV, history and paced bulk unfollow are all included. It doesn’t replace Circleboom’s posting, scheduling or analytics tools.'] },
-  { id: 'password', q: 'Do I have to connect my X account or share my password?', a: ['No. UnfollowX Pro runs inside the X session you are already signed in to in Chrome. It never asks for your password and has no account system of its own.'] },
+  { id: 'free', q: 'Is there a free alternative to Circleboom for unfollowing?', a: ['Yes. UnfollowX Pro is free with no paid plan, and that includes bulk unfollow, filters, the whitelist, history and CSV files. The other extensions in the table above also have free plans, with a daily or weekly cap. None of them replaces Circleboom’s posting, scheduling or analytics.'] },
+  { id: 'password', q: 'Do I have to connect my X account or share my password?', a: ['Not with UnfollowX Pro. It runs inside the X session already open in your browser, never asks for your password and has no accounts of its own. Circleboom doesn’t ask for your X password either: you authorize it on X’s own sign-in screen.'] },
   { id: 'both', q: 'Can I use UnfollowX Pro and Circleboom together?', a: ['Yes, they don’t conflict. Avoid running bulk actions in both at the same time, though: X counts every action on your account, whichever tool makes it.'] },
   { id: 'limits', q: 'Will switching tools change X’s limits?', a: ['No. X applies the same limits and rules to every account whatever tool you use, and no tool can guarantee X will never limit an account. UnfollowX Pro paces runs with delays, breaks and a daily limit, rests when X asks it to slow down and stops if X asks you to verify.'] },
-  { id: 'accurate', q: 'How accurate is this comparison?', a: [`We make UnfollowX Pro, so we are not neutral. Circleboom details come from its public pricing and help pages as of ${checked} and may have changed. We don’t quote prices; check Circleboom’s own pricing page.`] }
+  { id: 'accurate', q: 'How accurate is this comparison?', a: [`We make UnfollowX Pro, so we are not neutral. Circleboom details come from its own help center, and the other extensions from their Chrome Web Store listings, all checked in ${checked}. We don’t quote prices because they change.`] }
 ];
 
 export default function CircleboomAlternativePage() {
@@ -77,7 +66,7 @@ export default function CircleboomAlternativePage() {
     url,
     name: TITLE,
     isPartOf: { '@id': WEBSITE_ID },
-    about: { '@id': SOFTWARE_ID },
+    about: SOFTWARE_REF,
     inLanguage: 'en'
   };
   const howTo = {
@@ -95,10 +84,10 @@ export default function CircleboomAlternativePage() {
 
       <section className="container lp-hero">
         <div className="page-hero">
-          <Breadcrumbs items={[{ name: 'Alternatives', path: '/alternatives' }, { name: 'Circleboom alternative', path: PATH }]} />
-          <div className="eyebrow" style={{ marginTop: 28 }}>Circleboom alternative</div>
-          <h1>Free Circleboom Alternative for Mass Unfollow on <span className="gradient-text">Twitter (X)</span></h1>
-          <p className="lead">If all you need from Circleboom is cleaning up who you follow, UnfollowX Pro does that job for free: a Chrome extension that finds non-followers and inactive accounts and lets you mass unfollow on Twitter (X) at a safe pace — no password, no subscription.</p>
+          <Breadcrumbs items={[{ name: 'Alternatives', path: '/alternatives' }, { name: 'Circleboom alternatives', path: PATH }]} />
+          <div className="eyebrow" style={{ marginTop: 28 }}>Circleboom alternatives</div>
+          <h1>Circleboom Alternatives for Unfollowing on <span className="gradient-text">X (Twitter)</span></h1>
+          <p className="lead">If you only want to clean up who you follow, a browser extension does that job without a Circleboom plan. UnfollowX Pro (ours) is free with no paid plan and runs in Chrome or Edge on a computer. Circleboom is the better choice if you also want scheduling or analytics, or if you need to work from your phone.</p>
           <div className="cta-row">
             <InstallLink location="circleboom_hero" size="lg" />
             <Link className="btn btn-secondary btn-lg" href="/mass-unfollow-twitter" data-cta="How mass unfollow works" data-cta-location="circleboom_hero">How it works <Icon name="arrowRight" className="btn-arrow" /></Link>
@@ -107,13 +96,23 @@ export default function CircleboomAlternativePage() {
         <Screenshot shot="following" preload alt="Circleboom alternative for Twitter unfollow: the UnfollowX Pro Following page with the Don’t follow back tab, filters, whitelist shields and bulk actions" caption="UnfollowX Pro’s Following page (real interface, sample accounts)" sizes="(max-width: 960px) 100vw, 580px" className="lp-shot" />
       </section>
 
+      <section className="container lp-section" aria-labelledby="options">
+        <div className="section-head" data-reveal="">
+          <div className="eyebrow">Your options</div>
+          <h2 id="options">Four Circleboom alternatives for unfollowing</h2>
+          <p>All four are browser extensions, so they need a computer. The facts come from each extension’s own Chrome Web Store listing, checked in {checked}. We make the first one.</p>
+        </div>
+        <ExtensionTable />
+        <p className="lp-note">For a longer comparison, with scripts and unfollowing by hand, read <Link href="/blog/best-free-x-unfollow-tools-what-to-look-for">the best X (Twitter) unfollow tools</Link>.</p>
+      </section>
+
       <section className="container lp-section" aria-labelledby="compare">
         <div className="section-head" data-reveal="">
           <div className="eyebrow">Side by side</div>
           <h2 id="compare">UnfollowX Pro vs Circleboom for unfollowing</h2>
-          <p>A factual comparison for one job: managing who you follow on X. Circleboom details come from its public pricing and help pages as of {checked} and may have changed; anything we couldn’t confirm says so.</p>
+          <p>One job only: managing who you follow on X. Circleboom’s details come from <a href="https://help.circleboom.com/twitter" target="_blank" rel="noopener">its help center</a>, checked in {checked}. Where we could not confirm something, we say so.</p>
         </div>
-        <div className="table-wrap" data-reveal="">
+        <div className="table-wrap" role="group" tabIndex={0} aria-label="UnfollowX Pro compared with Circleboom" data-reveal="">
           <table>
             <caption className="visually-hidden">UnfollowX Pro compared with Circleboom for managing an X following list</caption>
             <thead><tr><th scope="col">Feature</th><th scope="col">UnfollowX Pro</th><th scope="col">Circleboom</th></tr></thead>
@@ -141,7 +140,8 @@ export default function CircleboomAlternativePage() {
             <ul className="lp-points" role="list">
               <li><Icon name="check" />You also want post scheduling and analytics in the same tool</li>
               <li><Icon name="check" />You manage several social networks, not only X</li>
-              <li><Icon name="check" />You need to work from a browser where you can’t install extensions</li>
+              <li><Icon name="check" />You want to unfollow from your phone</li>
+              <li><Icon name="check" />You can’t install browser extensions on your computer</li>
             </ul>
           </div>
         </div>
@@ -161,7 +161,7 @@ export default function CircleboomAlternativePage() {
       </section>
 
       <section className="container lp-section" aria-labelledby="cb-faq">
-        <div className="section-head" data-reveal=""><div className="eyebrow">Questions</div><h2 id="cb-faq">Circleboom alternative FAQ</h2></div>
+        <div className="section-head" data-reveal=""><div className="eyebrow">Questions</div><h2 id="cb-faq">Questions about switching from Circleboom</h2></div>
         <FaqAccordion items={faqs} idPrefix="cb-faq" />
       </section>
 
@@ -171,7 +171,7 @@ export default function CircleboomAlternativePage() {
         <p className="lp-note">Also see <Link href="/alternatives">all unfollow tool alternatives</Link>, the <Link href="/mass-unfollow-twitter">mass unfollow tool</Link>, the <Link href="/twitter-non-followers-checker">non-followers checker</Link> and <Link href="/features">all features</Link>.</p>
       </section>
 
-      <CtaBand location="circleboom_cta" title="Clean up who you follow — free." text="A focused, free alternative for unfollowing on Twitter (X). No password, no subscription, whitelist always respected." secondary={{ label: 'How mass unfollow works', href: '/mass-unfollow-twitter' }} />
+      <CtaBand location="circleboom_cta" title="Clean up who you follow, free." text="A focused, free alternative for unfollowing on Twitter (X). No password, no subscription, whitelist always respected." secondary={{ label: 'How mass unfollow works', href: '/mass-unfollow-twitter' }} />
     </>
   );
 }

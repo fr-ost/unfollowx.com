@@ -12,7 +12,7 @@ This guide explains what X actually publishes, what a limit looks like, what to 
 X’s help center page [About following on X](https://help.x.com/en/using-x/x-follow-limit) describes two limits:
 
 - **A technical limit of 400 follows per day** for every account.
-- **Extra limits once you follow 5,000 accounts.** These depend on the ratio between your followers and the accounts you follow.
+- **Extra limits once you follow 5,000 accounts.** These depend on the ratio between your followers and the accounts you follow. New to that ratio? Read [X following vs followers, explained](/blog/x-following-vs-followers-explained).
 
 The page gives no separate number for unfollowing. X’s [automation rules](https://help.x.com/en/rules-and-policies/x-automation) cover the rest: following or unfollowing accounts in an aggressive, bulk or indiscriminate way is against its rules, whichever app or tool does it.
 

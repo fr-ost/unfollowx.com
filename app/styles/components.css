@@ -95,7 +95,7 @@
 .mobile-menu.is-open nav a { animation: menu-item-in var(--dur-4) var(--ease-out) both; animation-delay: calc(var(--i) * 35ms); }
 @keyframes menu-item-in { from { opacity: 0; transform: translateY(10px); } }
 
-@media (max-width: 1079px) {
+@media (max-width: 1179px) {
   .primary-nav { display: none; }
   .menu-toggle { display: grid; }
   .header-actions { margin-left: auto; }
@@ -391,6 +391,9 @@
 /* ---------- Tables ---------- */
 .table-wrap { overflow-x: auto; border: 1px solid var(--border); border-radius: var(--radius-lg); background: var(--surface); box-shadow: var(--shadow-sm); }
 .table-wrap table { width: 100%; border-collapse: collapse; font-size: .9375rem; min-width: 560px; }
+/* Two columns fit a phone; only wider tables need to scroll sideways. */
+.table-wrap table:not(:has(tr > :nth-child(3))) { min-width: 0; }
+.table-wrap a { color: var(--accent-text); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
 .table-wrap th, .table-wrap td { padding: 14px 18px; text-align: left; border-bottom: 1px solid var(--border); vertical-align: top; }
 .table-wrap thead th { font-size: var(--text-xs); text-transform: uppercase; letter-spacing: .07em; color: var(--text-3); font-weight: 650; background: var(--surface-2); }
 .table-wrap tbody tr:last-child > * { border-bottom: 0; }
@@ -422,7 +425,7 @@
   animation: consent-in var(--dur-4) var(--ease-out) both;
 }
 @keyframes consent-in { from { opacity: 0; transform: translateY(16px); } }
-.consent h2 { font-family: var(--font-sans); font-size: .9375rem; letter-spacing: -.01em; font-weight: 650; }
+.consent h2 { font-family: var(--font-sans); font-size: .9375rem; letter-spacing: -.01em; font-weight: 650; line-height: 1.35; }
 .consent p { margin-top: 6px; font-size: .8125rem; line-height: 1.6; color: var(--text-2); }
 .consent p a { color: var(--accent-text); text-decoration: underline; text-underline-offset: 2px; }
 .consent .cta-row { margin-top: 14px; gap: 8px; }
@@ -525,6 +528,8 @@
 .video-facade:hover .video-play, .video-facade:focus-visible .video-play { transform: scale(1.06); }
 .video-facade:focus-visible { outline: 3px solid var(--accent); outline-offset: -3px; }
 .video-badge { position: absolute; right: 12px; bottom: 12px; padding: 3px 8px; border-radius: 6px; background: rgba(0, 0, 0, .78); color: #fff; font-size: .8125rem; font-weight: 650; font-variant-numeric: tabular-nums; }
+.video-more { margin-top: var(--space-4); font-size: var(--text-sm); }
+.video-more a, .video-note a { color: var(--accent-text); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
 .video-chapters-title { font-weight: 700; font-size: var(--text-sm); color: var(--text); }
 .video-chapters ol { list-style: none; margin: var(--space-2) 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 4px 18px; }
 .video-chapters button { display: flex; gap: 10px; width: 100%; padding: 6px 0; border: 0; background: none; text-align: left; color: var(--text-2); font-size: var(--text-sm); cursor: pointer; }
@@ -565,3 +570,40 @@
 @media (max-width: 350px) {
   .site-header .brand > span { display: none; }
 }
+
+/* ---------- Send to my computer (components/SendToComputer.jsx) ----------
+   The extension needs a computer, so touch-only devices get this block in
+   place of the install button. Both are in the server HTML and only this
+   media query picks one, so nothing moves while the page loads. */
+.send { display: none; }
+@media (hover: none) and (pointer: coarse) {
+  .btn.install-link { display: none; }
+  .send { display: grid; justify-items: start; gap: 10px; min-width: 0; max-width: 100%; }
+  .cta-row > .send { flex: 1 1 100%; }
+  .inline-cta > .send { flex: 1 1 100%; }
+}
+.send-options { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.send-options[hidden] { display: none; }
+.send-status { font-size: .8125rem; font-weight: 600; color: var(--success); overflow-wrap: anywhere; }
+.send-status:empty { margin-inline-start: -8px; }
+.send p.send-note { margin: 0; max-width: 46ch; font-size: .875rem; line-height: 1.55; color: var(--text-2); }
+.send a.send-store { padding-block: 6px; font-size: .8125rem; font-weight: 600; color: var(--accent-text); text-decoration: underline; text-underline-offset: 3px; }
+.cta-band .send, .mobile-menu-foot .send { justify-items: center; }
+.cta-band .send p.send-note, .mobile-menu-foot .send p.send-note { text-align: center; }
+@media (max-width: 960px) { .hero-ctas .send { justify-items: center; } .hero-ctas .send-options { justify-content: center; } }
+.cta-band .send p.send-note, .article-cta .send p.send-note { color: var(--band-text-2); }
+.cta-band .send a.send-store, .article-cta .send a.send-store { color: #fff; }
+.cta-band .send-status, .article-cta .send-status { color: #fff; }
+.mobile-menu-foot .send .btn-lg { width: 100%; }
+.mobile-menu-foot .send-options, .cta-band .send-options { justify-content: center; }
+.footer-brand .send { margin-top: var(--space-6); }
+.footer-brand .send .btn { margin-top: 0; }
+.send-header { position: relative; }
+.send-header .send-options {
+  position: absolute; inset-block-start: calc(100% + 10px); inset-inline-end: 0; z-index: var(--z-overlay);
+  width: max-content; max-width: calc(100vw - 32px); padding: 10px; border-radius: var(--radius-md);
+  background: var(--surface); border: 1px solid var(--border-strong); box-shadow: var(--shadow-lg);
+}
+.also-edge { margin-top: var(--space-3); font-size: .875rem; }
+.also-edge a { color: var(--text-2); text-decoration: underline; text-underline-offset: 3px; }
+.also-edge a:hover { color: var(--text); }

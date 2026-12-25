@@ -1,10 +1,8 @@
 **Quick answer:** to mass unfollow on Twitter (X), use a tool that works through a list for you, because X itself only unfollows one account at a time. With UnfollowX Pro, a free Chrome extension, you scan your following list, protect the accounts you value, select a group and start a run that unfollows them at a measured pace.
 
-Twitter (X) has no bulk-unfollow button. Mass unfollowing means removing many accounts in one session, either by hand or with a tool that works through a list for you. The method that causes the fewest regrets — and the fewest problems with X — is always the same: **decide which group to remove, protect the accounts you value, review the selection, then unfollow at a measured pace.**
+> [!TIP] **Want the tool, not the guide?** Go to our [mass unfollow tool for Twitter (X)](/mass-unfollow-twitter). It is free, with no paid plan, and runs in Chrome or Edge on a computer, not on a phone ([here is why, and what to do](/blog/mass-unfollow-on-x-from-phone)).
 
-> [!TIP] **Looking for the tool rather than the guide?** [UnfollowX Pro’s mass unfollow tool for Twitter (X)](/mass-unfollow-twitter) is a free Chrome extension that does every step below: scan, filter, whitelist and a paced bulk unfollow run.
-
-This guide walks through the process with [UnfollowX Pro](/), but the principles apply whatever tool you use.
+This guide is the step-by-step version. The order matters more than the tool: **decide which group to remove, protect the accounts you value, review the selection, then unfollow at a measured pace.** The examples use [UnfollowX Pro](/), but the same steps apply to any tool.
 
 ## Before you start: what X allows
 
@@ -18,11 +16,11 @@ For what X publishes, what a limit looks like and how to pace a large cleanup, s
 
 “Mass unfollow” is vague; a good cleanup has a specific target. Common choices:
 
-- **Non-followers** — accounts that don’t follow you back. See [how to see who doesn’t follow you back](/blog/how-to-see-who-doesnt-follow-you-back-on-x).
-- **Inactive accounts** — accounts that haven’t posted in months. See [how to find inactive accounts](/blog/how-to-find-inactive-accounts-on-x).
-- **A filtered slice** — for example, no profile photo and fewer than 10 posts, or accounts that follow ten times more people than follow them.
-- **A specific list** — handles you’ve collected in a spreadsheet, imported as CSV or pasted text.
-- **Everyone** — a complete reset, covered in its own guide: [how to unfollow everyone on X](/blog/how-to-unfollow-everyone-on-x).
+- **Non-followers**: accounts that don’t follow you back. See [how to see who doesn’t follow you back](/blog/how-to-see-who-doesnt-follow-you-back-on-x).
+- **Inactive accounts**: accounts that haven’t posted in months. See [how to find inactive accounts](/blog/how-to-find-inactive-accounts-on-x).
+- **A filtered slice**: for example, no profile photo and fewer than 10 posts, or accounts that follow ten times more people than follow them.
+- **A specific list**: handles you’ve collected in a spreadsheet, imported as CSV or pasted text.
+- **Everyone**: a complete reset, covered in its own guide: [how to unfollow everyone on X](/blog/how-to-unfollow-everyone-on-x).
 
 ## Step 2: Scan your following list
 
@@ -39,7 +37,7 @@ Protection is checked before every single unfollow, even in the middle of a run,
 
 ## Step 4: Review and select
 
-Open the dashboard (**Review & pick** in the popup) and go to **Following**. Use the tabs — **Don’t follow back**, **Mutuals**, **Not blue**, **Inactive**, **All** — then narrow down with search and filters. The **Kept** tab shows everything currently protected, which is the quickest way to confirm your rules did what you meant.
+Open the dashboard (**Review & pick** in the popup) and go to **Following**. Use the tabs (**Don’t follow back**, **Mutuals**, **Not blue**, **Inactive**, **All**), then narrow down with search and filters. The **Kept** tab shows everything currently protected, which is the quickest way to confirm your rules did what you meant.
 
 Select accounts individually or in bulk. You can save a selection as a named group if you want to work through it over several days.
 
@@ -65,7 +63,7 @@ Choose **Unfollow selected** (or **Unfollow non-followers** in the popup) and co
 
 ## Step 7: Check your history
 
-**History** lists every account the extension unfollowed or followed, with timestamps and CSV export. If you removed someone by mistake, select them and press **Follow again** — see [recovering from an accidental unfollow](/blog/how-to-recover-from-an-accidental-unfollow-on-x).
+**History** lists every account the extension unfollowed or followed, with timestamps and CSV export. If you removed someone by mistake, select them and press **Follow again**. See [recovering from an accidental unfollow](/blog/how-to-recover-from-an-accidental-unfollow-on-x).
 
 ## How long does a mass unfollow take?
 
@@ -77,7 +75,7 @@ Mostly, it depends on your daily limit. A rough guide for the Balanced preset (a
 | 1,200 | about 5 days | about 3 days |
 | 3,000 | about 12 days | about 8 days |
 
-Within a day, 400 actions at the Balanced pace take a little over two hours of background time (about 93 minutes of gaps plus seven breaks). Slower is fine — the run continues by itself.
+Within a day, 400 actions at the Balanced pace take a little over two hours of background time (about 93 minutes of gaps plus seven breaks). Slower is fine: the run continues by itself.
 
 ## Mistakes to avoid
 
@@ -105,8 +103,8 @@ X doesn’t send notifications for unfollows.
 
 ### Does UnfollowX Pro limit how many accounts I can remove?
 
-No. There are no product quotas or paid tiers — the only limits are the pacing settings you choose and the ones X applies.
+No. There are no product quotas or paid tiers. The only limits are the pacing settings you choose and the ones X applies.
 
 ## The bottom line
 
-A good mass unfollow is mostly preparation: a clear target, a whitelist, a reviewed selection and a pace you’re comfortable with. Get those right and the run itself is the easy part — it happens in the background while you get on with your day.
+A good mass unfollow is mostly preparation: a clear target, a whitelist, a reviewed selection and a pace you’re comfortable with. Get those right and the run itself is the easy part: it happens in the background while you get on with your day.

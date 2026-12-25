@@ -1,28 +1,28 @@
 **Quick answer:** to unfollow everyone on Twitter (X) at once, you need a tool that works through your whole following list, because X has no “unfollow all” button. UnfollowX Pro, a free Chrome extension, has an **Unfollow all** option that skips your whitelist and paces the run with delays, breaks and a daily limit. Back up your list first.
 
-Sometimes trimming isn’t enough and you want a clean slate: a new direction for an account, a feed that no longer reflects you, or a brand account inherited with thousands of random follows. Twitter (X) has no “unfollow all” button, so unfollowing everyone at once means working through your whole list — by hand or with a tool — within the limits X applies to every account.
+Sometimes trimming isn’t enough and you want a clean slate: a new direction for an account, a feed that no longer reflects you, or a brand account inherited with thousands of random follows. Twitter (X) has no “unfollow all” button, so unfollowing everyone at once means working through your whole list, by hand or with a tool, within the limits X applies to every account.
 
-This guide covers whether a full reset is the right move, what to save before you start, and how to do it in stages. If you’d rather keep part of your list, a selective [mass unfollow on Twitter](/mass-unfollow-twitter) — non-followers or inactive accounts only — is often the better choice; you can [check who doesn’t follow you back](/twitter-non-followers-checker) first.
+This guide covers whether a full reset is the right move, what to save before you start, and how to do it in stages. If you’d rather keep part of your list, a selective [mass unfollow on Twitter](/mass-unfollow-twitter) (non-followers or inactive accounts only) is often the better choice; you can [check who doesn’t follow you back](/twitter-non-followers-checker) first.
 
 ## Is a full reset the right call?
 
 Unfollowing everyone is drastic and slow to undo. Consider the alternatives first:
 
 - **A partial cleanup** removes non-followers, inactive accounts or obvious spam and keeps the rest. See [how to clean up your X following list](/blog/a-thoughtful-guide-to-cleaning-up-your-x-following-list).
-- **Muting** hides an account’s posts without unfollowing.
+- **Muting** hides an account’s posts without unfollowing. See [what mute, unfollow and block each do](/blog/mute-vs-unfollow-vs-block-on-x).
 - **Lists** let you keep up with accounts in a separate timeline without following them from your main feed.
 
-A full reset makes most sense when the following list has very little you want to keep — and when you’re willing to rebuild deliberately afterwards.
+A full reset makes most sense when the following list has very little you want to keep, and when you’re willing to rebuild deliberately afterwards.
 
 ## Before you start: save what you might want later
 
 1. **Export your following list.** In UnfollowX Pro, scan your following list and use **Export** on the Following page to download a CSV with handles, names, profile links and more. It’s your record of who you followed. The [CSV guide](/blog/how-to-export-your-x-following-list-to-csv) explains the columns.
 2. **Optionally request X’s archive.** [X’s data archive](https://help.x.com/en/managing-your-account/accessing-your-x-data) is a second, official copy of your account data. It can take a few days to arrive.
-3. **Whitelist the handful you’ll keep.** Even in a full reset most people keep a few accounts — a partner, a close friend, a work account. Whitelisted accounts are never unfollowed, even in “unfollow all” mode.
+3. **Whitelist the handful you’ll keep.** Even in a full reset most people keep a few accounts: a partner, a close friend, a work account. Whitelisted accounts are never unfollowed, even in “unfollow all” mode.
 
 ## Option 1: Unfollow everyone by hand
 
-On your profile, open **Following** and press the **Following** button next to each account to unfollow it. For a list under a hundred or so accounts, that’s a quiet half hour. For thousands, it isn’t realistic — and rapid clicking can still run into X’s limits.
+On your profile, open **Following** and press the **Following** button next to each account to unfollow it. For a list under a hundred or so accounts, that’s a quiet half hour. For thousands, it isn’t realistic, and rapid clicking can still run into X’s limits.
 
 ## Option 2: Use “Unfollow all” in UnfollowX Pro
 
@@ -60,7 +60,7 @@ You don’t need to babysit it: the run continues across days, and History shows
 
 An empty following list is a chance to decide what your feed is for. A few habits help:
 
-- Follow in small batches, not hundreds at once — X’s follow limits apply to follows too.
+- Follow in small batches, not hundreds at once. X’s follow limits apply to follows too.
 - Use your exported CSV as a reference rather than re-following everything.
 - Re-follow specific people from **History → Unfollowed** with **Follow again**, which uses the same pacing as unfollows.
 

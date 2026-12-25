@@ -1,0 +1,48 @@
+{
+  "_note": "Strings shared by the three tool pages and the localized page frame.",
+  "home": "Startseite",
+  "install": "Kostenlos zu Chrome hinzufügen",
+  "updated": "Aktualisiert am {date}",
+  "rating": "{rating}/{best} · {count} Bewertungen · {users} Nutzer im Chrome Web Store",
+  "keyFacts": {
+    "title": "Das Wichtigste in Kürze",
+    "caption": "Das Wichtigste über UnfollowX Pro",
+    "price": [
+      "Preis",
+      "Kostenlos. Keine Bezahlversion, kein Abo, keine Testphase."
+    ],
+    "platform": [
+      "Plattform",
+      "Google Chrome ab Version {minChrome} oder Microsoft Edge, am Computer"
+    ],
+    "connect": [
+      "Verbindung zu X",
+      "Arbeitet in der X-Sitzung, in der du in Chrome schon angemeldet bist. Fragt nie nach deinem Passwort."
+    ],
+    "data": [
+      "Wo deine Daten liegen",
+      "Im Erweiterungsspeicher von Chrome auf deinem Computer, nicht auf den Servern des Entwicklers."
+    ],
+    "pacing": [
+      "Standardtempo",
+      "{delay} zwischen den Aktionen, {rest} Pause alle {every} Aktionen und bis zu {daily} Aktionen in einem gleitenden Zeitraum von 24 Stunden (Tempo „Ausgewogen“). Alles lässt sich anpassen."
+    ],
+    "languages": [
+      "Sprachen",
+      "{count} Sprachen für die Oberfläche: {list}"
+    ],
+    "version": [
+      "Neueste Version",
+      "{version}, aktualisiert am {date}"
+    ],
+    "changelog": "Änderungsprotokoll"
+  },
+  "presetNames": {
+    "Safe": "Sicher",
+    "Balanced": "Ausgewogen",
+    "Fast": "Schnell"
+  },
+  "guidesInEnglish": "Diese Anleitungen sind auf Englisch.",
+  "moreInLanguage": "Mehr auf Deutsch",
+  "moreInEnglish": "Weitere Anleitungen auf Englisch:"
+}
