@@ -281,7 +281,8 @@ export function MassUnfollowView({ lang, page, t, common }) {
         <FaqAccordion items={t.faq.items} idPrefix="mass-faq" />
       </section>
 
-      <Guides slugs={['how-to-mass-unfollow-accounts-on-x', 'how-to-unfollow-on-twitter', 'how-to-whitelist-accounts-before-unfollowing-on-x']} lang={lang} common={common} location="mass_guides" eyebrow={t.guides.eyebrow} title={t.guides.title} headingId="mass-guides" note={t.guides.note} />
+      {/* The English page links to the step-by-step guide once, in the steps note. */}
+      <Guides slugs={[lang === 'en' ? 'x-twitter-unfollow-limit-per-day' : 'how-to-mass-unfollow-accounts-on-x', 'how-to-unfollow-on-twitter', 'how-to-whitelist-accounts-before-unfollowing-on-x']} lang={lang} common={common} location="mass_guides" eyebrow={t.guides.eyebrow} title={t.guides.title} headingId="mass-guides" note={t.guides.note} />
 
       <CtaBand location="mass_cta" title={t.cta.title} text={t.cta.text} secondary={{ label: t.cta.secondary, href: '/features' }} ctaLabel={common.install} srLabel={f.srLabel} eyebrow={f.ctaEyebrow} note={f.ctaNote} />
     </>
