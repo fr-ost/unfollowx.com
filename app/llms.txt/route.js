@@ -25,7 +25,7 @@ ${officialFacts().map((f) => `- ${f.label}: ${f.value}${f.href && f.href !== f.v
 - Pacing: Safe / Balanced / Fast presets or custom delays, breaks and a rolling daily limit (400 by default). X still applies its own limits; no tool can guarantee X won't limit an account.
 - Privacy: never asks for the X password; anonymous usage statistics and optional anonymous feature usage can be turned off in Settings.
 - Languages: ${EXTENSION.languages.join(', ')}.
-- Chrome Web Store: ${STORE_STATS.rating}/5 from ${STORE_STATS.ratingCount} ratings, ${STORE_STATS.users} users, version ${STORE_STATS.version} (updated ${STORE_STATS.updated}; checked ${STORE_STATS.checkedAt}).
+- Chrome Web Store: ${STORE_STATS.rating.toFixed(1)}/5 from ${STORE_STATS.ratingCount} ratings, ${STORE_STATS.users} users, version ${STORE_STATS.version} (updated ${STORE_STATS.updated}; checked ${STORE_STATS.checkedAt}).
 - Made by: ${DEVELOPER.name} (${DEVELOPER.url}), published by ${PUBLISHER} (${PUBLISHER_URL}). About: ${SITE_URL}/about
 - Install in Google Chrome: ${STORE_URL}
 - Install in Microsoft Edge: ${EDGE_STORE_URL}
