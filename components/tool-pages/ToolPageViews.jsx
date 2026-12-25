@@ -27,7 +27,7 @@ import { fill, getFrame, intlTag, toolLocales, toolPath } from '@/lib/tool-pages
 // Localized pages link to English guides (marked as English) and skip the
 // English-only reviews and video blocks.
 
-export const PAGE_UPDATED = '2026-12-22';
+export const PAGE_UPDATED = '2026-12-25';
 
 const R = ({ text, k }) => <>{richText(text, k)}</>;
 
