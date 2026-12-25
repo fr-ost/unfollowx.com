@@ -95,7 +95,7 @@
 .mobile-menu.is-open nav a { animation: menu-item-in var(--dur-4) var(--ease-out) both; animation-delay: calc(var(--i) * 35ms); }
 @keyframes menu-item-in { from { opacity: 0; transform: translateY(10px); } }
 
-@media (max-width: 1079px) {
+@media (max-width: 1179px) {
   .primary-nav { display: none; }
   .menu-toggle { display: grid; }
   .header-actions { margin-left: auto; }

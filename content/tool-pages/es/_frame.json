@@ -7,10 +7,10 @@
   "nav": {
     "features": "Funciones",
     "massUnfollow": "Dejar de seguir",
+    "tracker": "Quién me dejó de seguir",
     "guides": "Guías",
     "blog": "Blog",
     "faq": "FAQ",
-    "privacy": "Privacidad",
     "setup": "Guía de configuración"
   },
   "themeToggle": "Activar o desactivar el modo oscuro",

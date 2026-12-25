@@ -9,7 +9,7 @@ This guide covers whether a full reset is the right move, what to save before yo
 Unfollowing everyone is drastic and slow to undo. Consider the alternatives first:
 
 - **A partial cleanup** removes non-followers, inactive accounts or obvious spam and keeps the rest. See [how to clean up your X following list](/blog/a-thoughtful-guide-to-cleaning-up-your-x-following-list).
-- **Muting** hides an account’s posts without unfollowing.
+- **Muting** hides an account’s posts without unfollowing. See [what mute, unfollow and block each do](/blog/mute-vs-unfollow-vs-block-on-x).
 - **Lists** let you keep up with accounts in a separate timeline without following them from your main feed.
 
 A full reset makes most sense when the following list has very little you want to keep — and when you’re willing to rebuild deliberately afterwards.

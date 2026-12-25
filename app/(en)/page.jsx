@@ -178,8 +178,9 @@ export default function HomePage() {
             <div className="eyebrow">Bulk unfollow, done carefully</div>
             <h2 id="mass-title">Mass unfollow on Twitter</h2>
             <p>Cleaning up a following list one profile at a time can take hours. UnfollowX Pro turns it into a single review: it scans the accounts you follow, marks who follows you back, and lets you mass unfollow Twitter accounts you no longer want — non-followers, inactive accounts, accounts with no profile photo or very few posts.</p>
-            <p>Unlike a bulk unfollow Twitter script pasted into the browser console, the extension shows you every account first. Pick a group, protect anyone on your whitelist or covered by a Keep rule, and start a run. It works through the list with random gaps between actions, regular breaks and a daily limit you control (400 by default), and it rests or stops when X asks it to.</p>
+            <p>Unlike a bulk unfollow Twitter script pasted into the browser console, the extension shows you every account first. Pick a group, protect anyone on your whitelist or covered by a Keep rule, and start a run. It works through the list with random gaps between actions, regular breaks and a daily limit you control (400 by default), and it rests or stops when X asks it to. X publishes no exact number for this: see <Link href="/blog/x-twitter-unfollow-limit-per-day">how many accounts you can unfollow per day</Link>.</p>
             <p>It’s a free Twitter unfollow tool with no subscription and no sign-up — an unfollow Twitter Chrome extension that runs inside the X session you already use, so it never asks for your password. Ready to unfollow non-followers in bulk? Read the <Link href="/mass-unfollow-twitter">complete mass unfollow walkthrough</Link> or see <Link href="/features">every feature</Link>.</p>
+            <p>Followers leave too, and X never tells you. The <Link href="/x-follower-tracker">X follower tracker</Link> compares your followers after each check and lists who unfollowed you.</p>
           </div>
           <div className="mass-cards" data-stagger="80">
             <article className="card mass-card">
@@ -385,7 +386,7 @@ export default function HomePage() {
               </tbody>
             </table>
           </div>
-          <p className="compare-note">Read our guide to <Link href="/blog/best-free-x-unfollow-tools-what-to-look-for">choosing a free X unfollow tool</Link> for a checklist you can apply to any option.</p>
+          <p className="compare-note">Read our guide to <Link href="/blog/best-free-x-unfollow-tools-what-to-look-for">choosing a free X unfollow tool</Link> for a checklist you can apply to any option, or compare <Link href="/alternatives">other ways to unfollow on X</Link>.</p>
         </div>
       </section>
 

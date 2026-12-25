@@ -34,7 +34,7 @@ The scan reads your list through the same Following timeline X’s website uses,
 
 ## How to read the results
 
-A non-follower list is a starting point for review, not a verdict. A few things worth knowing before you act on it:
+A non-follower list is a starting point for review, not a verdict. If the terms are new to you, start with [the difference between following and followers](/blog/x-following-vs-followers-explained). A few things worth knowing before you act on the list:
 
 - **Big accounts rarely follow back.** News outlets, brands, public figures and specialist accounts you follow for their posts are often worth keeping regardless.
 - **Inactive accounts show up too.** An account that stopped using X years ago won’t follow anyone back. The dashboard’s **Inactive** tab can show when each account last posted — see [how to find inactive accounts on X](/blog/how-to-find-inactive-accounts-on-x).

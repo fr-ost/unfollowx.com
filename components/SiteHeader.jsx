@@ -25,10 +25,10 @@ function localizedNav(locale, labels, localTools) {
   return [
     { label: n.features, href: '/features', match: (p) => p === '/features' },
     { label: n.massUnfollow, href: tool('mass-unfollow-twitter'), match: (p) => p.endsWith('/mass-unfollow-twitter') },
+    { label: n.tracker, href: tool('x-follower-tracker'), match: (p) => p.endsWith('/x-follower-tracker') },
     { label: n.guides, href: '/guides', match: (p) => p === '/guides' || p === '/setup' },
     { label: n.blog, href: '/blog', match: (p) => p.startsWith('/blog') },
-    { label: n.faq, href: '/faq', match: (p) => p === '/faq' },
-    { label: n.privacy, href: '/privacy', match: (p) => p === '/privacy' }
+    { label: n.faq, href: '/faq', match: (p) => p === '/faq' }
   ];
 }
 
@@ -98,7 +98,7 @@ export default function SiteHeader({ locale = null, labels = null, localTools = 
       else if (!event.shiftKey && document.activeElement === last) { event.preventDefault(); first.focus(); }
     };
     document.addEventListener('keydown', onKey);
-    const close = () => { if (window.innerWidth >= 1080) setOpen(false); };
+    const close = () => { if (window.innerWidth >= 1180) setOpen(false); };
     window.addEventListener('resize', close);
     return () => {
       document.body.style.overflow = previousOverflow;

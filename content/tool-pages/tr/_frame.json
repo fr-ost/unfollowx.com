@@ -7,10 +7,10 @@
   "nav": {
     "features": "Özellikler",
     "massUnfollow": "Toplu takipten çıkma",
+    "tracker": "Takibi bırakanlar",
     "guides": "Rehberler",
     "blog": "Blog",
     "faq": "SSS",
-    "privacy": "Gizlilik",
     "setup": "Kurulum rehberi"
   },
   "themeToggle": "Koyu modu aç/kapat",

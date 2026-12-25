@@ -7,10 +7,10 @@
   "nav": {
     "features": "Fitur",
     "massUnfollow": "Unfollow Massal",
+    "tracker": "Siapa yang unfollow",
     "guides": "Panduan",
     "blog": "Blog",
     "faq": "FAQ",
-    "privacy": "Privasi",
     "setup": "Panduan penyiapan"
   },
   "themeToggle": "Alihkan mode gelap",

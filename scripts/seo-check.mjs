@@ -149,10 +149,12 @@ const titles = new Map();
 const descriptions = new Map();
 const hreflangs = new Map();
 const internalLinks = new Set();
-const inbound = new Map(); // path → set of pages that link to it
+const inbound = new Map(); // path → pages whose main content links to it (header, footer and breadcrumbs don't count)
+const LOCALE_HOME = /^\/(es|pt-br|hi|id|tr|ar)$/;
 const pageOgImage = new Map(); // path → declared og:image
 const ogImages = new Set();
 const report = [];
+const linkTargets = (html) => [...html.matchAll(/<a[^>]+href="([^"]+)"/gi)].map((m) => decode(m[1])).filter((h) => h.startsWith('/') && !h.startsWith('//')).map((h) => h.split('#')[0].split('?')[0] || '/');
 
 for (const url of urls) {
   const path = new URL(toLocal(url)).pathname;
@@ -222,16 +224,14 @@ for (const url of urls) {
   const videoPlayer = /class="video-facade"|<iframe[^>]+youtube(?:-nocookie)?\.com\/embed\//.test(body);
   if (videoMarkup && !videoPlayer) fail(path, 'VideoObject markup but no video player on the page');
   if (videoPlayer && !videoMarkup) fail(path, 'video player without VideoObject markup');
-  if (path !== '/' && !/^\/(es|pt-br|hi|id|tr|ar)$/.test(path) && !schemaTypes.has('BreadcrumbList')) fail(path, 'no BreadcrumbList JSON-LD');
-  if (path !== '/' && !/^\/(es|pt-br|hi|id|tr|ar)$/.test(path) && !/aria-label="Breadcrumb"/.test(body)) fail(path, 'no visible breadcrumb');
+  if (path !== '/' && !LOCALE_HOME.test(path) && !schemaTypes.has('BreadcrumbList')) fail(path, 'no BreadcrumbList JSON-LD');
+  if (path !== '/' && !LOCALE_HOME.test(path) && !/aria-label="Breadcrumb"/.test(body)) fail(path, 'no visible breadcrumb');
 
-  for (const m of body.matchAll(/<a[^>]+href="([^"]+)"/gi)) {
-    const href = decode(m[1]);
-    if (href.startsWith('/') && !href.startsWith('//')) {
-      const target = href.split('#')[0].split('?')[0] || '/';
-      internalLinks.add(target);
-      if (target !== path) { if (!inbound.has(target)) inbound.set(target, new Set()); inbound.get(target).add(path); }
-    }
+  for (const target of linkTargets(body)) internalLinks.add(target);
+  const main = body.match(/<main[\s\S]*<\/main>/i)?.[0];
+  if (!main) fail(path, 'no <main> element');
+  for (const target of linkTargets((main || '').replace(/<nav[^>]*aria-label="Breadcrumb"[\s\S]*?<\/nav>/gi, ''))) {
+    if (target !== path) { if (!inbound.has(target)) inbound.set(target, new Set()); inbound.get(target).add(path); }
   }
   report.push({ path, title: title.length, description: description?.length ?? 0, schema: [...schemaTypes].sort().join(', ') });
 }
@@ -276,8 +276,8 @@ for (const href of internalLinks) {
 for (const url of urls) {
   const p = new URL(url).pathname;
   if (p !== '/' && !internalLinks.has(p)) fail(p, 'orphan: no internal link points to this page');
-  // Every indexable page needs links from at least three other pages.
-  else if (p !== '/' && (inbound.get(p)?.size || 0) < 3) fail(p, `only ${inbound.get(p)?.size || 0} other page(s) link here (need 3+)`);
+  // Every indexable page needs links from the main content of at least three other pages.
+  else if (p !== '/' && (inbound.get(p)?.size || 0) < 3) fail(p, `only ${inbound.get(p)?.size || 0} other page(s) link here from their main content (need 3+)`);
 }
 
 // A page with its own share image (opengraph-image.jsx) must also answer at the

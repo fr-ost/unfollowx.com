@@ -7,10 +7,10 @@
   "nav": {
     "features": "Features",
     "massUnfollow": "Mass Unfollow",
+    "tracker": "Who Unfollowed Me",
     "guides": "How-to Guides",
     "blog": "Blog",
     "faq": "FAQ",
-    "privacy": "Privacy",
     "setup": "Setup guide"
   },
   "themeToggle": "Toggle dark mode",

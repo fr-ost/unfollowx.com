@@ -47,7 +47,7 @@ For each tool we looked at the same things: what kind of tool it is, what the fr
 - **Pacing:** unfollows are limited to 50 per 15 minutes and 800 per 24 hours, according to its help center (checked November 2026).
 - **Also does:** post scheduling and analytics.
 
-We compare it in more detail on our [Circleboom alternative](/alternatives/circleboom) page.
+We compare it in more detail on our [Circleboom alternative](/alternatives/circleboom) page, and every other option on [UnfollowX Pro alternatives](/alternatives).
 
 ## Console scripts
 

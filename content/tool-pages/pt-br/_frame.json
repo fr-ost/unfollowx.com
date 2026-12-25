@@ -7,10 +7,10 @@
   "nav": {
     "features": "Recursos",
     "massUnfollow": "Unfollow em massa",
+    "tracker": "Quem deixou de me seguir",
     "guides": "Guias",
     "blog": "Blog",
     "faq": "FAQ",
-    "privacy": "Privacidade",
     "setup": "Guia de configuração"
   },
   "themeToggle": "Alternar modo escuro",
