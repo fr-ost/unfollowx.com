@@ -99,32 +99,32 @@ The rest of this guide is the checklist we used. Apply it to any tool you are co
 
 “Free” covers very different models:
 
-- **Free forever** — every feature is free with no paid tier.
-- **Freemium** — a free plan with caps (for example, a small number of unfollows per day) and a paid plan for the rest.
-- **Free trial** — full features for a limited time, then payment.
-- **Free but ad- or data-supported** — the product is paid for some other way.
+- **Free forever**: every feature is free with no paid tier.
+- **Freemium**: a free plan with caps (for example, a small number of unfollows per day) and a paid plan for the rest.
+- **Free trial**: full features for a limited time, then payment.
+- **Free but ad- or data-supported**: the product is paid for some other way.
 
-What to check: the store listing’s pricing details, the words “Pro”, “Premium” or “upgrade” inside the product, and whether key features — whitelist, CSV export, unfollower tracking — sit behind a paywall.
+What to check: the store listing’s pricing details, the words “Pro”, “Premium” or “upgrade” inside the product, and whether key features (whitelist, CSV export, unfollower tracking) sit behind a paywall.
 
 ## 2. How does it access your X account?
 
 There are three common approaches:
 
-- **Your existing browser session** — an extension works inside the X tab you’re already signed in to. No password changes hands.
-- **Sign in with X (OAuth)** — you authorise an app to act on your account through X’s official login. Check what permissions it asks for.
-- **Your username and password** — a tool asks you to type your X credentials into its own page.
+- **Your existing browser session**: an extension works inside the X tab you’re already signed in to. No password changes hands.
+- **Sign in with X (OAuth)**: you authorise an app to act on your account through X’s official login. Check what permissions it asks for.
+- **Your username and password**: a tool asks you to type your X credentials into its own page.
 
-The first two are normal. Be very cautious with the third: you’re giving a third party your login. Whatever the method, you should be able to revoke access — by removing the extension, or from X’s connected apps settings.
+The first two are normal. Be very cautious with the third: you’re giving a third party your login. Whatever the method, you should be able to revoke access: by removing the extension, or from X’s connected apps settings.
 
 ## 3. Does it protect accounts you want to keep?
 
 Bulk tools act on lists, and lists catch people you care about. Look for:
 
 - **A whitelist** that is respected in every mode, not just some.
-- **Rules for groups** — verified, private, big accounts, keywords, recent follows.
+- **Rules for groups**: verified, private, big accounts, keywords, recent follows.
 - **A way to review** the selection before anything happens.
 
-## 4. Does it pace actions — and is it honest about X’s limits?
+## 4. Does it pace actions, and is it honest about X’s limits?
 
 X applies its own limits to every account: its help center describes a [technical limit of 400 follows per day](https://help.x.com/en/using-x/x-follow-limit), ratio-based limits after 5,000 follows, and [rules](https://help.x.com/en/rules-and-policies/x-automation) that restrict automated and aggressive behaviour. A responsible tool:
 

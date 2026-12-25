@@ -180,7 +180,7 @@ export default function SiteHeader({ locale = null, labels = null, localTools = 
             <Icon name="sun" className="icon-sun" />
           </button>
           <InstallLink location="header_nav" size="sm" phone="header" srLabel={L.opensStore}>
-            <span className="header-cta-full">{L.ctaFull || 'Add to Chrome — Free'}</span>
+            <span className="header-cta-full">{L.ctaFull || 'Add to Chrome: Free'}</span>
             <span className="header-cta-short">{L.ctaShort || 'Add to Chrome'}</span>
           </InstallLink>
           <button

@@ -1,13 +1,13 @@
 A whitelist is a list of accounts a tool must never unfollow. It’s the single most useful safeguard before any bulk cleanup on X, because filters are blunt: “doesn’t follow back” catches your favourite journalist, and “inactive for 90 days” catches the friend who only posts on holiday. Whitelisting first means the cleanup can’t touch the people who matter.
 
-This guide uses [UnfollowX Pro](/), a free Chrome extension where the whitelist and Keep rules work together — and are checked before every unfollow in its [bulk unfollow runs](/mass-unfollow-twitter).
+This guide uses [UnfollowX Pro](/), a free Chrome extension where the whitelist and Keep rules work together, and are checked before every unfollow in its [bulk unfollow runs](/mass-unfollow-twitter).
 
 ## Whitelist vs Keep rules
 
 - **The whitelist** protects specific accounts you name, one by one.
 - **Keep rules** protect whole groups automatically, based on account details.
 
-Both are checked before *every* unfollow, including in the middle of a run. If you whitelist someone while a run is going, they’re still protected when the run reaches them. Whitelisted accounts are never unfollowed in any mode — including “Unfollow all”.
+Both are checked before *every* unfollow, including in the middle of a run. If you whitelist someone while a run is going, they’re still protected when the run reaches them. Whitelisted accounts are never unfollowed in any mode, including “Unfollow all”.
 
 ## How to whitelist accounts
 
@@ -22,7 +22,7 @@ You can also manage the list directly on the **Whitelist** page: paste several h
 
 - Friends, family and people you’ve met in person
 - Colleagues, clients, partners and your own other accounts
-- Sources you rely on that will never follow back — newsrooms, researchers, official accounts
+- Sources you rely on that will never follow back: newsrooms, researchers, official accounts
 - Small accounts you follow on purpose, which filters may mistake for spam
 
 ## How to set up Keep rules
@@ -37,7 +37,7 @@ Keep rules live in **Settings**. Each one is optional:
 | Keywords | Name, handle or bio contains a word | Keep anyone mentioning your company or city |
 | Followed recently | Accounts you followed in the last N days | A 14-day grace period for new follows |
 
-Keywords are comma-separated and matched against the name, handle and bio, so a short word can match more than you expect — “art” also matches “startup”. Prefer distinctive words.
+Keywords are comma-separated and matched against the name, handle and bio, so a short word can match more than you expect: “art” also matches “startup”. Prefer distinctive words.
 
 The **followed recently** rule counts from the scan in which an account first appeared in your following list, which gives new connections time to follow you back before they show up as non-followers.
 
@@ -46,7 +46,7 @@ The **followed recently** rule counts from the scan in which an account first ap
 Rules are only useful if they match what you meant. Before starting a run:
 
 1. Open the **Kept** tab on the Following page. It lists everything currently protected, by the whitelist or by a rule.
-2. Scan it for surprises in both directions — accounts you expected to see, and accounts a broad rule caught by accident.
+2. Scan it for surprises in both directions: accounts you expected to see, and accounts a broad rule caught by accident.
 3. In the review table, protected accounts can’t be selected, so a quick look at your selection confirms nobody important is in it.
 
 > [!TIP] If a keyword rule protects too much, tighten the word or remove the rule and whitelist the specific accounts instead. Specific beats clever.
@@ -67,7 +67,7 @@ Yes. Whitelisted accounts are skipped in every mode, and the skip is recorded so
 
 ### Can I export my whitelist?
 
-Yes, as a CSV with each handle and its profile link — handy as a backup or for moving between computers.
+Yes, as a CSV with each handle and its profile link, handy as a backup or for moving between computers.
 
 ### Do Keep rules change anything on X?
 

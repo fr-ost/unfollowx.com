@@ -156,6 +156,15 @@ const ogImages = new Set();
 const report = [];
 // Search results cut by width: a full-width (Japanese) character takes the room of two.
 const width = (s) => [...s].reduce((n, ch) => n + (/[\u3000-\u30ff\u3400-\u9fff\uff00-\uff60]/.test(ch) ? 2 : 1), 0);
+const siteSource = readFileSync(new URL('../lib/site.js', import.meta.url), 'utf8');
+const officialNames = [...(siteSource.match(/(?:FORMER_NAMES|STORE_LISTING_NAME) = [^\n]+/g) || []).join(' ').matchAll(/'([^']+)'/g)].map((m) => m[1]);
+function findDash(source) {
+  let s = decode(source);
+  for (const name of officialNames) s = s.replaceAll(name, '');
+  s = s.replace(/(\d[%\w]*)\s?–\s?(?=\d)/g, '$1 ').replace(/([A-Z][a-z]{2,} \d{1,2}) – (?=[A-Z][a-z]{2,} \d)/g, '$1 ');
+  const i = s.search(/[—–]/);
+  return i < 0 ? null : s.slice(Math.max(0, i - 40), i + 40).replace(/\s+/g, ' ');
+}
 const linkTargets = (html) => [...html.matchAll(/<a[^>]+href="([^"]+)"/gi)].map((m) => decode(m[1])).filter((h) => h.startsWith('/') && !h.startsWith('//')).map((h) => h.split('#')[0].split('?')[0] || '/');
 
 for (const url of urls) {
@@ -185,6 +194,11 @@ for (const url of urls) {
     if (descriptions.has(description)) fail(path, `duplicate description (also ${descriptions.get(description)})`);
     descriptions.set(description, path);
   }
+
+  // House style: no em or en dashes as punctuation (use a comma, colon or period).
+  // Number and date ranges and the official store names keep theirs.
+  const dash = findDash(html.replace(/<script(?! type="application\/ld\+json")[\s\S]*?<\/script>/gi, ' '));
+  if (dash) fail(path, `dash used as punctuation: "${dash}"`);
 
   const canonical = html.match(/<link[^>]+rel="canonical"[^>]+href="([^"]+)"/i)?.[1];
   if (norm(canonical) !== norm(url)) fail(path, `canonical "${canonical}" should be "${url}"`);

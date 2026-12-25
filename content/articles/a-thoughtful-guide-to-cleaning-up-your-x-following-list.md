@@ -1,4 +1,4 @@
-A following list grows quietly. You follow people back to be polite, follow a conference hashtag’s speakers for a week, follow brands for a giveaway — and a few years later your feed is full of accounts you don’t recognise. Cleaning it up isn’t about hitting a ratio. It’s about making the list match what you actually want to read.
+A following list grows quietly. You follow people back to be polite, follow a conference hashtag’s speakers for a week, follow brands for a giveaway, and a few years later your feed is full of accounts you don’t recognise. Cleaning it up isn’t about hitting a ratio. It’s about making the list match what you actually want to read.
 
 Most of the steps below work by hand. For bigger lists, a free tool such as [UnfollowX Pro](/) does the reading for you: a [non-followers checker](/twitter-non-followers-checker) to see who doesn’t follow back, and [paced bulk unfollowing](/mass-unfollow-twitter) once you’ve decided.
 
@@ -15,13 +15,13 @@ If you run a brand or professional account, the sentence is usually about releva
 You can’t clean what you can’t see. A scan gives you the whole list with useful context. With [UnfollowX Pro](/features), press **Scan my following** on x.com and open the dashboard. The Following page splits your list into:
 
 - **Don’t follow back** and **Mutuals**
-- **Not blue** — accounts without X Premium’s blue check
-- **Inactive** — sorted by how long since each account last posted
+- **Not blue**: accounts without X Premium’s blue check
+- **Inactive**: sorted by how long since each account last posted
 - **All** and **Kept** (everything your rules protect)
 
 ## Step 3: Protect before you prune
 
-Make the keep decisions first, while you’re thinking clearly about who matters. Add friends, colleagues, clients and must-read sources to your whitelist, and set Keep rules for whole groups — for example, keep verified accounts, keep anyone with “studio” or your company name in their bio, or keep accounts you followed in the last 30 days so new connections have time to follow back. The [whitelist guide](/blog/how-to-whitelist-accounts-before-unfollowing-on-x) has more examples.
+Make the keep decisions first, while you’re thinking clearly about who matters. Add friends, colleagues, clients and must-read sources to your whitelist, and set Keep rules for whole groups. For example, keep verified accounts, keep anyone with “studio” or your company name in their bio, or keep accounts you followed in the last 30 days so new connections have time to follow back. The [whitelist guide](/blog/how-to-whitelist-accounts-before-unfollowing-on-x) has more examples.
 
 ## Step 4: Review in batches, easiest first
 
@@ -29,10 +29,10 @@ Large lists feel overwhelming because every account looks like a separate decisi
 
 1. **Clearly dormant accounts.** Inactive for a year or more. Most can go. See [finding inactive accounts](/blog/how-to-find-inactive-accounts-on-x).
 2. **Likely spam or abandoned profiles.** Filter for no profile photo plus very few posts, or accounts that follow ten times more people than follow them.
-3. **Non-followers you don’t recognise.** Search and skim — if a name means nothing and the bio doesn’t match your sentence from Step 1, it’s a candidate.
+3. **Non-followers you don’t recognise.** Search and skim. If a name means nothing and the bio doesn’t match your sentence from Step 1, it’s a candidate.
 4. **Everything else**, at your own pace, maybe over several sessions.
 
-UnfollowX Pro lets you save any selection as a **named group**, so you can build “Batch 2 — spam-looking” today and act on it tomorrow.
+UnfollowX Pro lets you save any selection as a **named group**, so you can build “Batch 2: spam-looking” today and act on it tomorrow.
 
 ## Step 5: Use more than one signal
 
@@ -46,7 +46,7 @@ No single filter tells you whether an account belongs in your feed:
 | Very few followers | A small or new account | That it’s spam |
 | Follows far more than follow it | Possible follow-for-follow behaviour | Bad intent on its own |
 
-When two or three signals line up — inactive, no photo, doesn’t follow back, not someone you recognise — the decision is usually easy.
+When two or three signals line up (inactive, no photo, doesn’t follow back, not someone you recognise), the decision is usually easy.
 
 ## Step 6: Act at a measured pace
 
@@ -68,7 +68,7 @@ There isn’t a universal target. Ratios matter mainly at scale: once you follow
 
 ### Should I unfollow everyone who doesn’t follow me back?
 
-Only if your feed is meant to be purely social. Many of the most useful accounts — news, experts, creators — will never follow you back.
+Only if your feed is meant to be purely social. Many of the most useful accounts (news, experts, creators) will never follow you back.
 
 ### How long does a big cleanup take?
 

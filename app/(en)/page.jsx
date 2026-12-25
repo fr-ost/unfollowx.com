@@ -41,9 +41,9 @@ const trust = [
 
 const freeCards = [
   { icon: 'wallet', title: '$0 forever', text: 'No price today, no price later. Installing and using every feature costs nothing.' },
-  { icon: 'infinity', title: 'Unlimited product access', text: 'No caps set by UnfollowX Pro on scans, reviews or actions — and nothing reserved for “Pro” users.' },
+  { icon: 'infinity', title: 'Unlimited product access', text: 'No caps set by UnfollowX Pro on scans, reviews or actions, and nothing reserved for “Pro” users.' },
   { icon: 'card', title: 'No subscription', text: 'Nothing to subscribe to, nothing to cancel. The extension never asks for payment details.' },
-  { icon: 'unlock', title: 'No premium unlocks', text: 'Whitelist, Keep rules, CSV, history, snapshots — every feature is available from the first minute.' }
+  { icon: 'unlock', title: 'No premium unlocks', text: 'Whitelist, Keep rules, CSV, history, snapshots: every feature is available from the first minute.' }
 ];
 
 const receipt = [
@@ -64,7 +64,7 @@ const homeSkipIds = ['themes'];
 const comparison = [
   ['Price', '$0, forever', 'Monthly or yearly fee for full access'],
   ['Subscription required', 'Never', 'Yes, for paid plans'],
-  ['Premium tier', 'None — one free product', 'Features split across plans'],
+  ['Premium tier', 'None: one free product', 'Features split across plans'],
   ['Usage caps set by the tool', 'None', 'Often tied to the plan'],
   ['Non-follower detection', 'Included', 'Depends on the tool and plan'],
   ['Smart filters (inactive, not blue, ratio…)', 'Included', 'Depends on the tool and plan'],
@@ -72,7 +72,7 @@ const comparison = [
   ['CSV export & import', 'Included', 'Depends on the tool and plan'],
   ['Action history & follow again', 'Included', 'Depends on the tool and plan'],
   ['Follower snapshots (who unfollowed you)', 'Included', 'Depends on the tool and plan'],
-  ['X’s own rate limits still apply', 'Yes', 'Yes — for every tool']
+  ['X’s own rate limits still apply', 'Yes', 'Yes, for every tool']
 ];
 
 const blogSlugs = [
@@ -143,10 +143,10 @@ export default function HomePage() {
         <div className="container hero-layout">
           <div className="hero-copy">
             <span className="badge hero-badge"><span className="badge-dot"><Icon name="check" strokeWidth={3} /></span>Free forever · Safe pace</span>
-            <h1>Mass unfollow on Twitter (X) — <span className="gradient-text">free, safe and in bulk</span></h1>
+            <h1>Mass unfollow on Twitter (X): <span className="gradient-text">free, safe and in bulk</span></h1>
             <p className="hero-lede">UnfollowX Pro finds who doesn’t follow you back on Twitter (X), then bulk unfollows them at a human pace while your whitelist stays safe. It is free, with no paid plan, and runs in Chrome or Edge on a computer, not on a phone.</p>
             <div className="cta-row hero-ctas">
-              <InstallLink location="hero" size="lg">Add to Chrome — It’s Free</InstallLink>
+              <InstallLink location="hero" size="lg">Add to Chrome: It’s Free</InstallLink>
               <Link className="btn btn-secondary btn-lg" href="/mass-unfollow-twitter" data-cta="How mass unfollow works" data-cta-location="hero">How mass unfollow works <Icon name="arrowRight" className="btn-arrow" /></Link>
             </div>
             <AlsoOnEdge location="hero" />
@@ -178,22 +178,22 @@ export default function HomePage() {
           <div className="mass-copy" data-reveal="">
             <div className="eyebrow">Bulk unfollow, done carefully</div>
             <h2 id="mass-title">Mass unfollow on Twitter</h2>
-            <p>Cleaning up a following list one profile at a time can take hours. UnfollowX Pro turns it into a single review: it scans the accounts you follow, marks who follows you back, and lets you mass unfollow Twitter accounts you no longer want — non-followers, inactive accounts, accounts with no profile photo or very few posts.</p>
+            <p>Cleaning up a following list one profile at a time can take hours. UnfollowX Pro turns it into a single review: it scans the accounts you follow, marks who follows you back, and lets you mass unfollow Twitter accounts you no longer want: non-followers, inactive accounts, accounts with no profile photo or very few posts.</p>
             <p>Unlike a bulk unfollow Twitter script pasted into the browser console, the extension shows you every account first. Pick a group, protect anyone on your whitelist or covered by a Keep rule, and start a run. It works through the list with random gaps between actions, regular breaks and a daily limit you control (400 by default), and it rests or stops when X asks it to. X publishes no exact number for this: see <Link href="/blog/x-twitter-unfollow-limit-per-day">how many accounts you can unfollow per day</Link>.</p>
-            <p>It’s a free Twitter unfollow tool with no subscription and no sign-up — an unfollow Twitter Chrome extension that runs inside the X session you already use, so it never asks for your password. Ready to unfollow non-followers in bulk? Read the <Link href="/mass-unfollow-twitter">complete mass unfollow walkthrough</Link> or see <Link href="/features">every feature</Link>.</p>
+            <p>It’s a free Twitter unfollow tool with no subscription and no sign-up: an unfollow Twitter Chrome extension that runs inside the X session you already use, so it never asks for your password. Ready to unfollow non-followers in bulk? Read the <Link href="/mass-unfollow-twitter">complete mass unfollow walkthrough</Link> or see <Link href="/features">every feature</Link>.</p>
             <p>Followers leave too, and X never tells you. The <Link href="/x-follower-tracker">X follower tracker</Link> compares your followers after each check and lists who unfollowed you.</p>
           </div>
           <div className="mass-cards" data-stagger="80">
             <article className="card mass-card">
               <span className="icon-tile red"><Icon name="userMinus" /></span>
               <h2>Unfollow non-followers on X</h2>
-              <p>One read-only scan splits your following list into mutuals and accounts that don’t follow you back. Review the Don’t follow back tab, filter it, then press “Unfollow N non-followers” — whitelisted accounts are skipped automatically.</p>
+              <p>One read-only scan splits your following list into mutuals and accounts that don’t follow you back. Review the Don’t follow back tab, filter it, then press “Unfollow N non-followers”. Whitelisted accounts are skipped automatically.</p>
               <Link className="text-link" href="/twitter-non-followers-checker" data-cta="Check non-followers" data-cta-location="home_mass">Check who doesn’t follow you back <Icon name="arrowRight" className="arrow" size={15} /></Link>
             </article>
             <article className="card mass-card">
               <span className="icon-tile green"><Icon name="shield" /></span>
               <h2>Is bulk unfollowing safe?</h2>
-              <p>X sets its own limits for every account and can restrict accounts that act aggressively — no tool can guarantee X will never limit an account. UnfollowX Pro keeps you measured: Safe, Balanced and Fast presets, random delays, breaks, a daily limit, and an automatic stop if X asks you to verify.</p>
+              <p>X sets its own limits for every account and can restrict accounts that act aggressively. No tool can guarantee X will never limit an account. UnfollowX Pro keeps you measured: Safe, Balanced and Fast presets, random delays, breaks, a daily limit, and an automatic stop if X asks you to verify.</p>
               <Link className="text-link" href="/faq#faq-rate-limits" data-cta="How X limits work" data-cta-location="home_mass">How X limits work <Icon name="arrowRight" className="arrow" size={15} /></Link>
             </article>
           </div>
@@ -242,7 +242,7 @@ export default function HomePage() {
         <div className="container">
           <div className="section-head center" data-reveal="">
             <div className="eyebrow">Try it here</div>
-            <h2 id="demo-title">See how a review feels — <span className="gradient-text">before you install.</span></h2>
+            <h2 id="demo-title">See how a review feels, <span className="gradient-text">before you install.</span></h2>
             <p>Switch views, filter, search, protect and select. Everything below uses fictional sample accounts and runs in this page only. It never touches your X account.</p>
           </div>
           <ProductDemo />
@@ -255,7 +255,7 @@ export default function HomePage() {
           <div className="section-head" data-reveal="">
             <div className="eyebrow">Features</div>
             <h2 id="features-title">Every tool for a cleaner following list. <span className="gradient-text">All included.</span></h2>
-            <p>Find who doesn’t follow back, see who left, spot quiet accounts and act with care. Each feature below is in the extension today — none of them cost anything.</p>
+            <p>Find who doesn’t follow back, see who left, spot quiet accounts and act with care. Each feature below is in the extension today. None of them cost anything.</p>
           </div>
           <div className="bento" data-stagger="60">
             {highlights.map((f, index) => (
@@ -307,13 +307,13 @@ export default function HomePage() {
             <li className="card step">
               <span className="step-num">02</span>
               <h3>Open X and scan your following list</h3>
-              <p>Sign in to x.com as usual, click the extension and press “Scan my following”. It reads — it doesn’t change anything.</p>
+              <p>Sign in to x.com as usual, click the extension and press “Scan my following”. It only reads. It doesn’t change anything.</p>
               <div className="step-visual sv-scan" aria-hidden="true"><span className="sv-bar"><i /></span><span className="sv-text tabular">Reading 1,284 / 1,842</span></div>
             </li>
             <li className="card step">
               <span className="step-num">03</span>
               <h3>Review, filter and choose what to do</h3>
-              <p>Protect who matters, select who goes, and start a paced run you can pause or stop — or simply close the tab.</p>
+              <p>Protect who matters, select who goes, and start a paced run you can pause or stop, or simply close the tab.</p>
               <div className="step-visual sv-choose" aria-hidden="true"><span className="on"><Icon name="shield" />Keep</span><span><Icon name="userMinus" />Unfollow</span><span><Icon name="download" />Export</span></div>
             </li>
           </ol>
@@ -350,14 +350,14 @@ export default function HomePage() {
           <div className="privacy-copy" data-reveal="">
             <div className="eyebrow">Privacy &amp; trust</div>
             <h2 id="privacy-title">Your account. Your browser. <span className="gradient-text">Your control.</span></h2>
-            <p className="lead">UnfollowX Pro works inside the X session you already use in Chrome. Here is exactly what that means — including the small amount of data that does leave your browser.</p>
+            <p className="lead">UnfollowX Pro works inside the X session you already use in Chrome. Here is exactly what that means, including the small amount of data that does leave your browser.</p>
             <Link className="text-link" href="/privacy" data-cta="Read the privacy policy" data-cta-location="home_privacy">Read the full privacy policy <Icon name="arrowRight" className="arrow" size={15} /></Link>
           </div>
           <ul className="privacy-list" role="list" data-stagger="60">
             <li><span className="icon-tile green"><Icon name="key" /></span><div><h3>Uses your existing X session</h3><p>Requests go to X itself (x.com, twitter.com and X’s app files on abs.twimg.com), the same way X’s website talks to X.</p></div></li>
             <li><span className="icon-tile green"><Icon name="lock" /></span><div><h3>Never asks for your X password</h3><p>It doesn’t sign in for you and has no account system of its own.</p></div></li>
-            <li><span className="icon-tile"><Icon name="database" /></span><div><h3>Lists stay in Chrome extension storage</h3><p>Scans, follower snapshots, whitelist, settings and action history are saved on your device — not uploaded to the developer.</p></div></li>
-            <li><span className="icon-tile amber"><Icon name="chart" /></span><div><h3>Anonymous statistics — two switches, both easy to turn off</h3><p>Basic usage stats (random install ID, version, install / daily-active events, a daily action count) and, optionally, anonymous feature usage (counts and fixed values only). Never your X account, lists, history or IP address. Off switches: Settings → Privacy.</p></div></li>
+            <li><span className="icon-tile"><Icon name="database" /></span><div><h3>Lists stay in Chrome extension storage</h3><p>Scans, follower snapshots, whitelist, settings and action history are saved on your device, not uploaded to the developer.</p></div></li>
+            <li><span className="icon-tile amber"><Icon name="chart" /></span><div><h3>Anonymous statistics: two switches, both easy to turn off</h3><p>Basic usage stats (random install ID, version, install / daily-active events, a daily action count) and, optionally, anonymous feature usage (counts and fixed values only). Never your X account, lists, history or IP address. Off switches: Settings → Privacy.</p></div></li>
             <li><span className="icon-tile red"><Icon name="trash" /></span><div><h3>Delete everything in one click</h3><p>Settings → Delete all extension data, or delete one X account’s data. Removing the extension clears it too.</p></div></li>
             <li><span className="icon-tile"><Icon name="bell" /></span><div><h3>Notifications are optional</h3><p>Off by default. Chrome asks for permission only if you switch them on.</p></div></li>
           </ul>
@@ -370,7 +370,7 @@ export default function HomePage() {
           <div className="section-head center" data-reveal="">
             <div className="eyebrow">Comparison</div>
             <h2 id="compare-title">Why choose UnfollowX Pro?</h2>
-            <p>How a free-forever tool compares with the general model of subscription and freemium unfollow tools. Every tool differs — check any tool’s current pricing page before you decide.</p>
+            <p>How a free-forever tool compares with the general model of subscription and freemium unfollow tools. Every tool differs, so check any tool’s current pricing page before you decide.</p>
           </div>
           <div className="table-wrap compare-table" data-reveal="">
             <table>
@@ -413,7 +413,7 @@ export default function HomePage() {
           <div className="faq-intro" data-reveal="">
             <div className="eyebrow">FAQ</div>
             <h2 id="faq-title">Twitter unfollow Chrome extension FAQ</h2>
-            <p>Questions, answered honestly — including the fine print: what “free” means, and what X controls.</p>
+            <p>Questions, answered honestly, including the fine print: what “free” means, and what X controls.</p>
             <Link className="text-link" href="/faq" data-cta="See all questions" data-cta-location="home_faq">See all questions <Icon name="arrowRight" className="arrow" size={15} /></Link>
           </div>
           <FaqAccordion items={homeFaqs} idPrefix="home-faq" />
@@ -429,7 +429,7 @@ export default function HomePage() {
         title="Your X following list. Your rules."
         text="Get powerful following-management tools without paying a subscription."
         secondary={null}
-        ctaLabel="Add UnfollowX Pro to Chrome — Free Forever"
+        ctaLabel="Add UnfollowX Pro to Chrome: Free Forever"
       />
     </>
   );

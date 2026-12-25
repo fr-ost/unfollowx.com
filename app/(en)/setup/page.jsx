@@ -26,7 +26,7 @@ const steps = [
   },
   {
     title: 'Sign in to X as usual',
-    body: <>Open <a href="https://x.com" target="_blank" rel="noopener">x.com</a> (or twitter.com) in Chrome and sign in to the account you want to manage. UnfollowX Pro works inside that existing session — it never asks for, stores or sends your X password.</>,
+    body: <>Open <a href="https://x.com" target="_blank" rel="noopener">x.com</a> (or twitter.com) in Chrome and sign in to the account you want to manage. UnfollowX Pro works inside that existing session. It never asks for, stores or sends your X password.</>,
     note: 'Using several X accounts? Each one gets its own scan, whitelist, history and daily count, and data switches automatically when you switch accounts on X.'
   },
   {
@@ -43,12 +43,12 @@ const steps = [
   {
     title: 'Protect the accounts you want to keep',
     body: <>Tap the shield next to anyone you never want unfollowed to add them to your whitelist. In <strong>Settings</strong>, Keep rules can protect verified accounts, private accounts, accounts above a follower count, keyword matches and accounts you followed recently. Check the <strong>Kept</strong> tab to confirm. Guide: <Link href="/blog/how-to-whitelist-accounts-before-unfollowing-on-x">whitelisting before unfollowing</Link>.</>,
-    note: 'Whitelisted accounts are never unfollowed, in any mode — including “Unfollow all”.',
+    note: 'Whitelisted accounts are never unfollowed, in any mode, including “Unfollow all”.',
     shot: 'settingsKeep', wide: true
   },
   {
     title: 'Choose a pace',
-    body: <>In <strong>Settings</strong>, pick <strong>Safe</strong> (15–35 s between actions, 10-minute break every 30, 250 a day), <strong>Balanced</strong> (8–20 s, 6 minutes every 50, 400 a day — the default) or <strong>Fast</strong> (4–10 s, 5 minutes every 80, 1,000 a day), or set your own numbers. New to bulk actions? Start with Safe.</>,
+    body: <>In <strong>Settings</strong>, pick <strong>Safe</strong> (15–35 s between actions, 10-minute break every 30, 250 a day), <strong>Balanced</strong> (8–20 s, 6 minutes every 50, 400 a day, the default) or <strong>Fast</strong> (4–10 s, 5 minutes every 80, 1,000 a day), or set your own numbers. New to bulk actions? Start with Safe.</>,
     note: 'X applies its own limits and rules to every account. Pacing helps, but no tool can guarantee X will allow every action.',
     shot: 'settingsSpeed', wide: true
   },
@@ -91,7 +91,7 @@ export default function SetupPage() {
           <Breadcrumbs items={[{ name: 'How-to Guides', path: '/guides' }, { name: 'Setup guide', path: '/setup' }]} />
           <div className="eyebrow" style={{ marginTop: 28 }}>Setup guide · about 5 minutes</div>
           <h1>Set up UnfollowX Pro <span className="gradient-text">in Chrome.</span></h1>
-          <p className="lead">Install the extension, run a read-only scan, protect the people who matter and choose a pace — with every decision left to you.</p>
+          <p className="lead">Install the extension, run a read-only scan, protect the people who matter and choose a pace, with every decision left to you.</p>
           <div className="cta-row">
             <InstallLink location="setup_hero" size="lg" />
           </div>

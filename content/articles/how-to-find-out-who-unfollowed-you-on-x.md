@@ -29,7 +29,7 @@ UnfollowX Pro makes the comparison automatic and keeps every snapshot in Chrome 
 1. [Install UnfollowX Pro](/setup) and open x.com in Chrome, signed in to your account.
 2. Click the extension and press **Scan my following**. After the scan, the extension reads your followers in the background. Follower tracking is on by default, and you can turn it off in Settings.
 3. That first followers read becomes your baseline. Nothing is listed as “unfollowed” yet.
-4. Come back in a few days and scan again — or open the dashboard’s **Followers** page and press **Check now**.
+4. Come back in a few days and scan again, or open the dashboard’s **Followers** page and press **Check now**.
 5. The Followers page now shows three tabs: **Unfollowed you** (with the dates between the two checks), **New followers** and **You don’t follow back**.
 
 The popup also shows a line such as “23 people unfollowed you · See who” after a check finds changes. If you want to be told without opening the extension, you can switch on optional desktop notifications in Settings; Chrome asks for permission first.

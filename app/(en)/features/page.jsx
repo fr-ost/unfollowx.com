@@ -13,7 +13,7 @@ import { buildMetadata, softwareSchema } from '@/lib/seo';
 import { absoluteUrl } from '@/lib/site';
 
 export const metadata = buildMetadata({
-  title: 'Features – Twitter (X) Unfollow Tools',
+  title: 'Features: Twitter (X) Unfollow Tools',
   description: 'Every UnfollowX Pro feature, all free: find non-followers, track lost followers, filter inactive accounts, whitelist, Keep rules, CSV, history and paced runs.',
   path: '/features'
 });
@@ -44,9 +44,9 @@ export default function FeaturesPage() {
         <div className="container">
           <Breadcrumbs items={[{ name: 'Features', path: '/features' }]} />
           <div className="eyebrow" style={{ marginTop: 28 }}>Features · all free</div>
-          <h1 className="hub-h1">Twitter (X) Unfollow Tool Features – All Free</h1>
+          <h1 className="hub-h1">Twitter (X) Unfollow Tool Features: All Free</h1>
           <p className="page-subhead">Every feature. <span className="gradient-text">No premium tier.</span></p>
-          <p className="lead">UnfollowX Pro helps you see your X following list clearly, protect the accounts that matter and act at your own pace. Here is everything it does today — each feature linked to a guide that explains it in depth.</p>
+          <p className="lead">UnfollowX Pro helps you see your X following list clearly, protect the accounts that matter and act at your own pace. Here is everything it does today, each feature linked to a guide that explains it in depth.</p>
           <div className="cta-row">
             <InstallLink location="features_hero" size="lg" />
             <Link className="btn btn-secondary btn-lg" href="/setup" data-cta="Setup guide" data-cta-location="features_hero">Setup guide <Icon name="arrowRight" className="btn-arrow" /></Link>
@@ -92,7 +92,7 @@ export default function FeaturesPage() {
         <section className="feature-group" aria-labelledby="limits-title">
           <div className="callout warn" data-reveal="">
             <Icon name="alert" />
-            <p id="limits-title"><strong>About X’s limits.</strong> UnfollowX Pro sets no usage quotas, but X applies its own limits and rules to every account — including a <a href="https://help.x.com/en/using-x/x-follow-limit" target="_blank" rel="noopener">technical limit of 400 follows per day</a> and rules against aggressive or automated follow behaviour. Pacing controls help you stay measured, but no tool can guarantee X will permit every action. UnfollowX Pro is independent and not affiliated with or endorsed by X Corp.</p>
+            <p id="limits-title"><strong>About X’s limits.</strong> UnfollowX Pro sets no usage quotas, but X applies its own limits and rules to every account, including a <a href="https://help.x.com/en/using-x/x-follow-limit" target="_blank" rel="noopener">technical limit of 400 follows per day</a> and rules against aggressive or automated follow behaviour. Pacing controls help you stay measured, but no tool can guarantee X will permit every action. UnfollowX Pro is independent and not affiliated with or endorsed by X Corp.</p>
           </div>
         </section>
       </div>

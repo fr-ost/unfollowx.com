@@ -35,7 +35,7 @@ const bricolage = localFont({
 // route while keeping every page statically generated.
 export const rootMetadata = {
   metadataBase: new URL(SITE_URL),
-  title: { default: 'UnfollowX Pro — Free Mass Unfollow Tool for Twitter (X)', template: '%s | UnfollowX Pro' },
+  title: { default: 'UnfollowX Pro: Free Mass Unfollow Tool for Twitter (X)', template: '%s | UnfollowX Pro' },
   description: 'UnfollowX Pro is a free Chrome extension to mass unfollow on Twitter (X): find non-followers, bulk unfollow at a safe pace and protect accounts with a whitelist.',
   applicationName: SITE_NAME,
   category: 'technology',

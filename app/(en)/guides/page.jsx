@@ -42,7 +42,7 @@ const tasks = [
   },
   {
     icon: 'shield', tone: 'green', title: 'Protect accounts before a cleanup',
-    answer: 'Add friends and must-read accounts to a whitelist and use rules for groups — verified, private, big accounts, keywords, recent follows. Then check which accounts are protected before you start.',
+    answer: 'Add friends and must-read accounts to a whitelist and use rules for groups: verified, private, big accounts, keywords, recent follows. Then check which accounts are protected before you start.',
     guides: ['how-to-whitelist-accounts-before-unfollowing-on-x', 'how-to-recover-from-an-accidental-unfollow-on-x']
   },
   {
@@ -57,7 +57,7 @@ const tasks = [
   },
   {
     icon: 'sparkle', tone: 'green', title: 'Clean up your following list',
-    answer: 'Decide what your feed is for, protect people first, then review in batches — dormant accounts, likely spam, unfamiliar non-followers — using several signals together.',
+    answer: 'Decide what your feed is for, protect people first, then review in batches (dormant accounts, likely spam, unfamiliar non-followers), using several signals together.',
     guides: ['a-thoughtful-guide-to-cleaning-up-your-x-following-list', 'mute-vs-unfollow-vs-block-on-x', 'best-free-x-unfollow-tools-what-to-look-for']
   },
   {
@@ -116,7 +116,7 @@ export default function GuidesPage() {
         </div>
       </section>
 
-      <CtaBand location="guides_cta" title="Skip the manual work." text="UnfollowX Pro scans, compares and paces for you — free forever, with no premium unlocks." secondary={{ label: 'Browse the blog', href: '/blog' }} />
+      <CtaBand location="guides_cta" title="Skip the manual work." text="UnfollowX Pro scans, compares and paces for you, free forever, with no premium unlocks." secondary={{ label: 'Browse the blog', href: '/blog' }} />
     </>
   );
 }

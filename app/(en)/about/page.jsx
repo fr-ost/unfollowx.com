@@ -13,7 +13,7 @@ import { DEVELOPER, EDGE_STORE_URL, EXTENSION, PRODUCT_DESCRIPTION, PUBLISHER, S
 const PATH = '/about';
 
 export const metadata = buildMetadata({
-  title: 'About UnfollowX Pro – Who Makes It',
+  title: 'About UnfollowX Pro: Who Makes It',
   description: 'Who makes UnfollowX Pro: an independent, free Chrome extension for Twitter (X), built by Shahriar Ahmed and published by Unique Labs. Not affiliated with X.',
   path: PATH
 });
@@ -84,7 +84,7 @@ export default function AboutPage() {
         <SupportBox id="support" />
       </div>
 
-      <CtaBand location="about_cta" title="Try UnfollowX Pro — it’s free." text="No sign-up, no password, no subscription." secondary={{ label: 'How mass unfollow works', href: '/mass-unfollow-twitter' }} />
+      <CtaBand location="about_cta" title="Try UnfollowX Pro: it’s free." text="No sign-up, no password, no subscription." secondary={{ label: 'How mass unfollow works', href: '/mass-unfollow-twitter' }} />
     </>
   );
 }

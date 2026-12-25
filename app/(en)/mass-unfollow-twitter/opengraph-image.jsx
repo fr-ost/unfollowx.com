@@ -1,6 +1,6 @@
 import { ogContentType, ogSize, renderOg } from '@/lib/og';
 
-export const alt = 'Mass unfollow on Twitter (X) — free bulk unfollow tool';
+export const alt = 'Mass unfollow on Twitter (X): free bulk unfollow tool';
 export const size = ogSize;
 export const contentType = ogContentType;
 

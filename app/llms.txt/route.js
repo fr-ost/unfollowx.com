@@ -32,8 +32,8 @@ ${officialFacts().map((f) => `- ${f.label}: ${f.value}${f.href && f.href !== f.v
 - Phones: it does not run on phones or tablets. Use it in Chrome or Edge on a computer; the changes apply to the same X account everywhere.
 
 ## Main pages
-- [Home](${SITE_URL}/): mass unfollow on Twitter (X) — product overview and interactive demo
-- [Mass unfollow on Twitter (X)](${SITE_URL}/mass-unfollow-twitter): the bulk unfollow tool — filters, pacing, whitelist, FAQ
+- [Home](${SITE_URL}/): mass unfollow on Twitter (X), product overview and interactive demo
+- [Mass unfollow on Twitter (X)](${SITE_URL}/mass-unfollow-twitter): the bulk unfollow tool, with filters, pacing, whitelist, FAQ
 - [Unfollow non-followers on Twitter (X)](${SITE_URL}/twitter-non-followers-checker): free non-followers checker
 - [See who unfollowed you on Twitter (X)](${SITE_URL}/x-follower-tracker): follower tracker
 - [Unfollow tool alternatives](${SITE_URL}/alternatives): alternatives hub and comparisons
