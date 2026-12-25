@@ -1,6 +1,6 @@
 # Keyword research — UnfollowX Pro
 
-_Last updated: 2026-11-06_
+_Last updated: 2026-12-25 (first written 2026-11-06). The newest targets are in [Round 2](#round-2-2026-12-25); where they differ from the tables above, Round 2 counts._
 
 ## Method and evidence
 
@@ -164,3 +164,54 @@ The phrases below are the translated titles, written by the translators to match
 | `/ar/mass-unfollow-twitter` | Arabic | إلغاء المتابعة الجماعي في Twitter (X) مجانًا |
 | `/ar/twitter-non-followers-checker` | Arabic | إلغاء متابعة من لا يتابعونك على Twitter (X) مجانًا |
 | `/ar/x-follower-tracker` | Arabic | اعرف من ألغى متابعتك على Twitter (X) |
+
+## Round 2 (2026-12-25)
+
+The changes to existing pages are based on Search Console data for the first time (26 November to 23 December 2026; the baseline table is in `SEO/2026-12-round-2-report.md`). The keywords of the new pages are editorial choices, still to be checked there. Main keywords for new and changed pages:
+
+| URL | Primary keyword | Secondary | Intent | Notes |
+| --- | --- | --- | --- | --- |
+| `/mass-unfollow-twitter` | mass unfollow twitter | twitter mass unfollow, bulk unfollow twitter, twitter unfollow tool | Transactional | The tool. Links once to the guide |
+| `/blog/how-to-mass-unfollow-accounts-on-x` | how to mass unfollow on x | how to bulk unfollow on twitter | How-to | The steps. Links to the tool in its first lines |
+| `/blog/how-to-recover-from-an-accidental-unfollow-on-x` | accidentally followed someone on twitter | accidentally unfollowed someone on x | Informational | Now covers both cases |
+| `/blog/mute-vs-unfollow-vs-block-on-x` | mute vs block twitter | what does mute do on x | Informational | Unfollow is the second part |
+| `/blog/how-to-unfollow-on-twitter` | how to unfollow on x | how to unfollow someone on twitter | How-to | Single accounts, with a section for profiles that show Subscribe |
+| `/blog/how-to-find-out-who-unfollowed-you-on-x` | who unfollowed me on x | who unfollowed me on twitter | Informational | `/x-follower-tracker` keeps the tool intent |
+| `/blog/how-to-find-inactive-accounts-on-x` | find inactive accounts on x | claim an inactive twitter username | Informational | One short section on usernames |
+| `/blog/how-to-manage-multiple-x-accounts-in-chrome` | manage multiple x accounts | multiple twitter accounts on one computer | Informational | General answer first, then Chrome profiles |
+| `/alternatives/circleboom` | circleboom alternatives | circleboom alternative for unfollowing | Commercial investigation | Was the singular form |
+| `/alternatives/tweepi` (new) | tweepi alternative | what happened to tweepi | Commercial investigation | |
+| `/alternatives/manageflitter` (new) | manageflitter alternative | what happened to manageflitter | Commercial investigation | |
+| `/alternatives/crowdfire` (new) | crowdfire alternative | justunfollow alternative | Commercial investigation | For unfollowing only |
+| `/blog/mass-unfollow-on-x-from-phone` (new) | mass unfollow on x from phone | can you mass unfollow on iphone or android | Informational | Search Console shows people ask AI chat whether it works on a phone |
+| `/video` (new) | how to mass unfollow on x video | unfollowx pro video | Informational | Watch page. The only page with video markup |
+
+`/alternatives/tweepi`, `/alternatives/manageflitter` and `/alternatives/crowdfire` were held back on 2026-12-02. They exist now because each shutdown has a source.
+
+### Languages
+
+The Turkish titles use the phrases people search for: "takip etmeyenler", "takibi bırakanlar" and "toplu takipten çıkma". The other phrases below are the translated titles. Local search volume has **not** been checked.
+
+| URL | Language | Title phrase (brand removed) |
+| --- | --- | --- |
+| `/tr` | Turkish | Twitter Takip Etmeyenler ve Toplu Takipten Çıkma |
+| `/tr/twitter-non-followers-checker` | Turkish | Twitter (X) Takip Etmeyenleri Bulma ve Çıkarma: Ücretsiz |
+| `/tr/x-follower-tracker` | Turkish | Twitter Takibi Bırakanlar: Seni Kim Takipten Çıktı? |
+| `/tr/blog/how-to-see-who-doesnt-follow-you-back-on-x` | Turkish | Twitter (X) Takip Etmeyenleri Bulma: 3 Yöntem |
+| `/tr/blog/how-to-find-out-who-unfollowed-you-on-x` | Turkish | Twitter (X) Takibi Bırakanlar: Beni Kim Takipten Çıktı? |
+| `/tr/blog/how-to-mass-unfollow-accounts-on-x` | Turkish | Twitter (X) Toplu Takipten Çıkma: Güvenle Nasıl Yapılır? |
+| `/pt-br/blog/how-to-see-who-doesnt-follow-you-back-on-x` | Portuguese (Brazil) | Como ver quem não me segue de volta no X (Twitter) |
+| `/pt-br/blog/how-to-find-out-who-unfollowed-you-on-x` | Portuguese (Brazil) | Quem deixou de me seguir no X (Twitter)? Como descobrir |
+| `/pt-br/blog/how-to-mass-unfollow-accounts-on-x` | Portuguese (Brazil) | Como dar unfollow em massa no Twitter (X) com segurança |
+| `/ja` | Japanese | X（Twitter）の一括フォロー解除を無料で |
+| `/ja/mass-unfollow-twitter` | Japanese | Twitter（X）の一括フォロー解除を無料で |
+| `/ja/twitter-non-followers-checker` | Japanese | Twitter（X）でフォロバしてくれない人を確認・一括解除（無料） |
+| `/ja/x-follower-tracker` | Japanese | Twitter（X）で自分をフォロー解除した人を確認 |
+| `/fr` | French | unfollow en masse sur X (Twitter), gratuit |
+| `/fr/mass-unfollow-twitter` | French | Unfollow en masse sur Twitter (X), gratuit |
+| `/fr/twitter-non-followers-checker` | French | Qui ne me suit pas en retour sur Twitter (X) ? |
+| `/fr/x-follower-tracker` | French | Qui s’est désabonné de moi sur Twitter (X) ? |
+| `/de` | German | Massen-Entfolgen auf X (Twitter), kostenlos |
+| `/de/mass-unfollow-twitter` | German | Massen-Entfolgen auf Twitter (X), kostenlos |
+| `/de/twitter-non-followers-checker` | German | Nicht-Followern auf Twitter (X) entfolgen |
+| `/de/x-follower-tracker` | German | Sehen, wer dir auf Twitter (X) entfolgt ist |

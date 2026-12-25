@@ -1,6 +1,6 @@
 # Content roadmap
 
-_Last updated: 2026-12-02 (first written 2026-11-06)_
+_Last updated: 2026-12-25 (first written 2026-11-06)_
 
 ## Status of the 20 proposed topics
 
@@ -49,7 +49,7 @@ Each proposal was checked against search intent (see `keyword-research.md`), exi
 | ~~Mute vs unfollow vs block on X~~ | Published 2026-11-18 | `/blog/mute-vs-unfollow-vs-block-on-x` |
 | ~~X follow limits explained (deep dive)~~ | Published 2026-12-02 as `/blog/x-twitter-unfollow-limit-per-day`, sourced to X’s help center without inventing an unfollow number | Re-check help.x.com each quarter |
 | Twitter lists vs following | Alternative to unfollowing | Verify list features on current X |
-| Localised versions of top 3 articles (es, pt-BR) | Extension supports 7 languages | The three tool pages are localized in six languages (2026-12-02). Articles next, after native review of the tool pages |
+| Localised versions of top 3 articles | Published in Turkish and Portuguese (Brazil) on 2026-12-25 | Spanish and Indonesian next, if the first six get impressions |
 | Case study: cleaning up a brand account | Real experience content | Needs a real, consented example — do not fabricate |
 
 ## Added 2026-12-02 (SEO/GEO pass)
@@ -68,9 +68,10 @@ Each proposal was checked against search intent (see `keyword-research.md`), exi
 
 | Candidate | Pre-requisite |
 | --- | --- |
-| `/alternatives/tweepi`, `/alternatives/manageflitter`, `/alternatives/crowdfire`, `/alternatives/unfollower-stats` | Confirm each shutdown from the vendor’s own announcement (leads in `SEO/2026-12-seo-geo-implementation.md`) |
+| ~~`/alternatives/tweepi`, `/alternatives/manageflitter`, `/alternatives/crowdfire`~~ | Published 2026-12-25 |
+| `/alternatives/unfollower-stats` | Confirm the shutdown from the vendor’s own announcement (leads in `SEO/2026-12-seo-geo-implementation.md`) |
 | More named tools in the best-tools guide | Check each tool’s type, free plan, connection, whitelist, pacing and last update on its own page |
-| Japanese pages | The extension ships a reviewed Japanese interface (`JA_READY`) |
+| ~~Japanese pages~~ | Published 2026-12-25 with French and German. All three need native review |
 
 ### Format rules added 2026-12-02 (for every new or updated page)
 
@@ -79,6 +80,25 @@ Each proposal was checked against search intent (see `keyword-research.md`), exi
 - Link primary sources (help.x.com, each vendor’s own page) and show “checked <Month Year>” for third-party facts. If a source can’t be opened, keep the claim out and leave a `TODO(owner)` comment.
 - A visible “Updated” date.
 - Plain English, short sentences, no em dashes, no hype words, and always the full name “UnfollowX Pro”.
+
+## Added 2026-12-25 (round 2)
+
+| Page | Type | Status |
+| --- | --- | --- |
+| `/video` | Watch page with chapters and transcript | Published |
+| `/alternatives/tweepi`, `/alternatives/manageflitter`, `/alternatives/crowdfire` | What happened to each closed tool, and what does its jobs today | Published |
+| `/blog/mass-unfollow-on-x-from-phone` | New article | Published |
+| Eight articles and pages with many impressions and few clicks | New titles or first answers | Updated; compare on 22 January and 19 February 2027 |
+| `/{tr,pt-br}/blog/…` | Three translated guides each | Published; need native review |
+| `/{ja,fr,de}` and three tool pages each | New languages | Published; need native review |
+
+### Next steps after round 2
+
+| When | What |
+| --- | --- |
+| 22 January 2027 | Fill in the first empty column in `SEO/2026-12-round-2-report.md`. Check that the pages Google had not crawled are now indexed |
+| 19 February 2027 | Fill in the second column. If a rewritten page still has a CTR below 2% at position 10 or better, rewrite its title again |
+| When Search Console shows impressions for `/ja`, `/fr` or `/de` | Translate the three guides into that language |
 
 ## Maintenance cadence
 

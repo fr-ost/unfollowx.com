@@ -2,9 +2,9 @@
 
 import { useRef, useState } from 'react';
 import Icon from '@/components/Icon';
-import { VIDEO_CHAPTERS, VIDEO_DURATION_SECONDS, formatTime } from '@/lib/video';
+import { VIDEO_CHAPTERS, VIDEO_DURATION_SECONDS, formatTime, videoUrls } from '@/lib/video';
 
-// Lightweight YouTube facade: a thumbnail and a play button. The
+// Lightweight YouTube facade: our own copy of the thumbnail and a play button. The
 // youtube-nocookie.com player loads only after a click (or Enter/Space), so the
 // page stays fast and no YouTube player runs until the visitor asks for it.
 // The 16:9 box is sized before anything loads, so nothing shifts.
@@ -17,6 +17,7 @@ const startFromUrl = () => {
 
 // `priority`: the video is the main content (/video), so load the thumbnail first.
 export default function VideoFacade({ id, title, location, priority = false }) {
+  const { poster, posterLarge } = videoUrls(id);
   const [start, setStart] = useState(null);
   const frameRef = useRef(null);
 
@@ -39,7 +40,7 @@ export default function VideoFacade({ id, title, location, priority = false }) {
             data-cta="video_play"
             data-cta-location={location}
           >
-            <img src={`https://i.ytimg.com/vi/${id}/hqdefault.jpg`} alt="" width="480" height="360" loading={priority ? 'eager' : 'lazy'} fetchPriority={priority ? 'high' : 'auto'} decoding="async" />
+            <img src={poster} srcSet={`${poster} 480w, ${posterLarge} 960w`} sizes="(max-width: 860px) 100vw, 800px" alt="" width="480" height="270" loading={priority ? 'eager' : 'lazy'} fetchPriority={priority ? 'high' : 'auto'} decoding="async" />
             <span className="video-play" aria-hidden="true"><Icon name="play" /></span>
             <span className="video-badge" aria-hidden="true">3:57</span>
           </button>

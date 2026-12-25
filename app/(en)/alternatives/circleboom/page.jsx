@@ -112,7 +112,7 @@ export default function CircleboomAlternativePage() {
           <h2 id="compare">UnfollowX Pro vs Circleboom for unfollowing</h2>
           <p>One job only: managing who you follow on X. Circleboom’s details come from <a href="https://help.circleboom.com/twitter" target="_blank" rel="noopener">its help center</a>, checked in {checked}. Where we could not confirm something, we say so.</p>
         </div>
-        <div className="table-wrap" data-reveal="">
+        <div className="table-wrap" role="group" tabIndex={0} aria-label="UnfollowX Pro compared with Circleboom" data-reveal="">
           <table>
             <caption className="visually-hidden">UnfollowX Pro compared with Circleboom for managing an X following list</caption>
             <thead><tr><th scope="col">Feature</th><th scope="col">UnfollowX Pro</th><th scope="col">Circleboom</th></tr></thead>

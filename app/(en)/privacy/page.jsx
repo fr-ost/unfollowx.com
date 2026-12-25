@@ -165,7 +165,7 @@ export default function PrivacyPage() {
           {hasVideo() ? (
             <>
               <h3 id="youtube">Embedded YouTube video</h3>
-              <p>Some pages show our product video from YouTube. Until you press play, the page only loads a preview image from YouTube’s image server (i.ytimg.com), which receives your IP address like any web request. Pressing play loads YouTube’s player from youtube-nocookie.com, YouTube’s privacy-enhanced mode; YouTube then processes data as described in the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>.</p>
+              <p>Some pages show our product video from YouTube. Until you press play, nothing is loaded from YouTube: the preview image is stored on our own site. Pressing play loads YouTube’s player from youtube-nocookie.com, YouTube’s privacy-enhanced mode; YouTube then processes data as described in the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>.</p>
             </>
           ) : null}
           <h3>Small preferences stored in your browser</h3>

@@ -372,7 +372,7 @@ export default function HomePage() {
             <h2 id="compare-title">Why choose UnfollowX Pro?</h2>
             <p>How a free-forever tool compares with the general model of subscription and freemium unfollow tools. Every tool differs, so check any tool’s current pricing page before you decide.</p>
           </div>
-          <div className="table-wrap compare-table" data-reveal="">
+          <div className="table-wrap compare-table" role="group" tabIndex={0} aria-label="UnfollowX Pro compared with subscription or freemium unfollow tools" data-reveal="">
             <table>
               <caption className="visually-hidden">UnfollowX Pro compared with subscription or freemium unfollow tools in general</caption>
               <thead><tr><th scope="col">What you get</th><th scope="col" className="col-us">UnfollowX Pro</th><th scope="col">Subscription &amp; freemium tools</th></tr></thead>

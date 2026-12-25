@@ -1,6 +1,6 @@
 # Internal linking map
 
-_Last updated: 2026-11-06_
+_Last updated: 2026-12-25 (first written 2026-11-06). Later sections replace earlier ones where they differ._
 
 Principles: every page is reachable from the global header or footer; pillars link to their supporting guides and back; anchor text describes the destination and varies (no repeated exact-match anchors); every article ends with related articles and next steps.
 
@@ -123,3 +123,27 @@ Other changes: every article ends with an author box linking `/about`; the three
 | Footer language row on locale pages | The English homepage, and the other locale homepages |
 
 The English tool pages keep their existing links. Their language pills are the only new links to the localized versions, so link equity mostly flows English → locale through those pills and the locale’s own frame. `seo:check` confirms each localized page has at least three inbound links from other pages.
+
+## Added 2026-12-25 (round 2)
+
+`seo:check` now counts only links from the main text of other pages. Header, footer and breadcrumb links no longer count toward the minimum of three.
+
+**Header (every page):** "Who Unfollowed Me" (`/x-follower-tracker`, or the translated page) replaces "Privacy", which stays in the footer. The footer adds the video page and "by Unique Labs".
+
+| Page | Pages that link to it from their text |
+| --- | --- |
+| `/x-follower-tracker` | 19, among them the homepage, `/guides`, the unfollower guide (first screen) and the how-to-unfollow guide |
+| `/blog/x-twitter-unfollow-limit-per-day` | 19, among them the homepage, the FAQ, the mass unfollow tool page in every language and the mass unfollow guide |
+| `/alternatives` | 10, among them the homepage, `/mass-unfollow-twitter`, the best tools guide and every alternatives page |
+| `/blog/twitter-mass-unfollow-script-vs-extension` | 10 |
+| `/blog/x-following-vs-followers-explained` | 20 |
+| `/changelog` | 37 |
+| `/video` (new) | `/`, `/setup`, `/mass-unfollow-twitter` (below the player on each) |
+| `/alternatives/tweepi`, `/alternatives/manageflitter`, `/alternatives/crowdfire` (new) | `/alternatives`, the best tools guide, and the two other closed-tool pages |
+| `/blog/mass-unfollow-on-x-from-phone` (new) | 8, among them the homepage, the guides hub, the FAQ, the mass unfollow guide and the how-to-unfollow guide |
+| `/{tr,pt-br}/blog/<slug>` (new, 3 each) | 8 each: the locale homepage and tool pages, the two sister articles, and the language links on the other versions |
+| `/{ja,fr,de}` and their tool pages (new) | 8 to 10 each: the pages of the same language, and the language links on every other version |
+
+Links inside a translated page go to the translated version of the target when there is one. Otherwise they go to the English page.
+
+Pages with the fewest links from text are `/video` (3), `/guides` (4), `/blog/how-to-manage-multiple-x-accounts-in-chrome` (4), the three closed-tool pages (4) and `/blog/mute-vs-unfollow-vs-block-on-x` (5). Link to them first when a new article fits.

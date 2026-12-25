@@ -227,7 +227,7 @@ export function MassUnfollowView({ lang, page, t, common }) {
             <h2 id="pace">{t.pace.title}</h2>
             <div className="prose"><ul>{t.pace.bullets.map((b, i) => <li key={i}><R text={b} k={`pace-${i}`} /></li>)}</ul></div>
           </div>
-          <div className="table-wrap" data-reveal="">
+          <div className="table-wrap" role="group" tabIndex={0} aria-label={t.pace.table.caption} data-reveal="">
             <table>
               <caption className="visually-hidden">{t.pace.table.caption}</caption>
               <thead><tr><th scope="col">{t.pace.table.preset}</th><th scope="col">{t.pace.table.between}</th><th scope="col">{t.pace.table.break}</th><th scope="col">{t.pace.table.daily}</th></tr></thead>
@@ -256,7 +256,7 @@ export function MassUnfollowView({ lang, page, t, common }) {
           <h2 id="compare">{t.compare.title}</h2>
           <p>{t.compare.intro}</p>
         </div>
-        <div className="table-wrap" data-reveal="">
+        <div className="table-wrap" role="group" tabIndex={0} aria-label={t.compare.caption} data-reveal="">
           <table>
             <caption className="visually-hidden">{t.compare.caption}</caption>
             <thead><tr>{t.compare.headers.map((h) => <th key={h} scope="col">{h}</th>)}</tr></thead>
