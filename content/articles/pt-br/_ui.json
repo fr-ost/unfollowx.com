@@ -1,0 +1,39 @@
+{
+  "_note": "Labels of the article page. Translations: content/articles/<locale>/_ui.json, same keys. {n}, {date} and {name} are filled by the page.",
+  "minRead": "{n} min de leitura",
+  "updated": "Atualizado em {date}",
+  "published": "Publicado em {date}",
+  "byline": "Por {name}, desenvolvedor do UnfollowX Pro",
+  "onThisPage": "Nesta página",
+  "asideText": "Grátis para sempre. Sem assinatura, sem plano premium.",
+  "asideButton": "Adicionar ao Chrome: grátis",
+  "ctaAria": "Experimente o UnfollowX Pro",
+  "ctaTitle": "Faça isso com o UnfollowX Pro, grátis para sempre",
+  "ctaText": "Uma extensão para o X no Chrome e no Edge, no computador. Sem cadastro, sem senha do X e sem plano premium.",
+  "aboutAuthor": "Sobre o autor",
+  "writtenBy": "Escrito por",
+  "role": "Desenvolvedor do UnfollowX Pro",
+  "aboutLink": "Sobre o UnfollowX Pro e seu desenvolvedor",
+  "disclaimer": "O UnfollowX Pro é um produto independente e não é afiliado à X Corp. nem endossado por ela. Os recursos, as regras e os limites do X podem mudar. Confira as informações mais recentes na [central de ajuda do X](https://help.x.com).",
+  "tools": {
+    "mass": [
+      "Ferramenta de unfollow em massa",
+      "Deixe de seguir em massa no Twitter (X), em um ritmo seguro"
+    ],
+    "checker": [
+      "Verificador de quem não segue de volta",
+      "Veja quem não segue você de volta"
+    ],
+    "setup": [
+      "Guia de configuração",
+      "Instale e faça seu primeiro escaneamento"
+    ]
+  },
+  "read": "Ler artigo",
+  "relatedEyebrow": "Continue lendo",
+  "relatedTitle": "Artigos relacionados",
+  "endEyebrow": "Grátis para sempre",
+  "endTitle": "Faça isso em minutos com o UnfollowX Pro.",
+  "endText": "Encontre quem não segue você de volta, acompanhe quem deixou de seguir você e limpe a lista de quem você segue no seu ritmo. Sem assinatura e sem recursos premium para desbloquear.",
+  "languages": "Leia em"
+}

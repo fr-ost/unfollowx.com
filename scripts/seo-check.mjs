@@ -150,10 +150,12 @@ const descriptions = new Map();
 const hreflangs = new Map();
 const internalLinks = new Set();
 const inbound = new Map(); // path → pages whose main content links to it (header, footer and breadcrumbs don't count)
-const LOCALE_HOME = /^\/(es|pt-br|hi|id|tr|ar)$/;
+const LOCALE_HOME = /^\/(es|pt-br|hi|id|tr|ar|ja|fr|de)$/;
 const pageOgImage = new Map(); // path → declared og:image
 const ogImages = new Set();
 const report = [];
+// Search results cut by width: a full-width (Japanese) character takes the room of two.
+const width = (s) => [...s].reduce((n, ch) => n + (/[\u3000-\u30ff\u3400-\u9fff\uff00-\uff60]/.test(ch) ? 2 : 1), 0);
 const linkTargets = (html) => [...html.matchAll(/<a[^>]+href="([^"]+)"/gi)].map((m) => decode(m[1])).filter((h) => h.startsWith('/') && !h.startsWith('//')).map((h) => h.split('#')[0].split('?')[0] || '/');
 
 for (const url of urls) {
@@ -166,16 +168,20 @@ for (const url of urls) {
   const title = decode(html.match(/<title>([^<]*)<\/title>/i)?.[1] ?? '');
   if (!title) fail(path, 'missing <title>');
   else {
-    if (title.length < 30 || title.length > 70) fail(path, `title is ${title.length} chars: "${title}"`);
-    else if (title.length < 50 || title.length > 60) warn(path, `title is ${title.length} chars (target 50–60): "${title}"`);
+    const n = width(title);
+    if (n < 30 || n > 70) fail(path, `title is ${n} chars: "${title}"`);
+    else if (n < 50 || n > 60) warn(path, `title is ${n} chars (target 50–60): "${title}"`);
     if (titles.has(title)) fail(path, `duplicate title (also ${titles.get(title)})`);
     titles.set(title, path);
   }
   const description = meta(html, 'name', 'description');
   if (!description) fail(path, 'missing meta description');
   else {
-    if (description.length < 70 || description.length > 170) fail(path, `description is ${description.length} chars`);
-    else if (description.length < 140 || description.length > 158) warn(path, `description is ${description.length} chars (target 140–158)`);
+    const n = width(description);
+    // Japanese says as much in about 100 full-width characters, so it may run wider.
+    const max = /[\u3040-\u30ff]/.test(description) ? 220 : 170;
+    if (n < 70 || n > max) fail(path, `description is ${n} chars`);
+    else if (n < 140 || (n > 158 && max === 170)) warn(path, `description is ${n} chars (target 140–158)`);
     if (descriptions.has(description)) fail(path, `duplicate description (also ${descriptions.get(description)})`);
     descriptions.set(description, path);
   }
@@ -262,6 +268,16 @@ for (const [page, alt] of hreflangs) {
     const member = hreflangs.get(urls.find((u) => norm(u) === norm(href)));
     if (member && clusterKey(member) !== key) fail(new URL(page).pathname, `hreflang cluster differs from ${new URL(href).pathname}'s`);
   }
+}
+// Translated guides (/<locale>/blog/<slug>): the English guide with the same
+// slug must exist, and both must be in one cluster.
+for (const url of urls) {
+  const p = new URL(url).pathname;
+  const slug = p.match(/^\/[a-z]{2}(?:-[a-z]{2})?\/blog\/([a-z0-9-]+)$/)?.[1];
+  if (!slug) continue;
+  const english = `${PROD}/blog/${slug}`;
+  if (!urls.map(norm).includes(norm(english))) fail(p, `no English guide at /blog/${slug}`);
+  else if (norm(hreflangs.get(url)?.en) !== norm(english)) fail(p, `hreflang en should be ${english}`);
 }
 // Sitemap alternates must match each page's own hreflang map.
 for (const block of sitemap.body.split('<url>').slice(1)) {

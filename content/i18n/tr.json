@@ -4,7 +4,7 @@
   "title": "UnfollowX Pro – X (Twitter) Toplu Takipten Çıkma, Ücretsiz ve Sınırsız",
   "summary": "Ücretsiz ve sınırsız X (Twitter) toplu takipten çıkma aracı. Takip listeni temizle, seni takip etmeyenleri kolayca takipten çık.",
   "intro": [
-    "UnfollowX Pro, X (Twitter) üzerinde seni geri takip etmeyenleri, seni takipten çıkanları ve artık sessizleşmiş hesapları gösterir. Ardından sen gezinmeye devam ederken seçtiğin hesapları güvenli bir hızda takipten çıkar. Ücretsizdir; sınır yok, kayıt yok, abonelik yok.",
+    "Twitter (X) takip etmeyenleri bulma ve toplu takipten çıkma için ücretsiz eklenti: UnfollowX Pro. Seni geri takip etmeyenleri, takibi bırakanları ve artık sessizleşmiş hesapları gösterir. Ardından sen gezinmeye devam ederken seçtiğin hesapları güvenli bir hızda takipten çıkar. Sınır yok, kayıt yok, abonelik yok.",
     "X'in hem yeni hem de klasik web sitesinde çalışır."
   ],
   "sections": {
@@ -86,7 +86,7 @@
         "Kullandığın her X hesabı için ayrı veriler",
         "İsteğe bağlı masaüstü bildirimleri",
         "Açık ve koyu mod",
-        "English, Español, Português (Brasil), हिन्दी, Bahasa Indonesia, Türkçe ve العربية"
+        "{languages}"
       ],
       "steps": [],
       "faq": []
@@ -113,7 +113,7 @@
         },
         {
           "q": "Günde kaç hesabı takipten çıkabilirim?",
-          "a": "X genellikle ücretsiz bir hesapta günde yaklaşık 400'e, X Premium ile yaklaşık 1.000'e izin verir. Varsayılan sınır 400'dür ve bunu değiştirebilirsin."
+          "a": "X günde 400 hesap takip etme sınırı yayımlıyor, ama takipten çıkma için bir sayı vermiyor. UnfollowX Pro’nun varsayılan sınırı 24 saatte 400 işlemdir ve bunu değiştirebilirsin."
         },
         {
           "q": "Arkadaşlarımı takipten çıkarır mı?",

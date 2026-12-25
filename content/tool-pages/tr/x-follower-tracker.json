@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Twitter (X) Hesabını Takipten Çıkanları Gör | UnfollowX Pro",
-    "description": "Twitter (X) üzerinde seni kimin takipten çıktığını gör: ücretsiz Chrome takipçi izleme. Yanlış alarm vermeyen karşılaştırma, geri takip, veriler cihazında."
+    "title": "Twitter Takibi Bırakanlar: Seni Kim Takipten Çıktı?",
+    "description": "Twitter takibi bırakanları gör: ücretsiz Chrome takipçi izleme aracı seni kimin takipten çıktığını listeler. Yanlış alarm vermez, veriler cihazında kalır."
   },
   "breadcrumbs": [
     "Özellikler",
@@ -9,10 +9,10 @@
   ],
   "eyebrow": "X / Twitter takipçi izleme aracı",
   "h1": [
-    "Twitter (X) Hesabını ",
-    "Takipten Çıkanları Gör"
+    "Twitter (X) Takibi Bırakanlar: ",
+    "Seni Kim Takipten Çıktı?"
   ],
-  "lead": "Twitter (X) üzerinde seni kimin takipten çıktığını görmek için bugünkü takipçilerini daha önceki bir listeyle karşılaştırman gerekir, çünkü X takipten çıkma bildirimi göndermez. Ücretsiz bir Chrome eklentisi olan UnfollowX Pro bunu senin yerine yapar: her eksiksiz takipçi kontrolü bir öncekiyle karşılaştırılır ve her değişiklik kendi cihazında listelenir. Ücretsizdir, ücretli planı yoktur ve telefonda değil, bilgisayarda Chrome veya Edge'de çalışır.",
+  "lead": "Twitter’da (X) takibi bırakanları görmek için bugünkü takipçilerini daha önceki bir listeyle karşılaştırman gerekir, çünkü X takipten çıkma bildirimi göndermez. Ücretsiz bir Chrome eklentisi olan UnfollowX Pro bunu senin yerine yapar: her eksiksiz takipçi kontrolü bir öncekiyle karşılaştırılır ve her değişiklik kendi cihazında listelenir. Ücretsizdir, ücretli planı yoktur ve telefonda değil, bilgisayarda Chrome veya Edge’de çalışır.",
   "points": [
     "Seni takipten çıkanlar, Yeni takipçiler ve Geri takip etmediklerin",
     "Eksik okumalar asla karşılaştırılmaz: yanlış alarm yok",

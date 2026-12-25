@@ -47,3 +47,8 @@ html[lang='hi'] :is(h1, h2, h3) { font-family: var(--font-sans); }
 html[lang='hi'] .eyebrow, html[lang='ar'] .eyebrow { letter-spacing: 0; text-transform: none; }
 
 .locale-where { margin-block-start: var(--space-4); max-width: 60ch; color: var(--text); font-weight: 550; }
+
+/* Guides available in several languages: a short line under the byline */
+.article-languages { display: flex; flex-wrap: wrap; gap: 6px 14px; margin-top: var(--space-5); font-size: var(--text-sm); color: var(--text-2); }
+.article-languages a { color: var(--accent-text); font-weight: 600; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+.tool-guides-label { margin-top: var(--space-6); }

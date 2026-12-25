@@ -86,7 +86,7 @@
         "Datos separados para cada cuenta de X que uses",
         "Notificaciones de escritorio opcionales",
         "Modo claro y oscuro",
-        "English, Español, Português (Brasil), हिन्दी, Bahasa Indonesia, Türkçe y العربية"
+        "{languages}"
       ],
       "steps": [],
       "faq": []
@@ -113,7 +113,7 @@
         },
         {
           "q": "¿A cuántas cuentas puedo dejar de seguir al día?",
-          "a": "X suele permitir unas 400 al día en una cuenta gratuita y unas 1000 con X Premium. El límite predeterminado es 400, y puedes cambiarlo."
+          "a": "X publica un límite de 400 seguimientos nuevos al día, pero ningún número para dejar de seguir. El límite predeterminado de UnfollowX Pro es de 400 acciones cada 24 horas, y puedes cambiarlo."
         },
         {
           "q": "¿Dejará de seguir a mis amigos?",

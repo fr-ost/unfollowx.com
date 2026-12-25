@@ -86,7 +86,7 @@
         "Data terpisah untuk setiap akun X yang Anda gunakan",
         "Notifikasi desktop opsional",
         "Mode terang dan gelap",
-        "English, Español, Português (Brasil), हिन्दी, Bahasa Indonesia, Türkçe, dan العربية"
+        "{languages}"
       ],
       "steps": [],
       "faq": []
@@ -113,7 +113,7 @@
         },
         {
           "q": "Berapa batas berhenti mengikuti per hari?",
-          "a": "X biasanya mengizinkan sekitar 400 per hari untuk akun gratis dan sekitar 1.000 dengan X Premium. Batas default-nya 400, dan Anda bisa mengubahnya."
+          "a": "X mencantumkan batas mengikuti 400 akun per hari, tetapi tidak menyebut angka untuk berhenti mengikuti. Batas default UnfollowX Pro adalah 400 tindakan per 24 jam, dan Anda bisa mengubahnya."
         },
         {
           "q": "Apakah ekstensi ini akan berhenti mengikuti teman-teman saya?",

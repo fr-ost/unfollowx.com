@@ -1,4 +1,4 @@
-import { getArticles } from '@/lib/blog';
+import { articleAlternates, articleLocales, articlePath, getArticles, getLocalArticles } from '@/lib/blog';
 import { latestRelease } from '@/lib/changelog';
 import { closedToolPath, closedTools } from '@/lib/closed-tools';
 import { LANGUAGE_ALTERNATES, LOCALES } from '@/lib/i18n';
@@ -66,6 +66,19 @@ export default function sitemap() {
       alternates: { languages: toolLanguages[page] },
       images: pages.find((p) => p.path === `/${page}`)?.images
     }))),
-    ...getArticles().map((a) => ({ url: `${SITE_URL}/blog/${a.slug}`, lastModified: day(a.updatedAt), changeFrequency: 'monthly', priority: 0.7 }))
+    ...getArticles().map((a) => ({
+      url: abs(articlePath(a.slug)),
+      lastModified: day(a.updatedAt),
+      changeFrequency: 'monthly',
+      priority: 0.7,
+      ...(articleLocales(a.slug).length ? { alternates: { languages: absMap(articleAlternates(a.slug)) } } : {})
+    })),
+    ...LOCALES.flatMap((l) => getLocalArticles(l.slug).map((a) => ({
+      url: abs(articlePath(a.slug, l.slug)),
+      lastModified: day(a.updatedAt),
+      changeFrequency: 'monthly',
+      priority: 0.7,
+      alternates: { languages: absMap(articleAlternates(a.slug)) }
+    })))
   ];
 }

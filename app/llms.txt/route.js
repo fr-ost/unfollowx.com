@@ -1,4 +1,4 @@
-import { getArticles } from '@/lib/blog';
+import { articlePath, getArticles, getLocalArticles } from '@/lib/blog';
 import { latestRelease } from '@/lib/changelog';
 import { closedToolPath, closedTools } from '@/lib/closed-tools';
 import { features } from '@/lib/features';
@@ -56,7 +56,8 @@ ${getArticles().map((a) => `- [${a.title}](${SITE_URL}/blog/${a.slug}): ${a.desc
 ## Other languages
 ${LOCALES.map((l) => {
   const pages = hasToolPages(l.slug) ? TOOL_PAGES.map((page) => `  - [${page}](${SITE_URL}/${l.slug}/${page})`).join('\n') : '';
-  return `- [${l.name}](${SITE_URL}/${l.slug})${pages ? `\n${pages}` : ''}`;
+  const guides = getLocalArticles(l.slug).map((g) => `  - [${g.title}](${SITE_URL}${articlePath(g.slug, l.slug)})`).join('\n');
+  return `- [${l.name}](${SITE_URL}/${l.slug})${pages ? `\n${pages}` : ''}${guides ? `\n${guides}` : ''}`;
 }).join('\n')}
 `;
   return new Response(body, { headers: { 'Content-Type': 'text/plain; charset=utf-8' } });

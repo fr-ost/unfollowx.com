@@ -15,7 +15,7 @@ import UserReviews from '@/components/UserReviews';
 import VideoEmbed from '@/components/VideoEmbed';
 import { TrackEvent } from '@/components/Analytics';
 import { richText } from '@/components/RichText';
-import { getArticle } from '@/lib/blog';
+import { articlePath, getArticle, getLocalArticles } from '@/lib/blog';
 import { faqPageSchema } from '@/lib/faq';
 import { LOCALES, getLocale } from '@/lib/i18n';
 import { SOFTWARE_ID, WEBSITE_ID, softwareSchema } from '@/lib/seo';
@@ -83,6 +83,26 @@ function MoreSection({ data, headingId, looks }) {
   );
 }
 
+// Translated guides (all of them) first, then this page's English ones.
+function LocalGuides({ lang, slugs, common }) {
+  const local = getLocalArticles(lang);
+  const english = slugs.filter((slug) => !local.some((a) => a.slug === slug)).map(getArticle).filter(Boolean);
+  return (
+    <>
+      {local.length ? (
+        <ul className="tool-guides" role="list">
+          {local.map((a) => <li key={a.slug}><Link href={articlePath(a.slug, lang)}>{a.title}</Link></li>)}
+        </ul>
+      ) : null}
+      {local.length && english.length ? <p className="lp-note tool-guides-label">{common.moreInEnglish}</p> : null}
+      <ul className="tool-guides" role="list">
+        {english.map((a) => <li key={a.slug}><Link href={`/blog/${a.slug}`} hrefLang="en" lang="en">{a.title}</Link></li>)}
+      </ul>
+      {local.length ? null : <p className="lp-note">{common.guidesInEnglish}</p>}
+    </>
+  );
+}
+
 function Guides({ slugs, lang, common, location, eyebrow, title, headingId, note }) {
   const articles = slugs.map(getArticle).filter(Boolean);
   return (
@@ -91,12 +111,7 @@ function Guides({ slugs, lang, common, location, eyebrow, title, headingId, note
       {lang === 'en' ? (
         <div className="article-grid">{articles.map((a) => <ArticleCard key={a.slug} article={a} location={location} />)}</div>
       ) : (
-        <>
-          <ul className="tool-guides" role="list">
-            {articles.map((a) => <li key={a.slug}><Link href={`/blog/${a.slug}`} hrefLang="en" lang="en">{a.title}</Link></li>)}
-          </ul>
-          <p className="lp-note">{common.guidesInEnglish}</p>
-        </>
+        <LocalGuides lang={lang} slugs={slugs} common={common} />
       )}
       {note ? <p className="lp-note"><R text={note} k={`${headingId}-note`} /></p> : null}
     </section>

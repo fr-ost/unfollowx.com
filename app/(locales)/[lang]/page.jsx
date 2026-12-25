@@ -6,9 +6,10 @@ import Icon from '@/components/Icon';
 import InstallLink, { AlsoOnEdge } from '@/components/InstallLink';
 import JsonLd from '@/components/JsonLd';
 import Screenshot from '@/components/Screenshot';
+import { articlePath, getLocalArticles } from '@/lib/blog';
 import { LANGUAGE_ALTERNATES, LOCALES, LOCALE_SLUGS, getLocale, headingCase } from '@/lib/i18n';
 import { SOFTWARE_ID, WEBSITE_ID, buildMetadata } from '@/lib/seo';
-import { localeCard } from '@/lib/tool-pages';
+import { getFrame, localeCard } from '@/lib/tool-pages';
 import { CONTACT_EMAIL, SITE_NAME, TELEGRAM_HANDLE, TELEGRAM_URL, absoluteUrl } from '@/lib/site';
 
 // Localized landing pages built from the developer's official Chrome Web
@@ -43,6 +44,8 @@ export default async function LocalePage({ params }) {
   const s = l.sections;
   const h = (key) => headingCase(s[key].heading, l.hreflang);
   const faqItems = s.faq.faq.map((item, index) => ({ id: `${l.slug}-${index}`, category: 'all', q: item.q, a: [item.a] }));
+  const guides = getLocalArticles(l.slug);
+  const frame = getFrame(l.slug);
   const loc = (where) => `i18n_${l.slug}_${where}`;
 
   const schema = {
@@ -70,7 +73,7 @@ export default async function LocalePage({ params }) {
             ))}
           </nav>
           <span className="badge locale-badge"><span className="badge-dot"><Icon name="check" strokeWidth={3} /></span>{l.ui.trust[0]}</span>
-          <h1>{l.title}</h1>
+          <h1>{l.title.replace(/ \| UnfollowX Pro$/, '')}</h1>
           <p className="lead">{l.intro[0]}</p>
           <p className="locale-where">{l.ui.where}</p>
           {l.intro[1] ? <p className="locale-note"><Icon name="refresh" />{l.intro[1]}</p> : null}
@@ -104,7 +107,7 @@ export default async function LocalePage({ params }) {
 
       <section className="container locale-section" aria-label={l.ui.shots}>
         <div className="locale-cards">
-          {['unfollowers', 'choose', 'keep', 'safe'].map((key) => (
+          {['unfollowers', 'suggested', 'choose', 'mute', 'keep', 'safe'].filter((key) => s[key]).map((key) => (
             <article className="card locale-card" key={key}>
               <h2>{h(key)}</h2>
               {s[key].paragraphs.map((p) => <p key={p}>{p}</p>)}
@@ -130,6 +133,15 @@ export default async function LocalePage({ params }) {
           <p><Link href="/privacy" hrefLang="en" className="text-link">{l.ui.privacy} <Icon name="arrowRight" className="arrow" size={15} /></Link></p>
         </div>
       </section>
+
+      {guides.length ? (
+        <section className="container locale-section" aria-labelledby={`${l.slug}-guides`}>
+          <h2 id={`${l.slug}-guides`}>{frame.nav.guides}</h2>
+          <ul className="tool-guides" role="list">
+            {guides.map((a) => <li key={a.slug}><Link href={articlePath(a.slug, l.slug)}>{a.title}</Link></li>)}
+          </ul>
+        </section>
+      ) : null}
 
       <section className="container locale-section" aria-labelledby={`${l.slug}-faq`}>
         <h2 id={`${l.slug}-faq`}>{h('faq')}</h2>
