@@ -122,7 +122,7 @@ export default async function ArticlePage({ params }) {
             <div className="aside-cta">
               <b>UnfollowX Pro</b>
               <span>Free forever. No subscription, no premium plan.</span>
-              <InstallLink location="blog_sidebar" size="sm">Add to Chrome — Free</InstallLink>
+              <InstallLink location="blog_sidebar" size="sm" phone="compact">Add to Chrome — Free</InstallLink>
             </div>
             </div>
           </aside>

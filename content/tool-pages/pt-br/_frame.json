@@ -24,6 +24,15 @@
   "darkTheme": "Mudar para o tema escuro",
   "lightTheme": "Mudar para o tema claro",
   "mobileNote": "Grátis para sempre · Sem assinatura · Sem plano premium",
+  "send": {
+    "button": "Enviar para o meu computador",
+    "short": "Enviar ao PC",
+    "copy": "Copiar link",
+    "copied": "Link copiado",
+    "email": "Enviar para o meu e-mail",
+    "note": "O UnfollowX Pro é grátis e funciona no Chrome ou no Edge, no computador. Ele não funciona no celular.",
+    "store": "Ver na Chrome Web Store"
+  },
   "footer": {
     "blurb": "Uma extensão grátis do Chrome para deixar de seguir em massa no Twitter (X): encontre quem não segue você de volta, acompanhe as mudanças nos seus seguidores e deixe de seguir várias contas de uma vez, em um ritmo seguro. Grátis para sempre, sem plano premium.",
     "columns": {

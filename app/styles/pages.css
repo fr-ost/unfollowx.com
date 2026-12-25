@@ -62,7 +62,8 @@
 }
 .inline-cta b { display: block; color: var(--text); font-size: 1rem; }
 .inline-cta span { display: block; font-size: .875rem; color: var(--text-2); }
-.inline-cta .btn { text-decoration: none; color: #fff; }
+.inline-cta .btn { text-decoration: none; }
+.inline-cta .btn-primary { color: #fff; }
 .prose .inline-cta a.btn { text-decoration: none; }
 .article-end { margin-top: 3em !important; display: grid; gap: var(--space-6); }
 .disclaimer { display: flex; gap: 10px; font-size: .8125rem !important; line-height: 1.6; color: var(--text-3); }

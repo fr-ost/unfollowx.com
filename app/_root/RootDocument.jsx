@@ -5,6 +5,7 @@ import '@/app/styles/components.css';
 import SiteHeader from '@/components/SiteHeader';
 import SiteFooter from '@/components/SiteFooter';
 import RevealOnView from '@/components/RevealOnView';
+import { UiLabelsProvider } from '@/components/UiLabels';
 import Analytics from '@/components/Analytics';
 import JsonLd from '@/components/JsonLd';
 import { authorSchema, organizationSchema, publisherSchema, websiteSchema } from '@/lib/seo';
@@ -74,7 +75,9 @@ const siteGraph = {
 // locale: the locale slug (es, pt-br…) on localized pages; the header, footer
 // and skip link then use that language's labels (content/tool-pages/<locale>/_frame.json).
 export default function RootDocument({ lang = 'en', dir = 'ltr', locale = null, children }) {
-  const labels = locale ? getFrame(locale) : null;
+  const frame = getFrame(locale || 'en');
+  const labels = locale ? frame : null;
+  const uiLabels = { send: frame.send };
   const localTools = locale ? hasToolPages(locale) : false;
   return (
     <html lang={lang} dir={dir} data-theme="light" data-scroll-behavior="smooth" className={`${inter.variable} ${bricolage.variable}`} suppressHydrationWarning>
@@ -88,11 +91,13 @@ export default function RootDocument({ lang = 'en', dir = 'ltr', locale = null, 
       <body>
         <a className="skip-link" href="#main">{labels?.skip || 'Skip to content'}</a>
         <JsonLd data={siteGraph} />
-        <SiteHeader locale={locale} labels={labels} localTools={localTools} />
-        <main id="main" tabIndex={-1}>{children}</main>
-        <SiteFooter locale={locale} labels={labels} localTools={localTools} />
-        <RevealOnView />
-        <Analytics />
+        <UiLabelsProvider value={uiLabels}>
+          <SiteHeader locale={locale} labels={labels} localTools={localTools} />
+          <main id="main" tabIndex={-1}>{children}</main>
+          <SiteFooter locale={locale} labels={labels} localTools={localTools} />
+          <RevealOnView />
+          <Analytics />
+        </UiLabelsProvider>
       </body>
     </html>
   );

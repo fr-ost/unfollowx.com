@@ -4,8 +4,9 @@ import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { useCallback, useEffect, useRef, useState } from 'react';
 import Icon from '@/components/Icon';
+import InstallLink from '@/components/InstallLink';
 import { track } from '@/lib/analytics';
-import { NAV_ITEMS, STORE_URL } from '@/lib/site';
+import { NAV_ITEMS } from '@/lib/site';
 
 const THEME_KEY = 'unfollowx-theme';
 
@@ -178,12 +179,10 @@ export default function SiteHeader({ locale = null, labels = null, localTools = 
             <Icon name="moon" className="icon-moon" />
             <Icon name="sun" className="icon-sun" />
           </button>
-          <a className="btn btn-primary btn-sm" href={STORE_URL} target="_blank" rel="noopener" data-install="" data-location="header_nav">
-            <Icon name="install" />
+          <InstallLink location="header_nav" size="sm" phone="header" srLabel={L.opensStore}>
             <span className="header-cta-full">{L.ctaFull || 'Add to Chrome — Free'}</span>
             <span className="header-cta-short">{L.ctaShort || 'Add to Chrome'}</span>
-            <span className="visually-hidden"> {L.opensStore || '(opens the Chrome Web Store in a new tab)'}</span>
-          </a>
+          </InstallLink>
           <button
             ref={toggleRef}
             type="button"
@@ -204,10 +203,7 @@ export default function SiteHeader({ locale = null, labels = null, localTools = 
           {navLink(setupItem, 'mobile_menu', items.length)}
         </nav>
         <div className="mobile-menu-foot">
-          <a className="btn btn-primary btn-lg" href={STORE_URL} target="_blank" rel="noopener" data-install="" data-location="mobile_menu">
-            <Icon name="install" /> {L.mobileCta || 'Add to Chrome — Free Forever'}
-            <span className="visually-hidden"> {L.opensStore || '(opens the Chrome Web Store in a new tab)'}</span>
-          </a>
+          <InstallLink location="mobile_menu" size="lg" srLabel={L.opensStore}>{L.mobileCta}</InstallLink>
           <button type="button" className="menu-theme" onClick={toggleTheme}>
             <Icon name="moon" className="icon-moon" />
             <Icon name="sun" className="icon-sun" />

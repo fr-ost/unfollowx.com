@@ -56,7 +56,7 @@ export default function SiteFooter({ locale = null, labels = null, localTools = 
             <span>UnfollowX <span className="brand-pro">PRO</span></span>
           </Link>
           <p>{F.blurb || 'A free Chrome extension to mass unfollow on Twitter (X): find non-followers, track follower changes and bulk unfollow at a safe pace. Free forever, with no premium plan.'}</p>
-          <InstallLink location="footer" size="sm" srLabel={labels?.opensStore}>{labels ? labels.mobileCta : undefined}</InstallLink>
+          <InstallLink location="footer" size="sm" phone="compact" srLabel={labels?.opensStore}>{labels ? labels.mobileCta : undefined}</InstallLink>
         </div>
         {columns(tool).map((column) => (
           <div className="footer-col" key={column.key}>

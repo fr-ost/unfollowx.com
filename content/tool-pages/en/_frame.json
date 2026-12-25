@@ -24,6 +24,15 @@
   "darkTheme": "Switch to dark theme",
   "lightTheme": "Switch to light theme",
   "mobileNote": "Free forever · No subscription · No premium plan",
+  "send": {
+    "button": "Send to my computer",
+    "short": "Send to computer",
+    "copy": "Copy link",
+    "copied": "Link copied",
+    "email": "Email it to me",
+    "note": "UnfollowX Pro is free and runs in Chrome or Edge on a computer. It doesn’t run on phones.",
+    "store": "View in the Chrome Web Store"
+  },
   "footer": {
     "blurb": "A free Chrome extension to mass unfollow on Twitter (X): find non-followers, track follower changes and bulk unfollow at a safe pace. Free forever, with no premium plan.",
     "columns": {

@@ -24,6 +24,15 @@
   "darkTheme": "Koyu temaya geç",
   "lightTheme": "Açık temaya geç",
   "mobileNote": "Sonsuza dek ücretsiz · Abonelik yok · Premium plan yok",
+  "send": {
+    "button": "Bilgisayarıma gönder",
+    "short": "PC'ye gönder",
+    "copy": "Bağlantıyı kopyala",
+    "copied": "Bağlantı kopyalandı",
+    "email": "Bana e-postayla gönder",
+    "note": "UnfollowX Pro ücretsizdir ve bilgisayarda Chrome veya Edge'de çalışır. Telefonda çalışmaz.",
+    "store": "Chrome Web Store'da gör"
+  },
   "footer": {
     "blurb": "Twitter (X) üzerinde toplu takipten çıkmak için ücretsiz bir Chrome eklentisi: takip etmeyenleri bul, takipçi değişikliklerini izle ve güvenli bir hızda toplu takipten çık. Sonsuza dek ücretsiz, premium plan yok.",
     "columns": {

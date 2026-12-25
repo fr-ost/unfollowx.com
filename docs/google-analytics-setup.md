@@ -48,9 +48,9 @@ The import adds:
 | Item | Configuration |
 | --- | --- |
 | Tag: Google tag – G-DEEP3H3Q83 | Tag ID `G-DEEP3H3Q83`, trigger **All Pages**, config `allow_google_signals = false`, `allow_ad_personalization_signals = false`. Sends the first `page_view`; SPA page views come from GA4 Enhanced measurement. |
-| Tag: GA4 event – UnfollowX site events | Measurement ID `G-DEEP3H3Q83`, event name `{{Event}}`, 18 event parameters mapped to data layer variables |
-| Trigger: CE – UnfollowX site events | Custom Event, regex `^(chrome_install_click|cta_click|blog_article_view|feature_page_view|faq_expand|navigation_click|theme_change|outbound_link_click|demo_interaction)$` |
-| Variables: DLV – `<param>` | Data Layer Variable v2 for each of `page_location`, `page_path`, `button_location`, `button_text`, `cta_name`, `cta_location`, `article_title`, `article_category`, `article_slug`, `feature_name`, `faq_question`, `navigation_item`, `navigation_location`, `selected_theme`, `link_url`, `link_text`, `interaction_type`, `demo_section` |
+| Tag: GA4 event – UnfollowX site events | Measurement ID `G-DEEP3H3Q83`, event name `{{Event}}`, 21 event parameters mapped to data layer variables |
+| Trigger: CE – UnfollowX site events | Custom Event, regex `^(chrome_install_click|cta_click|blog_article_view|feature_page_view|faq_expand|navigation_click|theme_change|outbound_link_click|demo_interaction|ai_referral|send_to_computer)$` |
+| Variables: DLV – `<param>` | Data Layer Variable v2 for each of `page_location`, `page_path`, `button_location`, `button_text`, `cta_name`, `cta_location`, `article_title`, `article_category`, `article_slug`, `feature_name`, `faq_question`, `navigation_item`, `navigation_location`, `selected_theme`, `link_url`, `link_text`, `interaction_type`, `demo_section`, `ai_source`, `method`, `location` |
 | Built-in variable | Event |
 
 **Status:** imported into GTM-M4QHPXQV and published on 2026-11-06; the site owner confirmed GA4 is receiving data. If you ever rebuild the container, re-import the same file (Merge), or create the items by hand from the table above.
@@ -82,9 +82,12 @@ Lowercase snake_case, consistent parameter names. Each event is pushed once to t
 | `theme_change` | `selected_theme` (`light` / `dark`) | Theme toggle | `components/SiteHeader.jsx` |
 | `outbound_link_click` | `link_url` (origin + path, no query), `link_text`, `page_path` | External http(s) links other than the store (`mailto:` is never tracked) | Delegated |
 | `ai_referral` | `ai_source` (the assistant's hostname only, e.g. `chatgpt.com`), `page_path` | First page view of a browser session whose `document.referrer` or `utm_source` belongs to an AI assistant: chatgpt.com, chat.openai.com, perplexity.ai, gemini.google.com, copilot.microsoft.com, claude.ai, grok.com, meta.ai, chat.deepseek.com (`AI_REFERRERS` in `lib/analytics-config.js`). Sent at most once per session (sessionStorage), same consent rules as every event | `trackAiReferral()` in `lib/analytics.js`, called from `components/Analytics.jsx` |
+| `send_to_computer` | `method` (`share`, `copy` or `email`), `location` (the same names as `button_location`) | A phone or tablet visitor sends the site to their computer: `share` when the phone's share sheet finishes (closing it sends nothing), `copy` when the link is on the clipboard, `email` when the email link is tapped. No address or contact is ever read | `components/SendToComputer.jsx` |
 | `demo_interaction` | `interaction_type`, `demo_section` | Homepage demo: `view_switch`, `filter_change`, `search`, `select_account`, `select_all`, `whitelist_toggle`, `simulate_scan`, `simulate_unfollow`, `simulate_follow_back`, `reset` — **each type at most once per page view** | `components/ProductDemo.jsx` |
 
 `button_location` values: `hero`, `header_nav`, `mobile_menu`, `how_it_works`, `final_cta`, `footer`, `footer_links`, `features_hero`, `features_cta`, `setup_hero`, `setup_step`, `setup_cta`, `checker_hero`, `checker_cta`, `tracker_hero`, `tracker_cta`, `guides_cta`, `faq_cta`, `blog_inline`, `blog_sidebar`, `blog_footer_cta`, `blog_index_cta`.
+
+Touch-only devices see `SendToComputer` instead of the install button. The small "View in the Chrome Web Store" link under it still sends `chrome_install_click`, with `_phone` added to the location (`hero_phone`, `mass_hero_phone`…), so phone visits to the store can be separated from real install attempts.
 
 ### Never sent
 
@@ -103,6 +106,14 @@ Visits from AI assistants show up two ways:
    - Use it in Reports → Acquisition → Traffic acquisition by switching the primary dimension to the new channel group. It also applies to past data.
 
 Keep the regex, `AI_REFERRERS` and this list in sync when a new assistant appears.
+
+## Phone visitors (added 2026-12-25)
+
+The extension only runs on a computer, so phones and tablets get "Send to my computer" in place of the install button.
+
+- **On the phone:** the `send_to_computer` event, split by `method` and `location`.
+- **On the computer:** the link they send is `https://www.unfollowx.com/?utm_source=phone&utm_medium=share`, so those visits show up in GA4 as source `phone`, medium `share`. Compare their `chrome_install_click` rate with other channels to see if the hand-off works.
+- **In GTM:** import `docs/gtm/unfollowx-ga4-container.json` again (Merge, overwrite conflicts) and publish. Until then GA4 does not receive `send_to_computer`. Then register `method` and `location` as event-scoped custom dimensions.
 
 ## Localized pages (added 2026-12-02)
 
