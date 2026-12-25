@@ -65,7 +65,7 @@ export default function ArticleView({ article, lang = 'en' }) {
     publisher: { '@id': ORGANIZATION_ID },
     mainEntityOfPage: { '@type': 'WebPage', '@id': url },
     ...(locale
-      ? { translationOfWork: { '@id': `${absoluteUrl(articlePath(article.slug))}#article` } }
+      ? { translationOfWork: { '@type': 'BlogPosting', '@id': `${absoluteUrl(articlePath(article.slug))}#article`, url: absoluteUrl(articlePath(article.slug)), inLanguage: 'en' } }
       : { isPartOf: { '@type': 'Blog', name: 'UnfollowX Pro Blog', url: absoluteUrl('/blog') } })
   };
   const howTo = !locale && article.howTo ? {

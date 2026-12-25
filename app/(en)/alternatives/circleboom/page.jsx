@@ -12,7 +12,7 @@ import Screenshot from '@/components/Screenshot';
 import { getArticle } from '@/lib/blog';
 import { CIRCLEBOOM, COMPETITORS_CHECKED } from '@/lib/competitors';
 import { faqPageSchema } from '@/lib/faq';
-import { SOFTWARE_ID, WEBSITE_ID, buildMetadata } from '@/lib/seo';
+import { SOFTWARE_REF, WEBSITE_ID, buildMetadata } from '@/lib/seo';
 import { EXTENSION, absoluteUrl } from '@/lib/site';
 
 const PATH = '/alternatives/circleboom';
@@ -66,7 +66,7 @@ export default function CircleboomAlternativePage() {
     url,
     name: TITLE,
     isPartOf: { '@id': WEBSITE_ID },
-    about: { '@id': SOFTWARE_ID },
+    about: SOFTWARE_REF,
     inLanguage: 'en'
   };
   const howTo = {

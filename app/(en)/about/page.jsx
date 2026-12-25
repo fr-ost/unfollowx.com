@@ -6,7 +6,8 @@ import Icon from '@/components/Icon';
 import JsonLd from '@/components/JsonLd';
 import { DISAMBIGUATION, officialFacts } from '@/lib/official-facts';
 import SupportBox from '@/components/SupportBox';
-import { AUTHOR_ID, ORGANIZATION_ID, SOFTWARE_ID, WEBSITE_ID, buildMetadata } from '@/lib/seo';
+import { AUTHOR_ID, ORGANIZATION_ID, SOFTWARE_REF, WEBSITE_ID, buildMetadata } from '@/lib/seo';
+import { PUBLISHER_URL } from '@/lib/owner-inputs';
 import { DEVELOPER, EDGE_STORE_URL, EXTENSION, PRODUCT_DESCRIPTION, PUBLISHER, STORE_URL, absoluteUrl } from '@/lib/site';
 
 const PATH = '/about';
@@ -27,7 +28,7 @@ export default function AboutPage() {
     name: 'About UnfollowX Pro',
     isPartOf: { '@id': WEBSITE_ID },
     about: { '@id': ORGANIZATION_ID },
-    mainEntity: { '@id': SOFTWARE_ID },
+    mainEntity: SOFTWARE_REF,
     author: { '@id': AUTHOR_ID },
     inLanguage: 'en'
   };
@@ -62,7 +63,7 @@ export default function AboutPage() {
         <p>{DISAMBIGUATION} Check the <Link href="/changelog">changelog</Link> for every release.</p>
 
         <h2>The developer</h2>
-        <p>UnfollowX Pro is built and maintained by <a href={DEVELOPER.url} target="_blank" rel="noopener author">{DEVELOPER.name}</a> and published by {PUBLISHER}. The same person answers support messages, so bug reports and feature ideas reach the person who writes the code.</p>
+        <p>UnfollowX Pro is built and maintained by <a href={DEVELOPER.url} target="_blank" rel="noopener author">{DEVELOPER.name}</a> and published by <a href={PUBLISHER_URL} target="_blank" rel="noopener">{PUBLISHER}</a>. The same person answers support messages, so bug reports and feature ideas reach the person who writes the code.</p>
 
         <h2>What UnfollowX Pro is</h2>
         <ul>

@@ -17,7 +17,7 @@
 // link resolving with 200. Also robots.txt, 404 handling and redirects.
 
 import { spawn, spawnSync } from 'node:child_process';
-import { existsSync, readFileSync } from 'node:fs';
+import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import net from 'node:net';
 
 const PROD = 'https://www.unfollowx.com';
@@ -216,13 +216,25 @@ for (const url of urls) {
   }
 
   const schemaTypes = new Set();
+  // Every bare { "@id": … } reference must point to a node described on the page.
+  const defined = new Set();
+  const referenced = new Set();
+  const collectIds = (value) => {
+    if (Array.isArray(value)) value.forEach(collectIds);
+    else if (value && typeof value === 'object') {
+      if (value['@id']) (Object.keys(value).length > 1 ? defined : referenced).add(value['@id']);
+      Object.values(value).forEach(collectIds);
+    }
+  };
   for (const m of html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/gi)) {
     try {
       const data = JSON.parse(m[1]);
       const nodes = (Array.isArray(data) ? data : [data]).flatMap((d) => d['@graph'] || [d]);
+      collectIds(data);
       nodes.forEach((n) => { types(n).forEach((t) => schemaTypes.add(t)); validateNode(path, n, pageText); });
     } catch (e) { fail(path, `invalid JSON-LD: ${e.message}`); }
   }
+  for (const id of referenced) if (!defined.has(id)) fail(path, `JSON-LD reference ${id} is not described on the page`);
   // Google indexes a video on its watch page only (Search Console: "Video isn't
   // on a watch page"). So /video has the player and the VideoObject markup, and
   // every other page that shows the player has no markup but links to /video.

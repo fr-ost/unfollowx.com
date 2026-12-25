@@ -18,7 +18,7 @@ import { richText } from '@/components/RichText';
 import { articlePath, getArticle, getLocalArticles } from '@/lib/blog';
 import { faqPageSchema } from '@/lib/faq';
 import { LOCALES, getLocale } from '@/lib/i18n';
-import { SOFTWARE_ID, WEBSITE_ID, softwareSchema } from '@/lib/seo';
+import { SOFTWARE_REF, WEBSITE_ID, softwareSchema } from '@/lib/seo';
 import { EXTENSION, absoluteUrl } from '@/lib/site';
 import { fill, getFrame, intlTag, toolLocales, toolPath } from '@/lib/tool-pages';
 
@@ -123,7 +123,7 @@ function pageSchemas({ lang, page, t, faqId, extra = [] }) {
   const l = lang === 'en' ? null : getLocale(lang);
   const base = lang === 'en'
     ? [softwareSchema]
-    : [{ '@context': 'https://schema.org', '@type': 'WebPage', '@id': `${url}#webpage`, url, name: t.meta.title, inLanguage: l.hreflang, isPartOf: { '@id': WEBSITE_ID }, about: { '@id': SOFTWARE_ID } }];
+    : [{ '@context': 'https://schema.org', '@type': 'WebPage', '@id': `${url}#webpage`, url, name: t.meta.title, inLanguage: l.hreflang, isPartOf: { '@id': WEBSITE_ID }, about: SOFTWARE_REF }];
   const faq = faqPageSchema(t.faq.items, url);
   if (l) faq.inLanguage = l.hreflang;
   return [...base, ...extra, { ...faq, '@id': `${url}#${faqId}` }];
@@ -146,7 +146,7 @@ export function MassUnfollowView({ lang, page, t, common }) {
     estimatedCost: { '@type': 'MonetaryAmount', currency: 'USD', value: '0' },
     tool: t.steps.howToTools.map((name) => ({ '@type': 'HowToTool', name })),
     step: t.steps.items.map((s, i) => ({ '@type': 'HowToStep', position: i + 1, name: s.name, text: s.text, url: `${url}#step-${i + 1}` })),
-    about: { '@id': SOFTWARE_ID }
+    about: SOFTWARE_REF
   };
   const number = new Intl.NumberFormat(f.tag);
   const presetName = (name) => common.presetNames[name] || name;

@@ -7,7 +7,7 @@ import Icon from '@/components/Icon';
 import InstallLink from '@/components/InstallLink';
 import JsonLd from '@/components/JsonLd';
 import { closedToolPath, closedTools } from '@/lib/closed-tools';
-import { SOFTWARE_ID, WEBSITE_ID, buildMetadata } from '@/lib/seo';
+import { SOFTWARE_REF, WEBSITE_ID, buildMetadata } from '@/lib/seo';
 import { absoluteUrl } from '@/lib/site';
 import { isoDateTime } from '@/lib/dates';
 
@@ -56,7 +56,7 @@ export default function AlternativesPage() {
       url,
       name: 'Twitter (X) unfollow tool alternatives',
       isPartOf: { '@id': WEBSITE_ID },
-      about: { '@id': SOFTWARE_ID },
+      about: SOFTWARE_REF,
       dateModified: isoDateTime('2026-12-25'),
       inLanguage: 'en'
     },

@@ -8,7 +8,7 @@ import JsonLd from '@/components/JsonLd';
 import Screenshot from '@/components/Screenshot';
 import { articlePath, getLocalArticles } from '@/lib/blog';
 import { LANGUAGE_ALTERNATES, LOCALES, LOCALE_SLUGS, getLocale, headingCase } from '@/lib/i18n';
-import { SOFTWARE_ID, WEBSITE_ID, buildMetadata } from '@/lib/seo';
+import { SOFTWARE_REF, WEBSITE_ID, buildMetadata } from '@/lib/seo';
 import { getFrame, localeCard } from '@/lib/tool-pages';
 import { CONTACT_EMAIL, SITE_NAME, TELEGRAM_HANDLE, TELEGRAM_URL, absoluteUrl } from '@/lib/site';
 
@@ -57,7 +57,7 @@ export default async function LocalePage({ params }) {
     description: l.summary,
     inLanguage: l.hreflang,
     isPartOf: { '@id': WEBSITE_ID },
-    about: { '@id': SOFTWARE_ID }
+    about: SOFTWARE_REF
   };
 
   return (

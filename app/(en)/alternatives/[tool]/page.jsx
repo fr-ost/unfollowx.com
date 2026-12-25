@@ -11,7 +11,7 @@ import { richText } from '@/components/RichText';
 import { closedToolPath, closedToolSlugs, closedTools, getClosedTool } from '@/lib/closed-tools';
 import { isoDateTime } from '@/lib/dates';
 import { faqPageSchema } from '@/lib/faq';
-import { SOFTWARE_ID, WEBSITE_ID, buildMetadata } from '@/lib/seo';
+import { SOFTWARE_REF, WEBSITE_ID, buildMetadata } from '@/lib/seo';
 import { absoluteUrl } from '@/lib/site';
 
 // One page per unfollow tool that shut down (content: lib/closed-tools.js).
@@ -47,7 +47,7 @@ export default async function ClosedToolPage({ params }) {
     description: t.description,
     dateModified: isoDateTime(t.updated),
     isPartOf: { '@id': WEBSITE_ID },
-    about: { '@id': SOFTWARE_ID },
+    about: SOFTWARE_REF,
     inLanguage: 'en'
   };
 

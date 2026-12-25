@@ -4,6 +4,7 @@ import InstallLink from '@/components/InstallLink';
 import { ConsentSettingsButton } from '@/components/Analytics';
 import { CONTACT_EMAIL, EDGE_STORE_URL, PUBLISHER, STORE_URL, TELEGRAM_URL } from '@/lib/site';
 import { LOCALES } from '@/lib/i18n';
+import { PUBLISHER_URL } from '@/lib/owner-inputs';
 
 // Footer columns as [label key, href]. English labels are the defaults; the
 // localized pages pass translated labels (content/tool-pages/<locale>/_frame.json)
@@ -92,7 +93,7 @@ export default function SiteFooter({ locale = null, labels = null, localTools = 
         {otherLanguages.map((l) => <Link key={l.slug} href={`/${l.slug}`} hrefLang={l.hreflang} lang={l.hreflang} data-nav="footer" data-nav-item={l.name}>{l.name}</Link>)}
       </nav>
       <div className="container footer-bottom">
-        <span>© {year} UnfollowX Pro · {F.productOf || 'A product of'} {PUBLISHER}</span>
+        <span>© {year} UnfollowX Pro {F.productOf ? `· ${F.productOf}` : 'by'} <a href={PUBLISHER_URL} target="_blank" rel="noopener">{PUBLISHER}</a></span>
         <span className="footer-promise"><Icon name="infinity" /> {F.promise || 'Free forever. No subscription. No premium paywall.'}</span>
         <span>{F.independent || 'UnfollowX Pro is independent and not affiliated with X Corp. X and Twitter are trademarks of their owners.'}</span>
         {locale && F.englishPages ? <span>{F.englishPages}</span> : null}
