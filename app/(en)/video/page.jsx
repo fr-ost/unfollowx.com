@@ -50,7 +50,7 @@ export default function VideoPage() {
 
         <div className="container-watch">
           <VideoFacade id={YOUTUBE_VIDEO.id} title={VIDEO_TITLE} location="video_page" priority />
-          <p className="video-note">This video was made in November 2026. It mentions seven languages, and UnfollowX Pro now has {EXTENSION.languages.length}. Some screens look a little different today, and newer features are listed in the <Link href="/changelog">changelog</Link> (current version: {STORE_STATS.version}). You can also <a href={videoUrls().watch} target="_blank" rel="noopener">watch it on YouTube</a>.</p>
+          <p className="video-note">This video was made in November 2026. UnfollowX Pro has {EXTENSION.languages.length} interface languages now, more than the video says. Some screens look a little different today, and newer features are listed in the <Link href="/changelog">changelog</Link> (current version: {STORE_STATS.version}). You can also <a href={videoUrls().watch} target="_blank" rel="noopener">watch it on YouTube</a>.</p>
         </div>
 
         <section className="container-narrow lp-section prose" aria-labelledby="transcript">

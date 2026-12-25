@@ -16,6 +16,7 @@ import { features } from '@/lib/features';
 import { homeFaqs } from '@/lib/faq';
 import { getArticle } from '@/lib/blog';
 import { buildMetadata, softwareSchema } from '@/lib/seo';
+import { EXTENSION } from '@/lib/site';
 import StoreRating from '@/components/StoreRating';
 import { LANGUAGE_ALTERNATES } from '@/lib/i18n';
 
@@ -166,7 +167,7 @@ export default function HomePage() {
           <span><Icon name="globe" />Works on x.com &amp; twitter.com</span>
           <span><Icon name="refresh" />New and classic X layouts</span>
           <span><Icon name="monitor" />Chrome 116+ or Edge on a computer</span>
-          <span><Icon name="book" />7 interface languages</span>
+          <span><Icon name="book" />{EXTENSION.languages.length} interface languages</span>
           <span><Icon name="moon" />Light &amp; dark themes</span>
         </div>
       </div>

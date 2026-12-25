@@ -70,7 +70,7 @@ export default function AboutPage() {
           <li><strong>A Chrome extension</strong> for x.com and twitter.com (Chrome {EXTENSION.minChrome}+ or Microsoft Edge, on a computer), currently version {EXTENSION.version}, available on the <a href={STORE_URL} target="_blank" rel="noopener" data-install="" data-location="about">Chrome Web Store</a> and <a href={EDGE_STORE_URL} target="_blank" rel="noopener" data-install="" data-location="about">Microsoft Edge Add-ons</a>.</li>
           <li><strong>Free forever:</strong> no subscription, no premium tier and no paywalled features. An optional donation page inside the extension supports development.</li>
           <li><strong>Private by design:</strong> it works in your existing X session, never asks for your password, and keeps your lists in Chrome storage on your computer. See the <Link href="/privacy">privacy policy</Link>.</li>
-          <li><strong>Seven languages:</strong> {EXTENSION.languages.join(', ')}.</li>
+          <li><strong>{EXTENSION.languages.length} languages:</strong> {EXTENSION.languages.join(', ')}.</li>
         </ul>
 
         <h2>What it helps you do</h2>

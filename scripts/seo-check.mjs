@@ -291,6 +291,19 @@ for (const url of urls) {
   if (!urls.map(norm).includes(norm(english))) fail(p, `no English guide at /blog/${slug}`);
   else if (norm(hreflangs.get(url)?.en) !== norm(english)) fail(p, `hreflang en should be ${english}`);
 }
+// Language count: print EXTENSION.languages.length, never a typed number, so a
+// release with a new language can't leave an old count behind. The changelog and
+// the video (what was true at the time, what the video says) are exempt.
+const NUMBER = '(?:\\d+|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve)';
+const COUNT = new RegExp(`(?<![\\w$.{])${NUMBER}\\s+(?:interface\\s+)?(?:languages|idiomas|bahasa|dil(?:de|i)?|langues|sprachen|भाषा\\S*|لغات|言語)(?![\\w-])`, 'iu');
+const COUNT_EXEMPT = new Set(['content/changelog.json', 'lib/video.js', 'lib/video-transcript.js']);
+const walk = (dir) => readdirSync(dir, { withFileTypes: true }).flatMap((e) => (e.isDirectory() ? walk(`${dir}/${e.name}`) : [`${dir}/${e.name}`]));
+for (const file of ['app', 'components', 'content', 'lib'].flatMap(walk).filter((f) => /\.(jsx?|json|md)$/.test(f) && !COUNT_EXEMPT.has(f))) {
+  for (const line of readFileSync(file, 'utf8').split('\n').filter((l) => !/^\s*(\/\/|\*)/.test(l))) {
+    const m = line.match(COUNT);
+    if (m) fail(file, `hard-coded language count "${m[0]}": use EXTENSION.languages.length`);
+  }
+}
 // Sitemap alternates must match each page's own hreflang map.
 for (const block of sitemap.body.split('<url>').slice(1)) {
   const loc = block.match(/<loc>([^<]+)<\/loc>/)?.[1];
