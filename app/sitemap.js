@@ -30,7 +30,7 @@ const pages = [
   { path: '/blog', priority: 0.7, changeFrequency: 'weekly', updated: day(getArticles()[0].updatedAt) },
   { path: '/faq', priority: 0.7, changeFrequency: 'monthly', updated: day('2026-12-25') },
   { path: '/alternatives', priority: 0.6, changeFrequency: 'monthly', updated: day('2026-12-02') },
-  { path: '/alternatives/circleboom', priority: 0.6, changeFrequency: 'monthly', updated: day('2026-11-22'), images: [shot('unfollowx-pro-dashboard-following-review-v7-4'), shot('unfollowx-pro-settings-speed-presets-v7-4')] },
+  { path: '/alternatives/circleboom', priority: 0.6, changeFrequency: 'monthly', updated: day('2026-12-25'), images: [shot('unfollowx-pro-dashboard-following-review-v7-4'), shot('unfollowx-pro-settings-speed-presets-v7-4')] },
   { path: '/about', priority: 0.4, changeFrequency: 'yearly', updated: day('2026-12-25') },
   { path: '/changelog', priority: 0.5, changeFrequency: 'weekly', updated: day(latestRelease.date) },
   { path: '/privacy', priority: 0.4, changeFrequency: 'yearly', updated: day('2026-12-25') }

@@ -24,8 +24,8 @@ const items = [
     href: '/alternatives/circleboom',
     icon: 'layers',
     tone: '',
-    title: 'Circleboom alternative',
-    text: 'Circleboom is a web app with posting, scheduling and analytics on free and paid plans. See how UnfollowX Pro compares for unfollowing.'
+    title: 'Circleboom alternatives',
+    text: 'Four browser extensions for unfollowing, side by side, and when Circleboom’s web app is the better choice.'
   },
   {
     href: '/blog/best-free-x-unfollow-tools-what-to-look-for',
