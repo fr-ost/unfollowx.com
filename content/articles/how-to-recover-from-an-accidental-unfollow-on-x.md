@@ -1,64 +1,75 @@
-It happens to everyone: a mis-tap on the **Following** button, or a bulk cleanup that caught someone you meant to keep. The fix is usually simple — follow the account again — but how you find them, and what happens next, depends on how the unfollow happened.
+**Quick answer:** if you followed someone by accident, open their profile, press **Following**, then **Unfollow**. If you unfollowed someone by accident, open their profile and press **Follow**. X doesn’t tell anyone about an unfollow, but a new follow can show up in the other person’s notifications.
 
-If the mistake happened during a bulk cleanup, the History page in a [mass unfollow tool](/mass-unfollow-twitter) is the fastest way back; if you unfollowed by hand, see [how to unfollow and re-follow on Twitter (X)](/blog/how-to-unfollow-on-twitter) and the steps below. [UnfollowX Pro](/) keeps that history for free, with no paid plan. It runs in Chrome or Edge on a computer, not on a phone.
+Did it happen during a big cleanup? [UnfollowX Pro](/) keeps a history of every account it unfollowed, so you can follow them again from one list. It is free, with no paid plan, and runs in Chrome or Edge on a computer, not on a phone.
 
-## If you unfollowed someone by hand
+## If you followed someone by accident
 
-1. Go to their profile. If you don’t remember the handle, search their name or find one of their recent posts.
+1. Open their profile.
+2. Press **Following**. On a computer the button changes to **Unfollow** when you point at it.
+3. Confirm with **Unfollow** if X asks.
+
+**What they may have seen.** X’s Help Center says the [Notifications tab](https://help.x.com/en/managing-your-account/understanding-the-notifications-timeline) lists new followers, so your follow may have appeared there. [X doesn’t send a notification when you unfollow](https://help.x.com/en/using-x/how-to-unfollow-on-x). We found nothing from X that says whether the first notification disappears after you unfollow, so assume they may have seen it.
+
+An accidental follow is easy to explain. If it matters to you, send a short message.
+
+## If you unfollowed someone by accident
+
+1. Open their profile. If you don’t remember the handle, see [how to find it](#if-you-forgot-their-username) below.
 2. Press **Follow**.
-3. If the account is private, X sends a new follow request that they’ll need to approve.
+3. If the account is private, X sends a new follow request that they need to approve.
 
-That’s it. If you can’t remember who it was, X won’t help you here — it doesn’t keep a list of accounts you unfollowed.
+Following again brings back the follow and nothing else. Check any Lists or post notifications you had set up for that account. If they have blocked you since, you can’t follow them.
+
+They get no message about the unfollow. The new follow may appear in their Notifications tab, like any other follow.
+
+## If you forgot their username
+
+X keeps no list of accounts you unfollowed. These places in your own account may still show the person:
+
+- **Your replies.** Open your profile and look through the Replies tab for conversations with them.
+- **Your messages.** If you ever wrote to each other, the chat is still in your inbox.
+- **Your likes.** Your profile has a Likes tab with posts you liked, and each one links to its author.
+- **Your bookmarks.** Saved posts keep the author’s name and handle.
+- **Search.** Try their display name, their job or a topic they often posted about.
+
+If a tool did the unfollowing, look in its history first. If you once made [a CSV of your following list](/blog/how-to-export-your-x-following-list-to-csv), compare it with who you follow today.
 
 ## If a tool unfollowed them during a cleanup
 
-A good tool keeps a history so mistakes are easy to reverse. In [UnfollowX Pro](/features):
+In UnfollowX Pro:
 
 1. Open the dashboard and go to **History**.
 2. On the **Unfollowed** tab, search for the name or handle. Each entry shows when it happened.
-3. Select the account — or several — and press **Follow again**.
+3. Select one account, or several, and press **Follow again**.
 
-Follow-again actions use the same pacing, breaks and daily limit as unfollows, so re-following many people after a big mistake happens gradually rather than all at once. If X asks the extension to slow down or asks you to verify your account, it waits.
+Follow again uses the same pacing, breaks and daily limit as unfollowing, so a big mistake is repaired gradually. If X asks the extension to slow down, it waits.
 
-> [!TIP] Stopped a run because you spotted a mistake? Press **Stop** (or **Alt + Shift + S**) first, fix your whitelist, then re-follow from History. Nothing else is unfollowed while the run is stopped.
+> [!TIP] Spotted the mistake while a run is still going? Press **Stop** (or **Alt + Shift + S**) first and add the person to your whitelist. Then follow them again from History.
 
-## What the other person sees
-
-X doesn’t send notifications for unfollows, so many people never notice a brief accidental unfollow. When you follow again, the usual new-follower notification applies, depending on their notification settings. If you’re worried about how it looks, a short message usually settles it.
-
-## What re-following does and doesn’t restore
-
-Following again restores the follow relationship. It doesn’t undo anything else:
-
-- **Private accounts** need to approve a new request.
-- **Lists, mutes and notifications** you set for that account may need checking.
-- **If they’ve blocked you** or changed their privacy settings in the meantime, X may not allow the follow.
-
-## Prevent it next time
-
-The best accidental-unfollow fix is the one you never need:
+## How to stop it happening again
 
 - **Whitelist people before any bulk run.** Whitelisted accounts are never unfollowed, in any mode. See [how to whitelist accounts before unfollowing](/blog/how-to-whitelist-accounts-before-unfollowing-on-x).
-- **Use Keep rules** for groups — verified accounts, private accounts, keyword matches, or a grace period for accounts you followed recently.
-- **Check the Kept tab** before starting, so you know who is protected.
-- **Start small.** Unfollow one batch, review History, then continue.
+- **Use Keep rules** for groups, such as verified accounts, private accounts, keyword matches or people you followed recently.
+- **Check the Kept tab** before you start, so you know who is protected.
+- **Start small.** Unfollow one batch with the [mass unfollow tool](/mass-unfollow-twitter), look at History, then continue.
+- **On a phone, scroll with care.** The Follow button sits next to names in lists and suggestions, where a stray tap is easy.
 
 [[cta]]
 
 ## Frequently asked questions
 
-### Can I see a list of everyone I’ve unfollowed on X?
+### Can I see everyone I have unfollowed on X?
 
-Not in X itself. UnfollowX Pro’s History lists every account the extension unfollowed or followed, with timestamps and CSV export. Unfollows you did by hand outside the extension aren’t included.
+Not in X itself. UnfollowX Pro’s History lists every account the extension unfollowed or followed, with dates and CSV export. It can’t include accounts you unfollowed by hand.
 
-### Is there a time limit for re-following?
+### Is there a time limit for following someone again?
 
-No. You can follow again whenever you like, subject to X’s normal follow limits and the account’s privacy settings.
+We know of none. You can follow again when you like, within X’s follow limits and the account’s privacy settings.
 
-### Will re-following lots of people cause problems?
+### Can following lots of people again cause problems?
 
-Re-following counts as following, and X applies [follow limits](https://help.x.com/en/using-x/x-follow-limit) — including a technical limit of 400 follows per day. Re-follow at a measured pace.
+It can if you rush. Every follow counts toward X’s [technical limit of 400 follows per day](https://help.x.com/en/using-x/x-follow-limit), so spread a large repair over several days.
 
 ## The bottom line
 
-An accidental unfollow is almost always recoverable: find the account, follow again, and check privacy settings if it was a private account. If a tool did the unfollowing, use its history to find everyone at once — and whitelist the important people before your next cleanup.
+Both mistakes take a few seconds to undo from the person’s profile. The hard part is remembering who it was, so use a tool with a history for big cleanups and [learn the normal way to unfollow](/blog/how-to-unfollow-on-twitter) for the small ones.
