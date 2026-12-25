@@ -1,4 +1,4 @@
-**Quick answer:** the best X (Twitter) unfollow tool depends on the job. To clean up who you follow for free, a Chrome extension that lets you review first and paces itself covers most needs; UnfollowX Pro (ours) is one. Web apps such as Circleboom add posting and analytics with paid plans. Scripts and unfollowing by hand are free but risky or slow.
+**Quick answer:** the best X (Twitter) unfollow tool depends on the job. To clean up who you follow for free, a Chrome extension that lets you review first and paces itself covers most needs. UnfollowX Pro (ours) is the one with no paid plan and no cap of its own. Three other extensions are free for a few accounts a day or week. Web apps such as Circleboom add posting and analytics on paid plans.
 
 > [!NOTE] We make [UnfollowX Pro](/), so we’re not neutral. We only list facts we could check on each tool’s own pages, we don’t quote prices (they change often), and we say where another option is the better choice.
 
@@ -6,48 +6,53 @@
 
 For each tool we looked at the same things: what kind of tool it is, what the free plan includes, how it connects to your X account, whether it has a whitelist, how it paces unfollows and when it was last updated.
 
-- **UnfollowX Pro** facts come from its own source code, settings and Chrome Web Store listing (version 7.4.2, December 2026).
-- **Circleboom** facts come from its help center, checked in November 2026.
+- **UnfollowX Pro** facts come from its own source code, settings and store listing (version 7.4.2, December 2026).
+- **The other three extensions**: we read the free plan, paid plan, protect list, pacing and last update on each one’s Chrome Web Store listing in December 2026. We have not tested them.
+- **Circleboom** facts come from its help center, checked in December 2026.
 - **Console scripts** and **unfollowing by hand** are described in general, because there is no single product to check.
-- Tools whose details we couldn’t confirm on their own pages are left out until they can be checked. Their absence is not a judgment about them.
+- Tools whose details we couldn’t confirm on their own pages are left out. That is not a judgment about them.
 
-<!-- TODO(owner): other tools considered but not listed, because their own pages could
-     not be opened from this build environment on 2026-12-02: the Chrome extensions
-     "X (Twitter) Mass Unfollow" (eilkgadngbcjchnpmndgafhaihmohfho), "Mass Unfollow for X"
-     (lbneajgnfmdlikdjogldpfjnmmmddlnk) and PlugMonkey's "X Unfollow Pro"
-     (ghpldehdhfmcolcnfekolkbhjdmdflcl); the web apps Fedica, Audiense and SocialDog
-     (Tweetbinder looked like an analytics tool, not an unfollow tool); and the iOS app
-     "unfollow for X aka Twitter". Add each one only after checking its type, free plan,
-     connection method, whitelist, pacing and last update on its own page or listing.
-     Circleboom: re-check help.circleboom.com before each update. -->
+## Browser extensions, side by side
 
-<!-- TODO(owner): add a "Tools that no longer work" table linking alternatives pages once
-     the shutdowns of Tweepi, ManageFlitter, Crowdfire and Unfollower Stats are confirmed
-     from their own announcements (see SEO/2026-12-seo-geo-implementation.md). -->
+Extensions run in the X page you already have open, so they need a computer. UnfollowX Pro is ours.
 
-## Chrome extensions
+[[extensions]]
 
 ### UnfollowX Pro (ours)
 
 - **Free plan:** everything. There is no paid tier, trial or subscription.
-- **How it connects:** it runs in the X session you are already signed in to in Chrome and never asks for your password.
+- **How it connects:** it runs in the X session already open in Chrome or Edge and never asks for your password.
 - **Whitelist:** yes, respected in every mode, plus Keep rules for whole groups. You can import a whitelist from a CSV or text file.
 - **Pacing:** Safe, Balanced and Fast presets, or your own numbers. The Balanced default waits 8 to 20 seconds between actions, takes a 6-minute break every 50 actions and stops at 400 actions per rolling 24 hours.
 - **Last update:** version 7.4.2, December 4, 2026 (see the [changelog](/changelog)).
-- **Limits:** desktop Chrome only, and X’s own limits still apply.
+- **Limits:** it needs a computer, and X’s own limits still apply.
+- **Fits you if** you want to review a long list and don’t want to pay for any part of it.
+
+### Twitter Unfollower
+
+It unfollows 6 accounts a day for free and up to 80 a day on its paid plan. By default it takes a 10-minute break after every 6. **Fits you if** you only want to remove a few accounts a day and like a very slow pace.
+
+### Unfollow Pro for X (Twitter), by PlugMonkey
+
+The free plan covers 10 accounts a week. The paid plan has no weekly limit and adds CSV export. You choose one of three speeds, and it takes breaks by itself. **Fits you if** ten a week is enough, or if you are happy to pay for more.
+
+### Mass Unfollow for X
+
+It unfollows 10 accounts a day for free, and has a paid plan with no limit. **Fits you if** you have a small list to clean up. Its last update was in March 2026, so check that it still works on today’s X before you rely on it.
 
 ## Web apps
 
 ### Circleboom
 
-- **Type:** a web-based social media management tool for X and other networks.
-- **Free plan:** a free plan with limits, and paid plans for more. Check its pricing page for current prices.
-- **How it connects:** you connect your X account to its web app. Check the permissions it asks for.
-- **Whitelist:** not included in the free plan, according to its help center.
-- **Pacing:** unfollows are limited to 50 per 15 minutes and 800 per 24 hours, according to its help center (checked November 2026).
-- **Also does:** post scheduling and analytics.
+- **Type:** a web app for managing an X account, with a separate posting tool for other networks.
+- **Free plan:** a free tier that previews the features for one X profile. There are five paid plans, and its pricing page has current prices.
+- **How it connects:** you create a Circleboom account and authorize it on X’s own sign-in screen.
+- **Protect list:** yes. Whitelisted accounts are left out of every bulk action.
+- **Pacing:** up to 50 unfollows per 15 minutes and 800 per 24 hours. The rest continue the next day.
+- **On a phone:** it has an iPhone app, and its web app also works on Android phones.
+- **Fits you if** you also want scheduling and analytics, or you need to work from a phone.
 
-We compare it in more detail on our [Circleboom alternative](/alternatives/circleboom) page, and every other option on [UnfollowX Pro alternatives](/alternatives).
+All of this comes from [Circleboom’s help center](https://help.circleboom.com/twitter). We compare it in more detail on our page about [Circleboom alternatives](/alternatives/circleboom), and every other option is on [UnfollowX Pro alternatives](/alternatives).
 
 ## Console scripts
 
@@ -57,19 +62,19 @@ Free snippets of code that you paste into your browser’s developer console on 
 
 Free, and it works in X’s mobile apps too, but only one account at a time. It is perfectly fine for a few dozen accounts. See [how to unfollow someone on Twitter (X)](/blog/how-to-unfollow-on-twitter).
 
-## Side-by-side comparison
+## Extension, web app, script or by hand?
 
 | | UnfollowX Pro | Circleboom | Console scripts | By hand on X |
 | --- | --- | --- | --- | --- |
-| Type | Chrome extension (desktop) | Web app | Code pasted into the console | X’s own website or app |
-| Free plan | Everything, no paid tier | Free plan with limits; paid plans | Free | Free |
-| How it connects | Your signed-in X session in Chrome, no password | Connects your X account to its web app | Runs in your signed-in X tab | Not needed |
-| Review before unfollowing | Yes: tabs, filters, search, selection | See its current feature list | Usually no | Yes, one profile at a time |
-| Whitelist | Yes, in every mode, plus Keep rules | Not in the free plan, per its help center | No | Not needed |
-| Pacing | Random delays, breaks, daily limit (400 by default) | Up to 800 unfollows per 24 hours (50 per 15 minutes), per its help center (checked Nov 2026) | Whatever the script does | Your own clicking speed |
-| Where your lists live | Chrome storage on your computer | Processed by Circleboom’s service | No record is kept | Not applicable |
-| Undo | History with Follow again | Check its current features | No | Remember who you unfollowed |
-| Last update | December 4, 2026 (version 7.4.2) | Not checked | Varies | Not applicable |
+| Type | Browser extension (computer) | Web app | Code pasted into the console | X’s own website or app |
+| Free plan | Everything, no paid tier | A preview of its features; paid plans | Free | Free |
+| How it connects | Your signed-in X session, no password | X’s own sign-in screen | Runs in your signed-in X tab | Not needed |
+| Review before unfollowing | Yes: tabs, filters, search, selection | Yes: lists with checkboxes | Usually no | Yes, one profile at a time |
+| Whitelist | Yes, in every mode, plus Keep rules | Yes, in every bulk action | No | Not needed |
+| Pacing | Random delays, breaks, daily limit (400 by default) | Up to 50 unfollows per 15 minutes and 800 per 24 hours | Whatever the script does | Your own clicking speed |
+| Where your lists live | Chrome storage on your computer | Collected by Circleboom’s service | No record is kept | Not applicable |
+| Undo | History with Follow again | Not confirmed | No | Remember who you unfollowed |
+| Last update | December 4, 2026 (version 7.4.2) | Not listed | Varies | Not applicable |
 | Also does | Following management only | Posting, scheduling and analytics | Nothing else | Everything X does |
 
 ## Tools that no longer work
@@ -81,8 +86,9 @@ Older lists still recommend tools that have closed. Skip these three:
 ## Which tool should you choose?
 
 - **You want to clean up who you follow, for free:** a focused extension such as [UnfollowX Pro’s mass unfollow tool](/mass-unfollow-twitter) covers non-followers, inactive accounts and full resets, with no account or subscription.
-- **You also want scheduling and analytics, or you manage several networks:** an all-in-one web app such as Circleboom may suit you better, with paid plans for the full feature set.
-- **You only need to remove a few accounts, or you are on your phone:** unfollow by hand in X’s app.
+- **You also want scheduling and analytics, or you manage several networks:** a web app such as Circleboom suits you better, with a paid plan.
+- **You only need to remove a few accounts, or you only have your phone:** [unfollow by hand in X’s app](/blog/how-to-unfollow-on-twitter).
+- **You want a paid extension with a trial-sized free plan:** the other three in the table all work that way.
 - **You can read code and want a one-off reset:** a script can work, with the precautions in our [script vs extension guide](/blog/twitter-mass-unfollow-script-vs-extension).
 
 Whatever you pick, X’s own limits apply: see [the Twitter (X) unfollow limit per day](/blog/x-twitter-unfollow-limit-per-day).
