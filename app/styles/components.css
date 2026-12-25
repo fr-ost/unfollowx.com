@@ -391,6 +391,9 @@
 /* ---------- Tables ---------- */
 .table-wrap { overflow-x: auto; border: 1px solid var(--border); border-radius: var(--radius-lg); background: var(--surface); box-shadow: var(--shadow-sm); }
 .table-wrap table { width: 100%; border-collapse: collapse; font-size: .9375rem; min-width: 560px; }
+/* Two columns fit a phone; only wider tables need to scroll sideways. */
+.table-wrap table:not(:has(tr > :nth-child(3))) { min-width: 0; }
+.table-wrap a { color: var(--accent-text); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
 .table-wrap th, .table-wrap td { padding: 14px 18px; text-align: left; border-bottom: 1px solid var(--border); vertical-align: top; }
 .table-wrap thead th { font-size: var(--text-xs); text-transform: uppercase; letter-spacing: .07em; color: var(--text-3); font-weight: 650; background: var(--surface-2); }
 .table-wrap tbody tr:last-child > * { border-bottom: 0; }
