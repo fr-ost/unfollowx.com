@@ -1,10 +1,12 @@
 import Link from 'next/link';
 import '@/app/styles/pages.css';
 import Breadcrumbs from '@/components/Breadcrumbs';
+import ClosedToolsTable from '@/components/ClosedToolsTable';
 import CtaBand from '@/components/CtaBand';
 import Icon from '@/components/Icon';
 import InstallLink from '@/components/InstallLink';
 import JsonLd from '@/components/JsonLd';
+import { closedToolPath, closedTools } from '@/lib/closed-tools';
 import { SOFTWARE_ID, WEBSITE_ID, buildMetadata } from '@/lib/seo';
 import { absoluteUrl } from '@/lib/site';
 import { isoDateTime } from '@/lib/dates';
@@ -17,8 +19,8 @@ export const metadata = buildMetadata({
   path: PATH
 });
 
-// Alternatives pages and comparison guides. Add a card here (and to
-// OG_SEGMENTS, the sitemap and llms.txt) for each new alternatives page.
+// Alternatives pages and comparison guides. Pages for tools that shut down come
+// from lib/closed-tools.js and add themselves here, to the sitemap and llms.txt.
 const items = [
   {
     href: '/alternatives/circleboom',
@@ -27,6 +29,7 @@ const items = [
     title: 'Circleboom alternatives',
     text: 'Four browser extensions for unfollowing, side by side, and when Circleboom’s web app is the better choice.'
   },
+  ...closedTools.map((t) => ({ href: closedToolPath(t.slug), icon: t.icon, tone: 'red', title: `${t.name} alternative`, text: t.card })),
   {
     href: '/blog/best-free-x-unfollow-tools-what-to-look-for',
     icon: 'compass',
@@ -54,7 +57,7 @@ export default function AlternativesPage() {
       name: 'Twitter (X) unfollow tool alternatives',
       isPartOf: { '@id': WEBSITE_ID },
       about: { '@id': SOFTWARE_ID },
-      dateModified: isoDateTime('2026-12-02'),
+      dateModified: isoDateTime('2026-12-25'),
       inLanguage: 'en'
     },
     {
@@ -74,9 +77,9 @@ export default function AlternativesPage() {
           <Breadcrumbs items={[{ name: 'Alternatives', path: PATH }]} />
           <div className="eyebrow" style={{ marginTop: 28 }}>Alternatives</div>
           <h1>Twitter (X) unfollow tool <span className="gradient-text">alternatives</span></h1>
-          <p className="lead">If the unfollow tool you used has shut down, lost features or moved them behind a paid plan, UnfollowX Pro is a free alternative for the core jobs. It finds who doesn’t follow you back, shows who unfollowed you and bulk unfollows the accounts you choose at a safe pace, with no password or subscription.</p>
+          <p className="lead">If the unfollow tool you used has shut down, lost features or moved them behind a paid plan, UnfollowX Pro is a free alternative for the core jobs. It finds who doesn’t follow you back, shows who unfollowed you and bulk unfollows the accounts you choose at a safe pace, with no password or subscription. It runs in Chrome or Edge on a computer, not on a phone.</p>
           <div className="cta-row"><InstallLink location="alternatives_hero" size="lg" /></div>
-          <p className="page-updated">Updated <time dateTime="2026-12-02">December 2, 2026</time></p>
+          <p className="page-updated">Updated <time dateTime="2026-12-25">December 25, 2026</time></p>
         </div>
       </section>
 
@@ -84,7 +87,7 @@ export default function AlternativesPage() {
         <div className="section-head" data-reveal="">
           <div className="eyebrow">Compare</div>
           <h2 id="alt-list">Alternatives and comparisons</h2>
-          <p>Factual pages for one job: managing who you follow on X. We make UnfollowX Pro, so we only state facts we could check on each tool’s own pages, with the date we checked them.</p>
+          <p>Factual pages for one job: managing who you follow on X. We make UnfollowX Pro, so we only state facts we could check on a tool’s own pages or in a source we name.</p>
         </div>
         <div className="lp-cards" data-stagger="70">
           {items.map((item) => (
@@ -97,9 +100,13 @@ export default function AlternativesPage() {
         </div>
       </section>
 
-      <section className="container-narrow lp-section prose" aria-labelledby="alt-why">
+      <section className="container-narrow lp-section prose" aria-labelledby="alt-closed">
+        <h2 id="alt-closed">Which unfollow tools no longer work?</h2>
+        <p>Three well-known ones have closed. Each page explains what happened, with the source, and what does each of its jobs today.</p>
+        <ClosedToolsTable />
+
         <h2 id="alt-why">Why do unfollow tools stop working or change?</h2>
-        <p>Most web-based unfollow tools connect to X through its developer API. That means their features depend on what X’s API allows and what it costs. When X changes those terms, a web app can lose features, move them to a paid plan or close.</p>
+        <p>Most web-based unfollow tools connect to X through its developer API. Their features depend on what that API allows and what it costs. When X changed those terms, ManageFlitter lost most of its features and Tweepi closed.</p>
         <p>UnfollowX Pro works differently. It runs inside the X session you are already signed in to in Chrome, talking to X the same way X’s own website does, so it doesn’t need a developer plan. It still has to keep up when X changes its website, which is what its regular updates are for. Every release is listed in the <Link href="/changelog">changelog</Link>.</p>
 
         <h2 id="alt-choose">What should you look for in a replacement?</h2>

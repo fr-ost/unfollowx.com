@@ -1,5 +1,6 @@
 import { getArticles } from '@/lib/blog';
 import { latestRelease } from '@/lib/changelog';
+import { closedToolPath, closedTools } from '@/lib/closed-tools';
 import { LANGUAGE_ALTERNATES, LOCALES } from '@/lib/i18n';
 import { SITE_URL } from '@/lib/site';
 import { TOOL_PAGES, toolAlternates, toolLocales } from '@/lib/tool-pages';
@@ -29,8 +30,9 @@ const pages = [
   { path: '/guides', priority: 0.7, changeFrequency: 'monthly', updated: day('2026-12-02') },
   { path: '/blog', priority: 0.7, changeFrequency: 'weekly', updated: day(getArticles()[0].updatedAt) },
   { path: '/faq', priority: 0.7, changeFrequency: 'monthly', updated: day('2026-12-25') },
-  { path: '/alternatives', priority: 0.6, changeFrequency: 'monthly', updated: day('2026-12-02') },
+  { path: '/alternatives', priority: 0.6, changeFrequency: 'monthly', updated: day('2026-12-25') },
   { path: '/alternatives/circleboom', priority: 0.6, changeFrequency: 'monthly', updated: day('2026-12-25'), images: [shot('unfollowx-pro-dashboard-following-review-v7-4'), shot('unfollowx-pro-settings-speed-presets-v7-4')] },
+  ...closedTools.map((t) => ({ path: closedToolPath(t.slug), priority: 0.6, changeFrequency: 'yearly', updated: day(t.updated) })),
   { path: '/about', priority: 0.4, changeFrequency: 'yearly', updated: day('2026-12-25') },
   { path: '/changelog', priority: 0.5, changeFrequency: 'weekly', updated: day(latestRelease.date) },
   { path: '/privacy', priority: 0.4, changeFrequency: 'yearly', updated: day('2026-12-25') }

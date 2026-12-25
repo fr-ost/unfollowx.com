@@ -1,5 +1,6 @@
 import { getArticles } from '@/lib/blog';
 import { latestRelease } from '@/lib/changelog';
+import { closedToolPath, closedTools } from '@/lib/closed-tools';
 import { features } from '@/lib/features';
 import { LOCALES } from '@/lib/i18n';
 import { TOOL_PAGES, hasToolPages } from '@/lib/tool-pages';
@@ -36,6 +37,7 @@ ${officialFacts().map((f) => `- ${f.label}: ${f.value}${f.href && f.href !== f.v
 - [See who unfollowed you on Twitter (X)](${SITE_URL}/x-follower-tracker): follower tracker
 - [Unfollow tool alternatives](${SITE_URL}/alternatives): alternatives hub and comparisons
 - [Circleboom alternatives](${SITE_URL}/alternatives/circleboom): four extensions compared for unfollowing, and when Circleboom fits better
+${closedTools.map((t) => `- [${t.name} alternative](${SITE_URL}${closedToolPath(t.slug)}): ${t.card}`).join('\n')}
 - [Features](${SITE_URL}/features): every feature, each linked to a guide
 - [About](${SITE_URL}/about): who makes UnfollowX Pro, official facts
 - [Changelog](${SITE_URL}/changelog): every release, newest first (latest: ${latestRelease.version}, ${latestRelease.date})

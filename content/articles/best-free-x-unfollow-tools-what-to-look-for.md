@@ -72,6 +72,12 @@ Free, and it works in X’s mobile apps too, but only one account at a time. It 
 | Last update | December 4, 2026 (version 7.4.2) | Not checked | Varies | Not applicable |
 | Also does | Following management only | Posting, scheduling and analytics | Nothing else | Everything X does |
 
+## Tools that no longer work
+
+Older lists still recommend tools that have closed. Skip these three:
+
+[[closed-tools]]
+
 ## Which tool should you choose?
 
 - **You want to clean up who you follow, for free:** a focused extension such as [UnfollowX Pro’s mass unfollow tool](/mass-unfollow-twitter) covers non-followers, inactive accounts and full resets, with no account or subscription.
