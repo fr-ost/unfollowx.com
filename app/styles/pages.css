@@ -163,6 +163,7 @@
 .doc-layout .prose h2 { font-size: var(--text-xl); }
 .summary-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin-block: 1.6em; }
 .summary-grid div { padding: 16px; border-radius: var(--radius-md); background: var(--surface); border: 1px solid var(--border); font-size: .9rem; line-height: 1.55; }
+.summary-grid div:last-child:nth-child(odd) { grid-column: 1 / -1; }
 .summary-grid b { display: flex; align-items: center; gap: 8px; color: var(--text); margin-bottom: 4px; }
 .summary-grid svg { width: 17px; height: 17px; color: var(--success); }
 @media (max-width: 1024px) { .doc-layout { grid-template-columns: minmax(0, 760px); } .doc-layout .toc { display: none; } }

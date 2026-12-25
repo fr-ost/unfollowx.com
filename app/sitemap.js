@@ -36,7 +36,7 @@ const pages = [
   ...closedTools.map((t) => ({ path: closedToolPath(t.slug), priority: 0.6, changeFrequency: 'yearly', updated: day(t.updated) })),
   { path: '/about', priority: 0.4, changeFrequency: 'yearly', updated: day('2026-12-25') },
   { path: '/changelog', priority: 0.5, changeFrequency: 'weekly', updated: day(latestRelease.date) },
-  { path: '/privacy', priority: 0.4, changeFrequency: 'yearly', updated: day('2026-12-25') }
+  { path: '/privacy', priority: 0.4, changeFrequency: 'yearly', updated: day('2026-12-26') }
 ];
 
 export default function sitemap() {

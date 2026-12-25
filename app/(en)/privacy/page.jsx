@@ -10,7 +10,7 @@ import { CONTACT_EMAIL, DEVELOPER, EXTENSION, PUBLISHER, TELEGRAM_URL } from '@/
 
 export const metadata = buildMetadata({
   title: 'Privacy Policy: Extension & Website Data',
-  description: 'How UnfollowX Pro handles data: X lists stay in your browser, two anonymous statistics switches, permissions, and Google Analytics on this site.',
+  description: 'How UnfollowX Pro handles data: X lists stay in your browser, two anonymous statistics switches, one small ad, and Google Analytics on this site.',
   path: '/privacy'
 });
 
@@ -19,6 +19,7 @@ const toc = [
   ['extension', 'What the extension does'],
   ['local', 'Data stored on your device'],
   ['backups', 'Backup files'],
+  ['extension-ads', 'Ads in the extension'],
   ['stats', 'Anonymous usage statistics'],
   ['permissions', 'Permissions'],
   ['control', 'Your choices'],
@@ -34,7 +35,7 @@ export default function PrivacyPage() {
       <section className="page-hero">
         <div className="container">
           <Breadcrumbs items={[{ name: 'Privacy policy', path: '/privacy' }]} />
-          <div className="eyebrow" style={{ marginTop: 28 }}>Last updated · December 25, 2026</div>
+          <div className="eyebrow" style={{ marginTop: 28 }}>Last updated · December 26, 2026</div>
           <h1>Your data, <span className="gradient-text">clearly explained.</span></h1>
           <p className="lead">This policy covers the UnfollowX Pro browser extension (version {EXTENSION.privacyPolicyFrom} and later) and this website, www.unfollowx.com.</p>
         </div>
@@ -52,12 +53,13 @@ export default function PrivacyPage() {
             <div><b><Icon name="lock" />No X password</b>The extension uses the X session you’re already signed in to and never asks for your password.</div>
             <div><b><Icon name="database" />Your lists stay local</b>Scans, follower snapshots, whitelist, settings and history are stored in your browser’s extension storage on your device.</div>
             <div><b><Icon name="chart" />Anonymous statistics, two switches</b>Basic usage stats and anonymous feature usage (counts and fixed values only). Never your X account, lists or IP address. Both can be turned off.</div>
+            <div><b><Icon name="tag" />One small ad, not based on you</b>From version 7.4.5, the extension’s popup and dashboard each show one small ad in Chrome and Edge. The ad network never gets your X account, lists or history.</div>
             <div><b><Icon name="eye" />Analytics cookies need consent</b>This website uses Google Analytics (with Google Consent Mode) and Microsoft Clarity: no analytics cookies until you accept, and Decline turns both off. You can change your choice any time.</div>
           </div>
 
           <h2 id="extension">What the extension does</h2>
           <p>UnfollowX Pro helps you review your X following and followers lists and, when you choose, follow, unfollow, mute or unmute accounts, or remove followers. It works in your browser with the X session you are already signed in to. It does not request your X password, sign in for you, or have an account system of its own.</p>
-          <p>To read your lists, perform the actions you start and, if you turn on “Keep reading the accounts you unfollow”, add accounts to a private list on your X account, the extension sends requests to X itself (x.com and twitter.com) and may read X’s own app files from abs.twimg.com to understand how X’s website talks to X. Your X lists and action history are not sent to the developer.</p>
+          <p>To read your lists, perform the actions you start and, if you turn on “Keep reading the accounts you unfollow”, add accounts to a private list on your X account, the extension sends requests to X itself (x.com and twitter.com) and may read X’s own app files from abs.twimg.com to understand how X’s website talks to X. Your X lists and action history are not sent to the developer or to the <a href="#extension-ads">ad network</a>.</p>
           <p>Anything that changes something on X happens only when you start it (a run you confirm), at the pace you set. The optional weekly check-in only reads: it never unfollows, mutes or removes anyone.</p>
 
           <h2 id="local">Data stored on your device</h2>
@@ -74,6 +76,7 @@ export default function PrivacyPage() {
             <li><strong>Your keep-reading list</strong>: the ID and name of the private X list the extension adds accounts to before unfollowing them, if you turned that on. The list itself is on your X account, visible only to you.</li>
             <li><strong>Weekly check-in</strong>: when it last ran and its summary (how many people unfollowed you, how many accounts are worth a look), if you turned it on.</li>
             <li><strong>A random installation ID</strong>, your answer to the review prompt, and which “What’s new” page you’ve seen.</li>
+            <li><strong>The ad ID</strong>: the random ID described under <a href="#extension-ads">Ads in the extension</a>, replaced after 24 hours.</li>
             <li><strong>Statistics waiting to be sent</strong>: if statistics are on, up to 200 recent events (event names and counts only) are kept until the server confirms it received them, and for 72 hours at most.</li>
           </ul>
           <p>If you use more than one X account, each account’s scan, whitelist, history, groups and counters are kept separately.</p>
@@ -81,6 +84,26 @@ export default function PrivacyPage() {
 
           <h2 id="backups">Backup files</h2>
           <p><strong>Back up everything</strong> (Dashboard → Settings → Data) saves one file on your computer with your whitelists, groups, history, settings and followers data for every X account. The file is made inside your browser and saved where your browser saves downloads; the extension never uploads it and the developer never sees it. It contains handles from your lists, so keep it somewhere safe. Your privacy, notification and language choices are not included. <strong>Restore from a backup</strong> reads a file inside your browser, checks every entry, and adds to what is already there; it never deletes anything.</p>
+
+          <h2 id="extension-ads">Ads in the extension</h2>
+          <p>From version 7.4.5, the extension’s popup and its dashboard each show <strong>one small ad</strong> in Chrome and Edge. The ads help pay for the extension, and every feature stays free. They appear only on the extension’s own pages: nothing is ever added to x.com or any other website. The Firefox version and this website show no ads.</p>
+          <p>The ads come from <a href="https://adsonbread.com" target="_blank" rel="noopener">AdsOnBread</a>, an ad network for browser extensions run by AI Prompt Genius LLC in the United States. They need no extra permission.</p>
+
+          <h3 id="extension-ads-sent">What the ad network receives</h3>
+          <p>To show an ad and count it, AdsOnBread’s code, which is part of the extension, sends AdsOnBread:</p>
+          <ul>
+            <li>which extension it is (a public publisher key), the ad’s format, and the version of its code;</li>
+            <li>your <strong>language</strong>: the one you chose in the extension’s Settings, or your browser’s;</li>
+            <li>a <strong>random ID</strong>, kept in the extension’s storage and replaced after 24 hours. It isn’t derived from you or your computer, and it isn’t the install ID used for the statistics below;</li>
+            <li>when an ad has been on screen for a second, that it was <strong>seen</strong>: how much of it was visible and for how long. If you <strong>click</strong> it, that it was clicked.</li>
+          </ul>
+          <p>As with any request on the internet, AdsOnBread also receives your IP address. It says it uses it to tell your country and to prevent abuse, stores it only in a scrambled form, and removes that from its records after 24 hours (backups can hold it for up to 30 days longer). The ad’s small picture is loaded over the internet too. If you click an ad, the advertiser’s own privacy policy applies to its website. See <a href="https://adsonbread.com/privacy" target="_blank" rel="noopener">AdsOnBread’s privacy policy</a> for what it keeps and for how long.</p>
+
+          <h3 id="extension-ads-never">What it never receives</h3>
+          <p>Ads are chosen by the kind of extension, the language and the country, not by who you are. AdsOnBread <strong>never receives</strong> your X account, username, following or followers lists, whitelist, history, any setting other than the language, or anything you type.</p>
+
+          <h3 id="extension-ads-off">Turning ads off</h3>
+          <p>There is no setting that turns the ads off. Removing the extension removes them, together with the random ID.</p>
 
           <h2 id="stats">Anonymous usage statistics</h2>
           <p>To understand how many people use the extension, which features are used and whether they work, the extension can send <strong>anonymous</strong> statistics. There are two separate switches in <strong>Dashboard → Settings → Privacy</strong>.</p>
@@ -132,7 +155,7 @@ export default function PrivacyPage() {
             <li>Decline or turn off notifications.</li>
             <li>Leave the weekly check-in off (it stays off unless you turn it on), or turn it off in Settings.</li>
             <li>Pause or stop any run, or press Alt + Shift + S.</li>
-            <li>Remove the extension; your browser deletes its local storage.</li>
+            <li>Remove the extension; your browser deletes its local storage, and the ads go with it (they have no switch of their own).</li>
           </ul>
 
           <h2 id="website">This website, Google Analytics and Microsoft Clarity</h2>
