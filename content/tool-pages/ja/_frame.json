@@ -1,0 +1,87 @@
+{
+  "_note": "Header, mobile menu and footer labels for the localized pages.",
+  "skip": "本文へスキップ",
+  "homeAria": "UnfollowX Pro ホーム",
+  "navMain": "メインメニュー",
+  "navMobile": "モバイルメニュー",
+  "nav": {
+    "features": "機能",
+    "massUnfollow": "一括フォロー解除",
+    "tracker": "フォロー解除した人",
+    "guides": "使い方ガイド",
+    "blog": "ブログ",
+    "faq": "よくある質問",
+    "setup": "セットアップガイド"
+  },
+  "themeToggle": "ダークモードを切り替え",
+  "themeTitle": "ライトテーマとダークテーマを切り替え",
+  "ctaFull": "Chrome に追加（無料）",
+  "ctaShort": "Chrome に追加",
+  "menuOpen": "メニューを開く",
+  "menuClose": "メニューを閉じる",
+  "mobileCta": "Chrome に追加（ずっと無料）",
+  "opensStore": "（Chrome ウェブストアを新しいタブで開きます）",
+  "darkTheme": "ダークテーマに切り替え",
+  "lightTheme": "ライトテーマに切り替え",
+  "mobileNote": "ずっと無料 · サブスクリプションなし · 有料プランなし",
+  "send": {
+    "button": "パソコンに送る",
+    "short": "PC に送る",
+    "copy": "リンクをコピー",
+    "copied": "リンクをコピーしました",
+    "email": "自分にメールで送る",
+    "note": "UnfollowX Pro は無料で、パソコンの Chrome または Edge で動作します。スマートフォンでは動作しません。",
+    "store": "Chrome ウェブストアで見る"
+  },
+  "edge": {
+    "cta": "Edge に追加（無料）",
+    "short": "Edge に追加",
+    "also": "Microsoft Edge アドオンでも入手できます",
+    "opens": "（Microsoft Edge アドオンを新しいタブで開きます）"
+  },
+  "footer": {
+    "blurb": "Twitter（X）で一括フォロー解除ができる無料の Chrome 拡張機能です。フォローバックしてくれない人を見つけ、フォロワーの増減を確認し、安全なペースでまとめてフォロー解除できます。ずっと無料で、有料プランはありません。",
+    "columns": {
+      "tools": "Twitter（X）ツール",
+      "product": "製品",
+      "learn": "学ぶ",
+      "company": "運営"
+    },
+    "links": {
+      "massUnfollow": "Twitter の一括フォロー解除",
+      "checker": "片思いフォローを解除",
+      "tracker": "フォロー解除した人を確認",
+      "alternatives": "フォロー解除ツールの代替",
+      "circleboom": "Circleboom の代替",
+      "howToUnfollow": "Twitter のフォロー解除方法",
+      "features": "機能",
+      "howItWorks": "しくみ",
+      "setup": "セットアップガイド",
+      "video": "動画で見る使い方",
+      "changelog": "変更履歴",
+      "store": "Chrome ウェブストア",
+      "guides": "使い方ガイド",
+      "blog": "ブログ",
+      "faq": "よくある質問",
+      "promise": "ずっと無料の約束",
+      "about": "UnfollowX Pro について",
+      "privacy": "プライバシーポリシー",
+      "contact": "お問い合わせとサポート",
+      "telegram": "Telegram サポート",
+      "email": "メールサポート",
+      "analytics": "アクセス解析の設定"
+    },
+    "languages": "ほかの言語で見る",
+    "productOf": "提供：",
+    "promise": "ずっと無料。サブスクリプションなし。課金が必要な機能もありません。",
+    "independent": "UnfollowX Pro は独立した製品で、X Corp. とは提携していません。X および Twitter は、それぞれの所有者の商標です。",
+    "englishPages": "翻訳のないページは英語で開きます。"
+  },
+  "consent": {
+    "title": "このサイトの改善にご協力いただけますか？",
+    "text": "サイトへのアクセスと「Chrome に追加」のクリックを把握するために、Google アナリティクスと Microsoft Clarity（ヒートマップとセッションリプレイ）を使っています。「解析を許可」を選ぶと、解析用の Cookie が許可されます。どちらかを選ぶまで解析用の Cookie は設定されず、両サービスには Cookie を使わない計測データだけが送られます。「拒否」を選ぶと、このサイトではどちらもオフになります。選択はフッターからいつでも変更できます。これはこのウェブサイトについての選択で、拡張機能には関係ありません。",
+    "details": "詳細",
+    "decline": "拒否",
+    "accept": "解析を許可"
+  }
+}

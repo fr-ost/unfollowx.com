@@ -1,0 +1,158 @@
+{
+  "meta": {
+    "title": "Sehen, wer dir auf Twitter (X) entfolgt ist | UnfollowX Pro",
+    "description": "Sieh, wer dir auf Twitter (X) entfolgt ist, mit einem kostenlosen Follower-Tracker für Chrome: Vergleich ohne Fehlalarm, Zurückfolgen, Daten auf deinem Gerät."
+  },
+  "breadcrumbs": [
+    "Funktionen",
+    "Follower-Tracker"
+  ],
+  "eyebrow": "Follower-Tracker für X / Twitter",
+  "h1": [
+    "Auf Twitter (X) sehen, ",
+    "wer dir entfolgt ist"
+  ],
+  "lead": "Um zu sehen, wer dir auf Twitter (X) entfolgt ist, vergleichst du deine Follower von heute mit einer älteren Liste, denn X meldet dir nicht, wenn jemand geht. UnfollowX Pro macht das für dich: Jede vollständige Follower-Prüfung wird mit der letzten verglichen, und jede Änderung steht auf deinem eigenen Gerät. Es ist kostenlos, ohne Bezahlversion, und läuft in Chrome oder Edge am Computer, nicht auf dem Handy.",
+  "points": [
+    "„Dir entfolgt“, „Neue Follower“ und „Du folgst nicht zurück“",
+    "Unvollständige Listen werden nie verglichen, also kein Fehlalarm",
+    "Momentaufnahmen bleiben im Erweiterungsspeicher von Chrome"
+  ],
+  "heroShot": {
+    "alt": "Seite „Follower“ im Dashboard von UnfollowX Pro mit den Tabs „Dir entfolgt“ (23), „Neue Follower“ (12), „Du folgst nicht zurück“ (56) und „Wahrscheinlich Bots“ (8), drei Konten ausgewählt",
+    "caption": "Seite „Follower“: „Dir entfolgt“, „Neue Follower“, „Du folgst nicht zurück“ (Beispielkonten)"
+  },
+  "how": {
+    "eyebrow": "So funktioniert das Tracking",
+    "title": "Zwei Momentaufnahmen, eine Liste der Änderungen.",
+    "paragraphs": [
+      "Nach jedem Scan liest UnfollowX Pro deine Follower und speichert eine Momentaufnahme. Es liest nur, in ruhigem Tempo, und macht nach einer Unterbrechung dort weiter, wo es aufgehört hat. Bei der nächsten Prüfung vergleicht es die neue vollständige Liste mit der vorherigen.",
+      "Konten, die vorher da waren und jetzt fehlen, stehen unter **Dir entfolgt**, mit dem Zeitraum zwischen den beiden Prüfungen. Konten, die neu sind, stehen unter **Neue Follower**. Ein dritter Tab, **Du folgst nicht zurück**, zeigt Follower, denen du selbst nicht folgst.",
+      "Die erste Prüfung ist dein Ausgangsstand, deshalb zeigt sie nie jemanden, der dir entfolgt ist. Mehr dazu liest du hier: [neue und verlorene Follower auf X verfolgen](/blog/what-an-x-follower-tracker-can-and-cannot-tell-you)."
+    ],
+    "steps": [
+      {
+        "b": "Einmal scannen und den Ausgangsstand speichern",
+        "span": "Klick auf x.com auf „Meine Liste ‚Folge ich‘ scannen“. Deine Follower werden direkt danach gelesen."
+      },
+      {
+        "b": "Später noch einmal prüfen",
+        "span": "Scanne neu oder klick im Dashboard auf der Seite „Follower“ auf „Jetzt prüfen“."
+      },
+      {
+        "b": "Jede Änderung sehen",
+        "span": "„Dir entfolgt“, „Neue Follower“ und „Du folgst nicht zurück“, mit Suche und CSV-Export."
+      },
+      {
+        "b": "Handeln, wenn du willst",
+        "span": "Entfolge Leuten, die gegangen sind, oder folge neuen Followern zurück, in deinem Tempo."
+      }
+    ]
+  },
+  "why": {
+    "eyebrow": "Gebaut, damit du dich darauf verlassen kannst",
+    "title": "Ein Tracker ohne Fehlalarm.",
+    "cards": [
+      {
+        "title": "Nur vollständige Listen",
+        "text": "Liefert X eine unvollständige Follower-Liste, wird nichts verglichen. So taucht niemand versehentlich unter „Dir entfolgt“ auf."
+      },
+      {
+        "title": "Entwicklung über die Zeit",
+        "text": "Die „Übersicht“ zeigt im Diagramm, wie sich „Folge ich“ und deine Follower über 30 Tage, 90 Tage oder die ganze Zeit entwickeln. Grundlage sind deine Scans, und für Screenreader gibt es eine Tabellenansicht."
+      },
+      {
+        "title": "Von Grund auf privat",
+        "text": "Momentaufnahmen und Änderungen bleiben im Erweiterungsspeicher von Chrome. Deine Follower-Listen werden nicht zum Entwickler hochgeladen."
+      }
+    ]
+  },
+  "act": {
+    "eyebrow": "Zurückfolgen und aufräumen",
+    "title": "Von der Änderung zur Entscheidung.",
+    "paragraphs": [
+      "Wähle neue Follower aus und folge ihnen zurück. Oder wähle Leute aus, die gegangen sind und denen du noch folgst, und entfolge ihnen. Folgen und Entfolgen teilen sich dasselbe Tempo, dieselben Pausen und dasselbe Tageslimit, und die [Folgen-Limits](https://help.x.com/en/using-x/x-follow-limit) von X gelten weiterhin.",
+      "Du willst lieber eine Meldung, statt selbst nachzusehen? Schalte die optionalen Desktop-Benachrichtigungen ein, dann erfährst du es, wenn dir jemand entfolgt ist."
+    ],
+    "shot": {
+      "alt": "Pop-up von UnfollowX Pro im dunklen Modus mit den Scan-Ergebnissen und „23 Personen sind dir entfolgt · Sehen, wer“",
+      "caption": "Das Pop-up sagt dir, wenn dir jemand entfolgt ist (dunkler Modus, Beispielkonto)"
+    }
+  },
+  "more": {
+    "eyebrow": "Jede Woche weniger Arbeit",
+    "title": "Ein Wochen-Check und eine aufgeräumte Follower-Liste",
+    "intro": "Seit Version 7.4 kann der Tracker deine Follower zu einer Zeit prüfen, die du festlegst, und dir helfen, Follower zu entfernen, die du nicht willst.",
+    "cards": [
+      {
+        "title": "Wochen-Check (optional)",
+        "text": "Wähle einen Tag und eine Uhrzeit. Einmal pro Woche macht UnfollowX Pro dann einen Scan, prüft deine Follower und zeigt dir, wer dir entfolgt ist. Es liest nur. Ist zu dieser Zeit kein X-Tab offen, wartet es, bis du einen öffnest."
+      },
+      {
+        "title": "Spam- und Bot-Follower entfernen",
+        "text": "Der Tab „Wahrscheinlich Bots“ findet Follower, die nach Spam oder Bots aussehen, und nennt die Gründe: kein Foto und keine Bio, ein Nutzername voller Zahlen, keine Posts oder ein brandneues Konto. Entferne sie in einem Durchlauf in sicherem Tempo. Sie erscheinen später nicht unter „Dir entfolgt“."
+      },
+      {
+        "title": "Deine Follower-Daten sichern",
+        "text": "„Alles sichern“ speichert Momentaufnahmen deiner Follower, Verlauf, Whitelists, Gruppen und Einstellungen in einer Datei. So kannst du sie auf einen anderen Computer oder in einen anderen Browser übertragen. Wiederherstellen fügt nur hinzu und löscht nie etwas."
+      }
+    ]
+  },
+  "faq": {
+    "eyebrow": "Fragen",
+    "title": "Fragen zum Follower-Tracker",
+    "items": [
+      {
+        "id": "past",
+        "q": "Zeigt der Tracker auch, wer mir vor der Installation entfolgt ist?",
+        "a": [
+          "Das kann kein Tracker. X speichert keinen Verlauf darüber, wer dir entfolgt. Das Tracking beginnt deshalb mit deiner ersten vollständigen Momentaufnahme und zeigt Änderungen ab diesem Zeitpunkt."
+        ]
+      },
+      {
+        "id": "big",
+        "q": "Funktioniert es bei großen Konten?",
+        "a": [
+          "Ja. Bei Konten mit mehr als 20.000 Followern startet die Follower-Prüfung, wenn du auf der Seite „Follower“ auf „Jetzt prüfen“ klickst, und nicht nach jedem Scan. Eine sehr lange Liste zu lesen dauert nämlich eine Weile."
+        ]
+      },
+      {
+        "id": "notify",
+        "q": "Kann ich eine Meldung bekommen, wenn mir jemand entfolgt?",
+        "a": [
+          "Ja, wenn du willst. Desktop-Benachrichtigungen sind standardmäßig aus. Schalte sie in den Einstellungen ein, dann fragt Chrome nach der Erlaubnis. Die Benachrichtigungen erscheinen auf deinem Computer. Nichts davon wird irgendwohin gesendet."
+        ]
+      },
+      {
+        "id": "why",
+        "q": "Warum steht jemand unter „Dir entfolgt“, obwohl das nicht stimmt?",
+        "a": [
+          "Gesperrte, deaktivierte und gelöschte Konten verschwinden aus Follower-Listen, genauso wie jeder, der dich blockiert. Der Tracker meldet, dass ein Konto nicht mehr unter deinen Followern ist. Öffne das Profil, wenn du wissen willst, warum."
+        ]
+      },
+      {
+        "id": "free",
+        "q": "Ist das Follower-Tracking kostenlos?",
+        "a": [
+          "Ja. Jede Funktion von UnfollowX Pro ist für immer kostenlos, ohne Abo und ohne Premium-Version."
+        ]
+      },
+      {
+        "id": "checkin",
+        "q": "Kann es meine Follower automatisch prüfen?",
+        "a": [
+          "Ja, wenn du den Wochen-Check unter „Einstellungen → Follower & Benachrichtigungen“ einschaltest. Einmal pro Woche macht er einen Scan und prüft deine Follower. Danach siehst du in der „Übersicht“, im Pop-up und als Benachrichtigung, falls eingeschaltet, wer dir entfolgt ist. Er liest nur: Er entfolgt niemandem, schaltet niemanden stumm und entfernt niemanden."
+        ]
+      }
+    ]
+  },
+  "guides": {
+    "eyebrow": "Passende Anleitungen",
+    "title": "Mehr erfahren"
+  },
+  "cta": {
+    "title": "Verfolge ab heute deine Follower.",
+    "text": "Jede Änderung ab deiner ersten Momentaufnahme. Für immer kostenlos, kein Abo, keine Premium-Version.",
+    "secondary": "Alle Funktionen ansehen"
+  }
+}

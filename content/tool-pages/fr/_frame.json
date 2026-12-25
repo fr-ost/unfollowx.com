@@ -1,0 +1,87 @@
+{
+  "_note": "Header, mobile menu and footer labels for the localized pages.",
+  "skip": "Aller au contenu",
+  "homeAria": "Accueil d’UnfollowX Pro",
+  "navMain": "Principale",
+  "navMobile": "Mobile",
+  "nav": {
+    "features": "Fonctionnalités",
+    "massUnfollow": "Unfollow en masse",
+    "tracker": "Qui s’est désabonné",
+    "guides": "Guides",
+    "blog": "Blog",
+    "faq": "FAQ",
+    "setup": "Guide de configuration"
+  },
+  "themeToggle": "Activer ou désactiver le mode sombre",
+  "themeTitle": "Basculer entre thème clair et thème sombre",
+  "ctaFull": "Ajouter à Chrome, gratuit",
+  "ctaShort": "Ajouter à Chrome",
+  "menuOpen": "Ouvrir le menu",
+  "menuClose": "Fermer le menu",
+  "mobileCta": "Ajouter à Chrome, gratuit pour toujours",
+  "opensStore": "(ouvre le Chrome Web Store dans un nouvel onglet)",
+  "darkTheme": "Passer au thème sombre",
+  "lightTheme": "Passer au thème clair",
+  "mobileNote": "Gratuit pour toujours · Sans abonnement payant · Sans formule premium",
+  "send": {
+    "button": "Envoyer à mon ordinateur",
+    "short": "Envoyer au PC",
+    "copy": "Copier le lien",
+    "copied": "Lien copié",
+    "email": "Me l’envoyer par e-mail",
+    "note": "UnfollowX Pro est gratuit et fonctionne dans Chrome ou Edge sur un ordinateur. Il ne fonctionne pas sur téléphone.",
+    "store": "Voir sur le Chrome Web Store"
+  },
+  "edge": {
+    "cta": "Ajouter à Edge, gratuit",
+    "short": "Ajouter à Edge",
+    "also": "Aussi sur Microsoft Edge Add-ons",
+    "opens": "(ouvre Microsoft Edge Add-ons dans un nouvel onglet)"
+  },
+  "footer": {
+    "blurb": "Une extension Chrome gratuite pour se désabonner en masse sur Twitter (X) : trouvez qui ne vous suit pas en retour, voyez qui arrive et qui part parmi vos abonnés, et désabonnez-vous en masse à un rythme sûr. Gratuite pour toujours, sans formule premium.",
+    "columns": {
+      "tools": "Outils Twitter (X)",
+      "product": "Produit",
+      "learn": "Ressources",
+      "company": "Entreprise"
+    },
+    "links": {
+      "massUnfollow": "Se désabonner en masse sur Twitter",
+      "checker": "Se désabonner des non-abonnés",
+      "tracker": "Voir qui s’est désabonné de vous",
+      "alternatives": "Autres outils d’unfollow",
+      "circleboom": "Alternative à Circleboom",
+      "howToUnfollow": "Comment se désabonner sur Twitter",
+      "features": "Fonctionnalités",
+      "howItWorks": "Comment ça marche",
+      "setup": "Guide de configuration",
+      "video": "Démonstration en vidéo",
+      "changelog": "Journal des modifications",
+      "store": "Chrome Web Store",
+      "guides": "Guides pratiques",
+      "blog": "Blog",
+      "faq": "FAQ",
+      "promise": "Notre promesse : gratuit pour toujours",
+      "about": "À propos d’UnfollowX Pro",
+      "privacy": "Politique de confidentialité",
+      "contact": "Contact et assistance",
+      "telegram": "Assistance sur Telegram",
+      "email": "Assistance par e-mail",
+      "analytics": "Réglages de la mesure d’audience"
+    },
+    "languages": "Également disponible en",
+    "productOf": "Un produit de",
+    "promise": "Gratuit pour toujours. Sans abonnement. Aucune fonctionnalité payante.",
+    "independent": "UnfollowX Pro est indépendant et n’est pas affilié à X Corp. X et Twitter sont des marques de leurs propriétaires respectifs.",
+    "englishPages": "Les pages sans traduction s’ouvrent en anglais."
+  },
+  "consent": {
+    "title": "Nous aider à améliorer ce site ?",
+    "text": "Nous utilisons Google Analytics et Microsoft Clarity (cartes de chaleur et relecture de sessions) pour comprendre les visites et les clics sur « Ajouter à Chrome ». Acceptez pour autoriser les cookies de mesure d’audience. Tant que vous n’avez pas choisi, aucun cookie de mesure d’audience n’est déposé et les deux outils ne reçoivent que des mesures sans cookies. Refuser désactive les deux pour ce site. Vous pouvez changer d’avis à tout moment depuis le pied de page. Ce choix concerne le site web, pas l’extension.",
+    "details": "Détails",
+    "decline": "Refuser",
+    "accept": "Accepter la mesure d’audience"
+  }
+}

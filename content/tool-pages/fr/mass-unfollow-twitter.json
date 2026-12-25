@@ -1,0 +1,282 @@
+{
+  "meta": {
+    "title": "Unfollow en masse sur Twitter (X), gratuit | UnfollowX Pro",
+    "description": "Désabonnez-vous en masse sur Twitter (X), gratuitement : filtrez non-abonnés et comptes inactifs, à un rythme sûr, avec limite quotidienne. Sans mot de passe."
+  },
+  "breadcrumb": "Se désabonner en masse sur Twitter",
+  "eyebrow": "Outil gratuit d’unfollow en masse pour Chrome",
+  "h1": [
+    "Se désabonner en masse sur ",
+    "Twitter (X)"
+  ],
+  "lead": "UnfollowX Pro vous permet de vous désabonner en masse sur Twitter (X) gratuitement, sans formule payante. Analysez les comptes que vous suivez, filtrez ceux qui ne vous suivent pas en retour et les profils inactifs, protégez les personnes qui comptent, puis désabonnez-vous en masse à un rythme sûr et humain. Il fonctionne dans Chrome ou Edge sur un ordinateur, pas sur téléphone, et ne vous demande jamais votre mot de passe.",
+  "points": [
+    "Gratuit pour toujours : ni abonnement payant, ni formule premium",
+    "Délais aléatoires, pauses et limite quotidienne à chaque session",
+    "Les comptes de la liste blanche sont toujours gardés, quel que soit le mode"
+  ],
+  "heroShot": {
+    "alt": "Désabonnement en masse sur Twitter (X) en cours : la fenêtre d’UnfollowX Pro pendant une session à rythme contrôlé, 127 désabonnements sur 408, compte suivant dans 12 secondes, avec les boutons Pause et Arrêter",
+    "caption": "Une session de désabonnement en masse à rythme contrôlé (interface réelle, compte d’exemple)"
+  },
+  "what": {
+    "eyebrow": "Ce qu’il fait",
+    "title": "Un outil de désabonnement en masse pour Twitter qui vous montre tout avant d’agir",
+    "paragraphs": [
+      "Le site de X ne permet de se désabonner que d’un compte à la fois. Pour une poignée de profils, cela suffit. Mais faire le tri dans des centaines d’abonnements à la main, c’est ouvrir chaque profil, vérifier s’il vous suit en retour et cliquer sur « Se désabonner », encore et encore.",
+      "UnfollowX Pro est une extension Chrome gratuite qui fait cette lecture pour vous. Une seule analyse, en lecture seule, parcourt tous vos abonnements et indique pour chaque compte s’il est réciproque ou s’il ne vous suit pas. Vous filtrez ensuite la liste, protégez les comptes à garder et lancez une session de désabonnement en masse, qui avance toute seule dans votre sélection pendant que vous faites autre chose.",
+      "Rien ne change sur votre compte tant que vous n’avez pas choisi une action, et chaque session suit des réglages de rythme que vous pouvez voir et modifier. Si vous voulez seulement savoir qui ne vous suit pas en retour, commencez par la [vérification gratuite des non-abonnés](/twitter-non-followers-checker)."
+    ],
+    "shot": {
+      "alt": "Se désabonner en masse de comptes Twitter : page Abonnements d’UnfollowX Pro avec l’onglet « Ne vous suivent pas », les filtres rapides, les boucliers de la liste blanche et une barre pour garder ou exporter les comptes sélectionnés, ou s’en désabonner",
+      "caption": "Page Abonnements : filtrez, sélectionnez et protégez avant un désabonnement en masse (comptes d’exemple)"
+    }
+  },
+  "steps": {
+    "eyebrow": "Comment ça marche",
+    "title": "Comment se désabonner en masse sur Twitter (X) en 3 étapes",
+    "intro": "La plupart des listes s’analysent en une minute environ. La session de désabonnement, elle, est volontairement plus lente. C’est le but.",
+    "items": [
+      {
+        "name": "Installez UnfollowX Pro et ouvrez X",
+        "text": "Ajoutez l’extension gratuite depuis le Chrome Web Store, puis ouvrez x.com (ou twitter.com) dans Chrome, avec une session ouverte sur le compte où vous voulez faire le tri. Aucun mot de passe n’est partagé et il n’y a pas d’inscription."
+      },
+      {
+        "name": "Analysez, puis filtrez de qui vous désabonner",
+        "text": "Cliquez sur l’icône de l’extension et appuyez sur « Analyser mes abonnements ». L’analyse ne fait que lire. Ouvrez « Trier et choisir » pour filtrer la liste (non-abonnés, comptes inactifs, sans photo de profil, sans badge bleu, peu de posts) et protégez qui vous voulez avec le bouclier de la liste blanche."
+      },
+      {
+        "name": "Lancez un désabonnement en masse à rythme contrôlé",
+        "text": "Appuyez sur « Se désabonner de N non-abonnés » ou désabonnez-vous seulement de votre sélection. La session travaille en arrière-plan avec des délais aléatoires, des pauses et votre limite quotidienne, et ignore les comptes de la liste blanche. Vous pouvez la mettre en pause ou l’arrêter à tout moment."
+      }
+    ],
+    "note": "Vous voulez la version longue, du choix d’un groupe à la vérification de votre historique ? Lisez le guide étape par étape : [comment se désabonner en masse sur Twitter (X)](/blog/how-to-mass-unfollow-accounts-on-x). Pour chaque bouton et chaque paramètre, consultez le [guide de configuration d’UnfollowX Pro](/setup).",
+    "howToName": "Comment se désabonner en masse sur Twitter (X) avec UnfollowX Pro",
+    "howToDescription": "Analysez vos abonnements, filtrez de qui vous désabonner, protégez des comptes avec une liste blanche et lancez un désabonnement en masse à rythme contrôlé sur Twitter (X).",
+    "howToTools": [
+      "Google Chrome {minChrome} ou version ultérieure (ordinateur)",
+      "Extension Chrome UnfollowX Pro"
+    ]
+  },
+  "filters": {
+    "eyebrow": "Filtres",
+    "title": "Choisissez exactement de qui vous désabonner en masse",
+    "intro": "La plupart des gens ne veulent pas se désabonner de tous les non-abonnés. Les médias, les experts et les créateurs suivent rarement en retour. Les filtres transforment une longue liste en une liste courte et réfléchie.",
+    "items": [
+      {
+        "title": "Non-abonnés",
+        "text": "L’onglet « Ne vous suivent pas » liste tous les comptes qui ne vous suivent pas, d’après l’indicateur « Vous suit » de X. Ceux qui vous suivent aussi ont leur propre onglet : Réciproques."
+      },
+      {
+        "title": "Inactifs : 30, 90, 180 jours ou 1 an",
+        "text": "Filtrez selon le post, la réponse ou le repost le plus récent que l’extension peut lire. Les comptes dont la date est illisible sont listés dans Indisponibles, jamais devinés."
+      },
+      {
+        "title": "Sans photo de profil",
+        "text": "Un filtre rapide trouve les comptes qui utilisent encore l’avatar par défaut, souvent des profils abandonnés ou jetables."
+      },
+      {
+        "title": "Sans badge bleu (non certifiés)",
+        "text": "L’onglet « Sans badge bleu » montre les comptes sans le badge bleu de X Premium. Les anciens badges et ceux des organisations sont signalés, pas cachés."
+      },
+      {
+        "title": "Peu de posts",
+        "text": "Moins de 10 posts, moins de 50 abonnés, ou 10× plus d’abonnements que d’abonnés : des filtres rapides pour les comptes peu actifs."
+      },
+      {
+        "title": "Et d’autres encore",
+        "text": "Nombre d’abonnés, rapport abonnements ÷ abonnés, date d’inscription, la bio contient / ne contient pas, système d’écriture, recherche par nom ou identifiant, et groupes enregistrés."
+      }
+    ]
+  },
+  "more": {
+    "eyebrow": "Au-delà du désabonnement",
+    "title": "Commencez par les meilleurs candidats, ou ne vous désabonnez pas du tout",
+    "intro": "Depuis la version 7.4, UnfollowX Pro peut classer les comptes dont se désabonner en premier, en masquer au lieu de s’en désabonner, et garder dans une liste privée, pour continuer à les lire, les comptes dont vous vous désabonnez.",
+    "cards": [
+      {
+        "title": "Suggérés : de qui se désabonner en premier",
+        "text": "L’onglet Suggérés classe les comptes dont il vaut le plus la peine de se désabonner : ceux qui ne vous suivent pas en retour, ne publient plus ou semblent abandonnés. Chaque ligne indique pourquoi. Votre liste blanche et vos règles de conservation s’appliquent toujours, et rien n’est sélectionné à votre place."
+      },
+      {
+        "title": "Masquer au lieu de se désabonner",
+        "text": "Continuez à suivre quelqu’un sans plus voir ses posts ni ses réponses. Le masquage se fait en session à rythme contrôlé, avec les mêmes pauses et la même limite quotidienne que le désabonnement. La personne n’est pas prévenue, et vous pouvez ne plus la masquer depuis l’Historique."
+      },
+      {
+        "title": "Se désabonner, mais continuer à lire",
+        "text": "Activez « Continuer à lire les comptes dont vous vous désabonnez » : chaque compte est ajouté à une liste X privée, que vous seul pouvez voir, avant le désabonnement. Si la liste est pleine ou si X refuse d’ajouter un compte, la session s’arrête."
+      }
+    ]
+  },
+  "pace": {
+    "eyebrow": "Rythme sûr",
+    "title": "Un rythme contrôlé à chaque désabonnement en masse",
+    "bullets": [
+      "**Des délais aléatoires** entre les actions, pour qu’une session n’avance jamais à un rythme fixe.",
+      "**Des pauses** après un certain nombre d’actions.",
+      "**Une limite quotidienne** sur 24 heures glissantes ({defaultDailyLimit} par défaut), avec reprise automatique dès qu’il y a de la place.",
+      "**Du repos** quand X demande à l’extension de ralentir, et **un arrêt** quand X vous demande de vérifier votre compte.",
+      "**Un arrêt d’urgence** avec Alt + Maj + S."
+    ],
+    "table": {
+      "caption": "Vitesses prédéfinies d’UnfollowX Pro",
+      "preset": "Vitesse",
+      "between": "Entre deux actions",
+      "break": "Pause",
+      "daily": "Limite quotidienne",
+      "default": "(par défaut)",
+      "every": "{rest} toutes les {n}"
+    },
+    "note": "**Soyons honnêtes :** X applique ses propres limites et règles à chaque compte, quel que soit l’outil utilisé, et aucun outil ne peut garantir que X ne limitera jamais un compte. Commencez avec la vitesse Sûre ou Équilibrée, évitez de vous désabonner de milliers de comptes d’un coup et arrêtez si X affiche un avertissement. Plus de détails : [comment fonctionnent les limites de X](/faq#faq-rate-limits)."
+  },
+  "compare": {
+    "eyebrow": "Comparaison",
+    "title": "Se désabonner à la main ou avec UnfollowX Pro",
+    "intro": "Se désabonner à la main est gratuit et suffit pour quelques comptes. Au-delà de quelques dizaines, un outil d’unfollow en masse fait vraiment gagner du temps.",
+    "caption": "Se désabonner à la main sur X, comparé à UnfollowX Pro",
+    "headers": [
+      "Tâche",
+      "À la main sur X",
+      "Avec UnfollowX Pro"
+    ],
+    "rows": [
+      [
+        "Voir qui vous suit en retour",
+        "Ouvrir chaque profil et chercher « Vous suit »",
+        "Chaque compte est marqué après une seule analyse en lecture seule"
+      ],
+      [
+        "Trouver les comptes inactifs",
+        "Ouvrir chaque profil et regarder le dernier post",
+        "Filtres 30 / 90 / 180 / 365 jours"
+      ],
+      [
+        "Se désabonner de 300 comptes",
+        "300 clics séparés (et confirmations)",
+        "Sélectionner un groupe, démarrer une seule fois"
+      ],
+      [
+        "Protéger les comptes importants",
+        "À vous de vous en souvenir",
+        "Liste blanche et règles de conservation, vérifiées avant chaque désabonnement"
+      ],
+      [
+        "Rythme",
+        "Aussi vite que vous cliquez",
+        "Délais aléatoires, pauses et limite quotidienne"
+      ],
+      [
+        "Trace des changements",
+        "Aucune",
+        "Historique avec dates, export CSV et Suivre à nouveau"
+      ],
+      [
+        "Fonctionne sur téléphone",
+        "Oui",
+        "Non, uniquement Chrome {minChrome}+ sur ordinateur"
+      ],
+      [
+        "Prix",
+        "Gratuit",
+        "Gratuit, sans abonnement payant ni formule premium"
+      ]
+    ],
+    "note": "Vous comparez les outils ? Voyez [les meilleurs outils d’unfollow en masse pour Twitter (X)](/blog/best-free-x-unfollow-tools-what-to-look-for) ou [toutes les alternatives à UnfollowX Pro](/alternatives), dont Circleboom. Envie de coller du code dans la console ? Lisez d’abord [ce que fait vraiment un script d’unfollow en masse pour Twitter](/blog/twitter-mass-unfollow-script-vs-extension)."
+  },
+  "protect": {
+    "eyebrow": "Protection",
+    "title": "Liste blanche et règles de conservation",
+    "paragraphs": [
+      "Cliquez sur le bouclier d’un compte pour l’ajouter à votre **liste blanche**. Les comptes de la liste blanche ne peuvent pas être sélectionnés et ne sont jamais retirés de vos abonnements, dans aucun mode, pas même avec « Tout désabonner ». Vous pouvez coller plusieurs identifiants ou liens de profil à la fois, ou importer une liste blanche depuis un fichier CSV ou texte et vérifier qui sera ajouté avant tout changement.",
+      "Les **règles de conservation** protègent des groupes entiers : comptes certifiés, comptes privés, comptes au-dessus d’un certain nombre d’abonnés, comptes dont le nom, l’identifiant ou la bio contient un mot-clé, et comptes suivis au cours des N derniers jours. Les deux protections sont revérifiées avant chaque désabonnement, même au milieu d’une session. Guide : [comment ajouter des comptes à la liste blanche avant de se désabonner](/blog/how-to-whitelist-accounts-before-unfollowing-on-x)."
+    ],
+    "shot": {
+      "alt": "Règles de conservation dans les Paramètres d’UnfollowX Pro, outil d’unfollow pour Twitter : garder les comptes certifiés, les comptes privés, les comptes au-dessus d’un nombre d’abonnés, les abonnements récents et les correspondances de mots-clés",
+      "caption": "Règles de conservation dans les Paramètres (interface réelle)"
+    }
+  },
+  "privacy": {
+    "eyebrow": "Confidentialité",
+    "title": "Pas de mot de passe. Vos listes restent sur votre ordinateur.",
+    "text": "UnfollowX Pro fonctionne dans la session X que vous utilisez déjà dans Chrome : il ne vous demande donc jamais votre mot de passe et ne se connecte jamais à votre place. Les analyses, les instantanés de vos abonnés, votre liste blanche, vos paramètres et votre historique sont conservés dans le stockage d’extension de Chrome, sur votre appareil, et ne sont pas envoyés au développeur. Les statistiques d’utilisation anonymes peuvent être désactivées dans les Paramètres, et un seul bouton supprime toutes les données de l’extension. Tous les détails sont dans la [politique de confidentialité](/privacy)."
+  },
+  "faq": {
+    "eyebrow": "Questions",
+    "title": "Unfollow en masse sur Twitter : FAQ",
+    "items": [
+      {
+        "id": "free",
+        "q": "UnfollowX Pro est-il gratuit ?",
+        "a": [
+          "Oui. Toutes les fonctionnalités sont gratuites, y compris le désabonnement en masse, les filtres, la liste blanche, les règles de conservation, l’historique et le CSV. Il n’y a ni période d’essai, ni abonnement payant, ni formule premium, ni informations de paiement à saisir."
+        ]
+      },
+      {
+        "id": "allowed",
+        "q": "A-t-on le droit de se désabonner en masse sur Twitter / X ?",
+        "a": [
+          "Se désabonner de comptes fait partie de l’usage normal de X, et faire le tri dans ses abonnements est autorisé. En revanche, les règles de X visent les abonnements et désabonnements agressifs, en masse ou sans discernement, ainsi que le « follow churn » (s’abonner puis se désabonner pour gagner des abonnés), et c’est X qui décide de ce qui est agressif. Lisez les [règles de X sur l’automatisation](https://help.x.com/en/rules-and-policies/x-automation) (consultées en décembre 2026) et faites votre tri à un rythme mesuré."
+        ]
+      },
+      {
+        "id": "safe",
+        "q": "Est-ce sans risque de se désabonner en masse sur X ?",
+        "a": [
+          "UnfollowX Pro est conçu pour garder un rythme mesuré : délais aléatoires entre les actions, pauses régulières, limite quotidienne glissante, repos quand X lui demande de ralentir et arrêt complet quand X vous demande de vérifier votre compte. Aucun outil ne peut garantir que X ne limitera jamais un compte : commencez donc avec la vitesse Sûre ou Équilibrée et arrêtez si X affiche un avertissement."
+        ]
+      },
+      {
+        "id": "per-day",
+        "q": "De combien de comptes puis-je me désabonner par jour ?",
+        "a": [
+          "UnfollowX Pro n’impose aucun plafond. La limite quotidienne des Paramètres est un réglage de rythme que vous contrôlez : {presetList} sur 24 heures glissantes (la vitesse par défaut est Équilibrée, avec {defaultDailyLimit}). Vous pouvez la modifier ou la désactiver. Quand la limite est atteinte, la session attend et reprend automatiquement. Le centre d’assistance de X décrit une [limite technique de 400 abonnements par jour](https://help.x.com/en/using-x/x-follow-limit) (consulté en décembre 2026) et ne donne pas de chiffre quotidien distinct pour les désabonnements. Plus de détails : [la limite de désabonnements par jour sur Twitter (X)](/blog/x-twitter-unfollow-limit-per-day)."
+        ]
+      },
+      {
+        "id": "password",
+        "q": "A-t-il besoin de mon mot de passe Twitter / X ?",
+        "a": [
+          "Non. L’extension fonctionne dans la session X déjà ouverte dans Chrome. Elle ne demande, n’enregistre et n’envoie jamais votre mot de passe, et elle n’a pas son propre système de comptes."
+        ]
+      },
+      {
+        "id": "domains",
+        "q": "Est-ce que ça marche sur twitter.com et x.com ?",
+        "a": [
+          "Oui. UnfollowX Pro fonctionne sur x.com comme sur twitter.com, avec la nouvelle interface web de X et avec l’ancienne. Il lui faut Chrome {minChrome} ou une version ultérieure sur ordinateur ; Chrome sur téléphone ne prend pas en charge les extensions."
+        ]
+      },
+      {
+        "id": "undo",
+        "q": "Puis-je annuler un désabonnement en masse ?",
+        "a": [
+          "Vous pouvez suivre à nouveau les comptes. L’Historique garde chaque compte retiré de vos abonnements par l’extension, avec les dates ; sélectionnez ceux que vous voulez retrouver et appuyez sur Suivre à nouveau. Cela rétablit l’abonnement lui-même, rien d’autre de l’ancien lien, et les comptes privés reçoivent une nouvelle demande d’abonnement."
+        ]
+      },
+      {
+        "id": "stop",
+        "q": "Puis-je mettre une session en pause ou l’arrêter en cours de route ?",
+        "a": [
+          "Oui. Mettez en pause, reprenez ou arrêtez depuis la fenêtre de l’extension ou le tableau de bord, ou appuyez sur Alt + Maj + S pour un arrêt d’urgence. Les sessions continuent en arrière-plan si vous changez d’onglet ou fermez la fenêtre de l’extension."
+        ]
+      },
+      {
+        "id": "mute",
+        "q": "Puis-je masquer des comptes au lieu de m’en désabonner ?",
+        "a": [
+          "Oui, depuis la version 7.4. Sélectionnez les comptes et appuyez sur Masquer dans la barre de sélection (ou sur la touche M). Vous continuez à les suivre, leurs posts et réponses disparaissent de votre fil, et ils ne sont pas prévenus. Le masquage suit le même rythme, les mêmes pauses et la même limite quotidienne que le désabonnement, et vous pouvez ne plus les masquer depuis l’onglet Masqués de l’Historique."
+        ]
+      }
+    ]
+  },
+  "guides": {
+    "eyebrow": "Guides associés",
+    "title": "En savoir plus avant un grand tri",
+    "note": "À voir aussi : [se désabonner de tout le monde d’un coup](/blog/how-to-unfollow-everyone-on-x), [trouver les comptes inactifs](/blog/how-to-find-inactive-accounts-on-x) et [voir qui s’est désabonné de vous](/x-follower-tracker)."
+  },
+  "cta": {
+    "title": "Désabonnez-vous en masse sur Twitter (X), à votre rythme.",
+    "text": "Gratuit pour toujours. D’abord une analyse en lecture seule, liste blanche toujours respectée, aucun mot de passe demandé.",
+    "secondary": "Voir toutes les fonctionnalités"
+  }
+}

@@ -42,9 +42,11 @@
 
 /* Localized tool pages (html[lang]): Devanagari needs room for vowel signs and
    Arabic must not get letter-spacing (it breaks the joining of letters). */
-html[lang='hi'] :is(h1, h2, h3), html[lang='ar'] :is(h1, h2, h3) { letter-spacing: 0; line-height: 1.3; }
+html:is([lang='hi'], [lang='ar'], [lang='ja']) :is(h1, h2, h3) { letter-spacing: 0; line-height: 1.3; }
 html[lang='hi'] :is(h1, h2, h3) { font-family: var(--font-sans); }
-html[lang='hi'] .eyebrow, html[lang='ar'] .eyebrow { letter-spacing: 0; text-transform: none; }
+html:is([lang='hi'], [lang='ar'], [lang='ja']) .eyebrow { letter-spacing: 0; text-transform: none; }
+/* Japanese has no spaces: break headings between phrases, and inside one only when it doesn't fit */
+html[lang='ja'] :is(h1, h2, h3, .eyebrow, .btn) { word-break: auto-phrase; line-break: strict; overflow-wrap: anywhere; }
 
 .locale-where { margin-block-start: var(--space-4); max-width: 60ch; color: var(--text); font-weight: 550; }
 

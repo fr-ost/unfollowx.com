@@ -1,0 +1,171 @@
+{
+  "meta": {
+    "title": "Qui ne me suit pas en retour sur Twitter (X) ? Outil gratuit",
+    "description": "Trouvez qui ne vous suit pas en retour sur Twitter (X) avec une extension Chrome gratuite : analyse en lecture seule, puis unfollow en masse à un rythme sûr."
+  },
+  "breadcrumbs": [
+    "Fonctionnalités",
+    "Vérification des non-abonnés"
+  ],
+  "eyebrow": "Vérification des non-abonnés sur Twitter / X",
+  "h1": [
+    "Se désabonner de ceux qui ne vous suivent pas sur Twitter (X) : ",
+    "vérification gratuite"
+  ],
+  "lead": "UnfollowX Pro vous montre qui ne vous suit pas en retour sur Twitter (X), après une seule analyse, en lecture seule, des comptes que vous suivez. Vous passez la liste en revue, vous protégez les comptes à garder, puis vous vous désabonnez des autres en masse, à un rythme sûr. Il est gratuit, sans formule payante ni inscription, et fonctionne dans Chrome ou Edge sur un ordinateur, pas sur téléphone.",
+  "points": [
+    "Utilise l’indicateur « Vous suit » de X pour chaque compte",
+    "Analyse en arrière-plan, environ une minute pour la plupart des listes",
+    "Les résultats restent dans le stockage d’extension de Chrome, sur votre ordinateur"
+  ],
+  "heroShot": {
+    "alt": "Vérification des non-abonnés sur Twitter : la fenêtre d’UnfollowX Pro après une analyse, avec 432 comptes qui ne vous suivent pas en retour et un bouton « Se désabonner des non-abonnés »",
+    "caption": "La fenêtre de l’extension juste après une analyse (interface réelle, compte d’exemple)"
+  },
+  "how": {
+    "eyebrow": "Comment fonctionne la vérification",
+    "title": "Trois chiffres, puis une liste prête à l’emploi.",
+    "paragraphs": [
+      "Vérifier les non-abonnés, c’est comparer les deux côtés de chaque relation : les comptes que vous suivez, et si chacun d’eux vous suit. UnfollowX Pro lit vos abonnements page par page dans la liste Abonnements de X, qui contient pour chaque compte l’indicateur « Vous suit » de X. Il n’y a donc rien à deviner, ni de deuxième liste à croiser.",
+      "À la fin de l’analyse, la fenêtre de l’extension affiche **Abonnements**, **Ne vous suivent pas** et **Réciproques**. **Trier et choisir** ouvre la liste complète dans le tableau de bord."
+    ],
+    "steps": [
+      {
+        "b": "Ouvrez x.com dans Chrome",
+        "span": "Avec une session ouverte sur le compte à vérifier. Aucun mot de passe n’est partagé."
+      },
+      {
+        "b": "Appuyez sur « Analyser mes abonnements »",
+        "span": "Dans la fenêtre d’UnfollowX Pro. L’analyse ne fait que lire."
+      },
+      {
+        "b": "Passez en revue « Ne vous suivent pas »",
+        "span": "Cherchez, filtrez et triez ; protégez qui vous voulez avec le bouclier."
+      },
+      {
+        "b": "Décidez",
+        "span": "Gardez, exportez en CSV, ou désabonnez-vous des comptes sélectionnés à votre rythme."
+      }
+    ]
+  },
+  "refine": {
+    "eyebrow": "Plus qu’une liste brute",
+    "title": "Transformez des centaines de non-abonnés en une liste courte et sensée.",
+    "intro": "La plupart des gens ne veulent pas se désabonner de tous les non-abonnés. Les médias, les experts et les créateurs suivent rarement en retour. Ces outils vous aident à trouver ceux que vous visez vraiment.",
+    "cards": [
+      {
+        "title": "Des filtres utiles",
+        "text": "Sans photo de profil, moins de 10 posts, moins de 50 abonnés, 10× plus d’abonnements que d’abonnés, certifiés, privés. Et aussi : nombre d’abonnés, rapport abonnements ÷ abonnés, date d’inscription, mots-clés de la bio et système d’écriture."
+      },
+      {
+        "title": "Inactifs et sans badge bleu",
+        "text": "Vérifiez quand chaque non-abonné a publié pour la dernière fois (30, 90, 180 jours ou un an) et voyez qui n’a pas de badge bleu. Les comptes illisibles sont listés à part, jamais devinés."
+      },
+      {
+        "title": "La protection d’abord",
+        "text": "Les comptes de la liste blanche et ceux couverts par vos règles de conservation (certifiés, privés, gros comptes, mots-clés, abonnements récents) ne peuvent être ni sélectionnés ni retirés de vos abonnements, dans aucun mode."
+      }
+    ]
+  },
+  "more": {
+    "eyebrow": "Avant de vous désabonner",
+    "title": "Tous les non-abonnés ne sont pas à retirer",
+    "intro": "Depuis la version 7.4, il existe des options plus douces pour les comptes sur lesquels vous hésitez.",
+    "cards": [
+      {
+        "title": "Suggérés : commencez par les cas les plus clairs",
+        "text": "L’onglet Suggérés classe les comptes dont il vaut le plus la peine de se désabonner, comme les non-abonnés qui ne publient plus ou semblent abandonnés, et indique pourquoi pour chacun. Rien n’est sélectionné à votre place."
+      },
+      {
+        "title": "Masquer à la place",
+        "text": "Continuez à suivre un compte qui ne vous suit pas en retour, mais ne voyez plus ses posts. Masquez votre sélection dans une session à rythme contrôlé, et revenez en arrière quand vous voulez depuis l’Historique."
+      },
+      {
+        "title": "Continuer à lire après le désabonnement",
+        "text": "Si « Continuer à lire les comptes dont vous vous désabonnez » est activé, chaque compte est ajouté à une liste X privée avant le désabonnement : vous pouvez donc toujours le lire là-bas."
+      }
+    ]
+  },
+  "methods": {
+    "eyebrow": "Vos options",
+    "title": "Vérifier avec un outil ou à la main",
+    "paragraphs": [
+      "Vous pouvez toujours regarder la mention **Vous suit** sur chaque profil, ou comparer les fichiers d’abonnements et d’abonnés de votre [archive de données X](https://help.x.com/en/managing-your-account/accessing-your-x-data). Les deux méthodes sont gratuites et exactes, mais elles deviennent lentes au-delà d’une centaine de comptes, et aucune n’est facile à refaire.",
+      "Un outil de vérification fait la même comparaison en une minute et vous permet d’agir sur le résultat. Notre guide étape par étape présente les trois méthodes : [comment voir qui ne vous suit pas en retour sur X](/blog/how-to-see-who-doesnt-follow-you-back-on-x)."
+    ],
+    "shot": {
+      "alt": "Page Abonnements du tableau de bord d’UnfollowX Pro : onglet « Ne vous suivent pas », filtres rapides, liste de comptes avec abonnés, posts et date d’inscription, boucliers de la liste blanche et une barre pour enregistrer, garder ou exporter les comptes sélectionnés, ou s’en désabonner",
+      "caption": "Page Abonnements : onglet « Ne vous suivent pas », filtres et sélection (comptes d’exemple)"
+    }
+  },
+  "bulk": {
+    "eyebrow": "Étape suivante",
+    "title": "Désabonnez-vous de ces comptes en masse",
+    "paragraphs": [
+      "Quand la liste vous convient, appuyez sur **Se désabonner de N non-abonnés** dans la fenêtre de l’extension, ou sélectionnez des comptes précis dans le tableau de bord et désabonnez-vous seulement de ceux-là. Les comptes de la liste blanche et ceux couverts par une règle de conservation sont ignorés automatiquement.",
+      "La session travaille en arrière-plan avec des délais aléatoires, des pauses et une limite quotidienne ({defaultDailyLimit} par défaut). Elle se repose si X lui demande de ralentir et s’arrête si X vous demande une vérification. Vous pouvez la mettre en pause ou l’arrêter à tout moment. Voyez comment ça marche sur la page [se désabonner en masse sur Twitter](/mass-unfollow-twitter), ou lisez le [guide étape par étape du désabonnement en masse](/blog/how-to-mass-unfollow-accounts-on-x) avant une grande session."
+    ],
+    "shot": {
+      "alt": "Se désabonner en masse des non-abonnés sur Twitter (X) : la fenêtre d’UnfollowX Pro pendant une session à rythme contrôlé, 127 désabonnements sur 408, avec Pause et Arrêter",
+      "caption": "Désabonnement des non-abonnés, à rythme contrôlé (interface réelle, compte d’exemple)"
+    },
+    "warning": "X applique ses propres limites et règles à chaque compte : aucun outil ne peut donc garantir que X ne limitera jamais un compte. Commencez avec la vitesse Sûre ou Équilibrée et arrêtez si X affiche un avertissement."
+  },
+  "faq": {
+    "eyebrow": "Questions",
+    "title": "À propos de la vérification des non-abonnés",
+    "items": [
+      {
+        "id": "accurate",
+        "q": "La vérification des non-abonnés est-elle fiable ?",
+        "a": [
+          "Elle utilise l’indicateur « Vous suit » de X pour chaque compte que vous suivez, lu dans la même liste Abonnements que celle du site de X. Si X renvoie une liste incomplète, relancez l’analyse avant d’agir. Les résultats sont un instantané du moment de l’analyse."
+        ]
+      },
+      {
+        "id": "read-only",
+        "q": "La vérification me désabonne-t-elle de quelqu’un ?",
+        "a": [
+          "Non. L’analyse est en lecture seule. Rien ne change sur votre compte tant que vous n’avez pas sélectionné des comptes et lancé une action vous-même."
+        ]
+      },
+      {
+        "id": "size",
+        "q": "Est-ce que ça marche avec un grand nombre d’abonnements ?",
+        "a": [
+          "Oui. UnfollowX Pro n’impose aucun plafond à la taille de la liste. Les très grandes listes sont simplement plus longues à lire, et la disponibilité de X peut jouer sur la vitesse de ses réponses."
+        ]
+      },
+      {
+        "id": "free",
+        "q": "La vérification est-elle gratuite ?",
+        "a": [
+          "Oui, comme toutes les fonctionnalités d’UnfollowX Pro. Pas d’abonnement payant, pas de formule premium, pas de frais par vérification."
+        ]
+      },
+      {
+        "id": "mobile",
+        "q": "Puis-je voir qui ne me suit pas en retour sur mon téléphone ?",
+        "a": [
+          "Pas avec UnfollowX Pro : c’est une extension Chrome pour ordinateur. Les résultats valent pour votre compte partout : vous pouvez donc faire le tri sur un ordinateur et continuer à utiliser X sur mobile."
+        ]
+      },
+      {
+        "id": "first",
+        "q": "De quels non-abonnés me désabonner en premier ?",
+        "a": [
+          "Commencez par l’onglet Suggérés de la page Abonnements. Il classe les comptes dont il vaut le plus la peine de se désabonner, comme ceux qui ne vous suivent pas en retour et ne publient plus ou semblent abandonnés, et indique pourquoi pour chacun. Votre liste blanche et vos règles de conservation s’appliquent toujours, et rien n’est sélectionné à votre place."
+        ]
+      }
+    ]
+  },
+  "guides": {
+    "eyebrow": "Guides associés",
+    "title": "En savoir plus"
+  },
+  "cta": {
+    "title": "Découvrez qui ne vous suit pas en retour.",
+    "text": "Gratuit pour toujours. Analyse en lecture seule. Pas de mot de passe, pas d’abonnement payant, rien à débloquer avec une formule premium.",
+    "secondary": "Voir toutes les fonctionnalités"
+  }
+}

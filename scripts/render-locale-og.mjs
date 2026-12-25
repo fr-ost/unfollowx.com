@@ -77,12 +77,14 @@ function shorten(text, lang) {
   const sentence = clean.match(lang === 'ja' ? /^.{15,}?。/u : /^.{20,}?[.!?।؟](?=\s|$)/u)?.[0];
   if (sentence && sentence.length <= max) return sentence;
   if (clean.length <= max) return clean;
+  // Japanese has no spaces to cut at: end after the last complete clause.
+  if (lang === 'ja') return `${clean.slice(0, max).replace(/、[^、]*$/, '')}…`;
   return `${clean.slice(0, max).replace(/\s+\S*$/, '')}…`;
 }
 
 function cardHtml({ lang, dir, eyebrow, title, subtitle, note }) {
   const complex = ['hi', 'ar', 'ja'].includes(lang); // more line height, no letter spacing
-  const length = lang === 'ja' ? title.length * 1.8 : title.length; // full-width characters
+  const length = lang === 'ja' ? title.length * 2 : title.length; // full-width characters
   const titleSize = length > 70 ? 54 : length > 48 ? 62 : 72;
   return `<!doctype html><html lang="${lang}" dir="${dir}"><head><meta charset="utf-8"><style>${FONT_CSS}
   * { box-sizing: border-box; margin: 0; }
@@ -97,7 +99,7 @@ function cardHtml({ lang, dir, eyebrow, title, subtitle, note }) {
   .brand i { font-style: normal; font-family: Inter; font-size: 16px; letter-spacing: 3px; padding: 6px 10px; border-radius: 8px; background: rgba(139,147,255,.18); color: #b7bdff; }
   .main { position: relative; display: flex; flex-direction: column; gap: 22px; max-width: 1040px; }
   .eyebrow { align-self: flex-start; font-size: 20px; ${complex ? '' : 'letter-spacing: 2.5px; text-transform: uppercase;'} color: #7ee2b8; padding: 8px 16px; border-radius: 999px; border: 1.5px solid rgba(126,226,184,.4); background: rgba(18,184,134,.12); }
-  .title { font-family: Bricolage, BricolageExt, NotoDeva, NotoArab, NotoJP, sans-serif; font-weight: 700; font-size: ${titleSize}px; line-height: ${complex ? 1.3 : 1.04}; ${complex ? '' : 'letter-spacing: -2.5px;'} color: #fff; }
+  .title { font-family: Bricolage, BricolageExt, NotoDeva, NotoArab, NotoJP, sans-serif; font-weight: 700; font-size: ${titleSize}px; line-height: ${complex ? 1.3 : 1.04}; ${complex ? '' : 'letter-spacing: -2.5px;'} color: #fff; text-wrap: balance;${lang === 'ja' ? ' word-break: auto-phrase;' : ''} }
   .sub { font-size: 28px; line-height: ${complex ? 1.6 : 1.4}; color: #a8b1c8; max-width: 980px; }
   .foot { position: relative; display: flex; justify-content: space-between; align-items: center; gap: 24px; font-size: 20px; color: #a8b1c8; white-space: nowrap; }
   .foot span:first-child { direction: ltr; }

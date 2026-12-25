@@ -1,0 +1,87 @@
+{
+  "_note": "Header, mobile menu and footer labels for the localized pages.",
+  "skip": "Zum Inhalt springen",
+  "homeAria": "Startseite von UnfollowX Pro",
+  "navMain": "Hauptmenü",
+  "navMobile": "Mobiles Menü",
+  "nav": {
+    "features": "Funktionen",
+    "massUnfollow": "Massen-Entfolgen",
+    "tracker": "Wer entfolgt mir?",
+    "guides": "Anleitungen",
+    "blog": "Blog",
+    "faq": "FAQ",
+    "setup": "Einrichtung"
+  },
+  "themeToggle": "Dunklen Modus ein- oder ausschalten",
+  "themeTitle": "Zwischen hellem und dunklem Design wechseln",
+  "ctaFull": "Zu Chrome hinzufügen, gratis",
+  "ctaShort": "Für Chrome holen",
+  "menuOpen": "Menü öffnen",
+  "menuClose": "Menü schließen",
+  "mobileCta": "Zu Chrome hinzufügen, für immer gratis",
+  "opensStore": "(öffnet den Chrome Web Store in einem neuen Tab)",
+  "darkTheme": "Zum dunklen Design wechseln",
+  "lightTheme": "Zum hellen Design wechseln",
+  "mobileNote": "Für immer kostenlos · Kein Abo · Keine Premium-Version",
+  "send": {
+    "button": "An meinen Computer senden",
+    "short": "An PC senden",
+    "copy": "Link kopieren",
+    "copied": "Link kopiert",
+    "email": "Per E-Mail an mich",
+    "note": "UnfollowX Pro ist kostenlos und läuft in Chrome oder Edge am Computer. Auf dem Handy läuft es nicht.",
+    "store": "Im Chrome Web Store ansehen"
+  },
+  "edge": {
+    "cta": "Zu Edge hinzufügen: gratis",
+    "short": "Für Edge holen",
+    "also": "Auch bei Microsoft Edge Add-ons",
+    "opens": "(öffnet Microsoft Edge Add-ons in einem neuen Tab)"
+  },
+  "footer": {
+    "blurb": "Eine kostenlose Chrome-Erweiterung zum Massen-Entfolgen auf Twitter (X): Finde Nicht-Follower, verfolge Änderungen bei deinen Followern und entfolge vielen Konten auf einmal, in sicherem Tempo. Für immer kostenlos, ohne Premium-Version.",
+    "columns": {
+      "tools": "Tools für Twitter (X)",
+      "product": "Produkt",
+      "learn": "Wissen",
+      "company": "Unternehmen"
+    },
+    "links": {
+      "massUnfollow": "Massen-Entfolgen auf Twitter",
+      "checker": "Nicht-Followern entfolgen",
+      "tracker": "Sehen, wer dir entfolgt ist",
+      "alternatives": "Alternativen zu Entfolgen-Tools",
+      "circleboom": "Alternative zu Circleboom",
+      "howToUnfollow": "So entfolgst du auf Twitter",
+      "features": "Funktionen",
+      "howItWorks": "So funktioniert es",
+      "setup": "Einrichtung",
+      "video": "Video-Anleitung",
+      "changelog": "Änderungsprotokoll",
+      "store": "Chrome Web Store",
+      "guides": "Anleitungen",
+      "blog": "Blog",
+      "faq": "FAQ",
+      "promise": "Versprechen: für immer kostenlos",
+      "about": "Über UnfollowX Pro",
+      "privacy": "Datenschutzerklärung",
+      "contact": "Kontakt & Support",
+      "telegram": "Support per Telegram",
+      "email": "Support per E-Mail",
+      "analytics": "Analyse-Einstellungen"
+    },
+    "languages": "Auch verfügbar auf",
+    "productOf": "Ein Produkt von",
+    "promise": "Für immer kostenlos. Kein Abo. Keine Bezahlschranke.",
+    "independent": "UnfollowX Pro ist unabhängig und nicht mit X Corp. verbunden. X und Twitter sind Marken ihrer jeweiligen Inhaber.",
+    "englishPages": "Seiten ohne Übersetzung öffnen sich auf Englisch."
+  },
+  "consent": {
+    "title": "Hilfst du mit, diese Website zu verbessern?",
+    "text": "Wir nutzen Google Analytics und Microsoft Clarity (Heatmaps und Sitzungsaufzeichnungen), um Besuche und Klicks auf „Zu Chrome hinzufügen“ zu verstehen. Mit „Analyse erlauben“ lässt du Analyse-Cookies zu. Solange du nichts auswählst, werden keine Analyse-Cookies gesetzt, und beide Dienste erhalten nur Messungen ohne Cookies. „Ablehnen“ schaltet beide für diese Website aus. Du kannst deine Meinung jederzeit unten in der Fußzeile ändern. Diese Auswahl gilt für die Website, nicht für die Erweiterung.",
+    "details": "Details",
+    "decline": "Ablehnen",
+    "accept": "Analyse erlauben"
+  }
+}
