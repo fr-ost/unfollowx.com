@@ -57,6 +57,7 @@
       "features": "Features",
       "howItWorks": "How it works",
       "setup": "Setup guide",
+      "video": "Video walkthrough",
       "changelog": "Changelog",
       "store": "Chrome Web Store",
       "guides": "How-to guides",
@@ -75,5 +76,12 @@
     "promise": "Free forever. No subscription. No premium paywall.",
     "independent": "UnfollowX Pro is independent and not affiliated with X Corp. X and Twitter are trademarks of their owners.",
     "englishPages": "Pages without a translation open in English."
+  },
+  "consent": {
+    "title": "Help improve this website?",
+    "text": "We use Google Analytics and Microsoft Clarity (heatmaps and session replays) to understand visits and clicks on “Add to Chrome”. Accept to allow analytics cookies. Until you choose, no analytics cookies are set and both only receive cookieless measurements. Decline turns both off for this site. You can change your mind any time from the footer. This choice is about the website, not the extension.",
+    "details": "Details",
+    "decline": "Decline",
+    "accept": "Accept analytics"
   }
 }

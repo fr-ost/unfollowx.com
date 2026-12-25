@@ -3,6 +3,7 @@
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { useEffect, useState } from 'react';
+import { useUiLabels } from '@/components/UiLabels';
 import { canTrack, getConsent, hasStoredChoice, MANUAL_PAGE_VIEWS, onConsentChange, pagePath, sendPageView, setConsent, track, trackAiReferral } from '@/lib/analytics';
 
 // Store hostname → value of the `store` parameter on chrome_install_click.
@@ -59,6 +60,7 @@ function handleClick(event) {
 }
 
 export default function Analytics() {
+  const { consent: t } = useUiLabels();
   const pathname = usePathname();
   const [showBanner, setShowBanner] = useState(false);
 
@@ -81,7 +83,7 @@ export default function Analytics() {
     if (MANUAL_PAGE_VIEWS) sendPageView(pathname);
   }, [pathname]);
 
-  if (!showBanner) return null;
+  if (!showBanner || !t) return null;
 
   const choose = (value) => {
     setConsent(value);
@@ -90,15 +92,11 @@ export default function Analytics() {
 
   return (
     <section className="consent" role="region" aria-labelledby="consent-title">
-      <h2 id="consent-title">Help improve this website?</h2>
-      <p>
-        We use Google Analytics and Microsoft Clarity (heatmaps and session replays) to understand visits and clicks on “Add to Chrome”.
-        Accept to allow analytics cookies. Until you choose, no analytics cookies are set and both only receive cookieless measurements;
-        Decline turns both off for this site. You can change your mind any time from the footer. This choice is about the website, not the extension. <Link href="/privacy#website">Details</Link>
-      </p>
+      <h2 id="consent-title">{t.title}</h2>
+      <p>{t.text} <Link href="/privacy#website">{t.details}</Link></p>
       <div className="cta-row">
-        <button type="button" className="btn btn-secondary btn-sm" onClick={() => choose('denied')}>Decline</button>
-        <button type="button" className="btn btn-secondary btn-sm" onClick={() => choose('granted')}>Accept analytics</button>
+        <button type="button" className="btn btn-secondary btn-sm" onClick={() => choose('denied')}>{t.decline}</button>
+        <button type="button" className="btn btn-secondary btn-sm" onClick={() => choose('granted')}>{t.accept}</button>
       </div>
     </section>
   );

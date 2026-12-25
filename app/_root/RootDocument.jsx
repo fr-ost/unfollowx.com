@@ -77,7 +77,7 @@ const siteGraph = {
 export default function RootDocument({ lang = 'en', dir = 'ltr', locale = null, children }) {
   const frame = getFrame(locale || 'en');
   const labels = locale ? frame : null;
-  const uiLabels = { send: frame.send, edge: frame.edge };
+  const uiLabels = { send: frame.send, edge: frame.edge, consent: frame.consent };
   const localTools = locale ? hasToolPages(locale) : false;
   return (
     <html lang={lang} dir={dir} data-theme="light" data-scroll-behavior="smooth" className={`${inter.variable} ${bricolage.variable}`} suppressHydrationWarning>

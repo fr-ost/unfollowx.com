@@ -76,5 +76,12 @@
     "promise": "Grátis para sempre. Sem assinatura. Sem recursos bloqueados por pagamento.",
     "independent": "O UnfollowX Pro é independente e não é afiliado à X Corp. X e Twitter são marcas de seus respectivos donos.",
     "englishPages": "Páginas sem tradução abrem em inglês."
+  },
+  "consent": {
+    "title": "Quer ajudar a melhorar este site?",
+    "text": "Usamos o Google Analytics e o Microsoft Clarity (mapas de calor e gravações de sessão) para entender as visitas e os cliques em “Adicionar ao Chrome”. Aceite para permitir cookies de análise. Até você escolher, nenhum cookie de análise é gravado e os dois só recebem medições sem cookies. Recusar desativa ambos neste site. Você pode mudar de ideia a qualquer momento no rodapé. Essa escolha é sobre o site, não sobre a extensão.",
+    "details": "Detalhes (em inglês)",
+    "decline": "Recusar",
+    "accept": "Aceitar análise"
   }
 }

@@ -76,5 +76,12 @@
     "promise": "Gratis selamanya. Tanpa langganan. Tanpa paywall premium.",
     "independent": "UnfollowX Pro adalah produk independen dan tidak berafiliasi dengan X Corp. X dan Twitter adalah merek dagang milik pemiliknya masing-masing.",
     "englishPages": "Halaman yang belum diterjemahkan akan terbuka dalam bahasa Inggris."
+  },
+  "consent": {
+    "title": "Bantu kami memperbaiki situs web ini?",
+    "text": "Kami memakai Google Analytics dan Microsoft Clarity (peta panas dan rekaman sesi) untuk memahami kunjungan dan klik pada “Tambahkan ke Chrome”. Terima untuk mengizinkan cookie analitik. Sebelum Anda memilih, tidak ada cookie analitik yang dipasang dan keduanya hanya menerima pengukuran tanpa cookie. Tolak akan menonaktifkan keduanya di situs ini. Anda bisa mengubah pilihan kapan saja dari bagian bawah halaman. Pilihan ini untuk situs web, bukan untuk ekstensi.",
+    "details": "Detail (dalam bahasa Inggris)",
+    "decline": "Tolak",
+    "accept": "Terima analitik"
   }
 }

@@ -425,7 +425,7 @@
   animation: consent-in var(--dur-4) var(--ease-out) both;
 }
 @keyframes consent-in { from { opacity: 0; transform: translateY(16px); } }
-.consent h2 { font-family: var(--font-sans); font-size: .9375rem; letter-spacing: -.01em; font-weight: 650; }
+.consent h2 { font-family: var(--font-sans); font-size: .9375rem; letter-spacing: -.01em; font-weight: 650; line-height: 1.35; }
 .consent p { margin-top: 6px; font-size: .8125rem; line-height: 1.6; color: var(--text-2); }
 .consent p a { color: var(--accent-text); text-decoration: underline; text-underline-offset: 2px; }
 .consent .cta-row { margin-top: 14px; gap: 8px; }
