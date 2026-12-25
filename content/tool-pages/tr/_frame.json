@@ -33,6 +33,12 @@
     "note": "UnfollowX Pro ücretsizdir ve bilgisayarda Chrome veya Edge'de çalışır. Telefonda çalışmaz.",
     "store": "Chrome Web Store'da gör"
   },
+  "edge": {
+    "cta": "Edge'e ekle: ücretsiz",
+    "short": "Edge'e ekle",
+    "also": "Microsoft Edge Add-ons'ta da var",
+    "opens": "(Microsoft Edge Add-ons'u yeni sekmede açar)"
+  },
   "footer": {
     "blurb": "Twitter (X) üzerinde toplu takipten çıkmak için ücretsiz bir Chrome eklentisi: takip etmeyenleri bul, takipçi değişikliklerini izle ve güvenli bir hızda toplu takipten çık. Sonsuza dek ücretsiz, premium plan yok.",
     "columns": {

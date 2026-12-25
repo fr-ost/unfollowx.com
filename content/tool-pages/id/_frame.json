@@ -33,6 +33,12 @@
     "note": "UnfollowX Pro gratis dan berjalan di Chrome atau Edge di komputer. Tidak bisa dijalankan di ponsel.",
     "store": "Lihat di Chrome Web Store"
   },
+  "edge": {
+    "cta": "Tambahkan ke Edge: gratis",
+    "short": "Tambah ke Edge",
+    "also": "Juga tersedia di Microsoft Edge Add-ons",
+    "opens": "(membuka Microsoft Edge Add-ons di tab baru)"
+  },
   "footer": {
     "blurb": "Ekstensi Chrome gratis untuk unfollow massal di Twitter (X): temukan yang tidak mengikuti balik, lacak perubahan pengikut, dan unfollow sekaligus dengan kecepatan aman. Gratis selamanya, tanpa paket premium.",
     "columns": {

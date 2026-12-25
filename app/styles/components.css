@@ -599,3 +599,6 @@
   width: max-content; max-width: calc(100vw - 32px); padding: 10px; border-radius: var(--radius-md);
   background: var(--surface); border: 1px solid var(--border-strong); box-shadow: var(--shadow-lg);
 }
+.also-edge { margin-top: var(--space-3); font-size: .875rem; }
+.also-edge a { color: var(--text-2); text-decoration: underline; text-underline-offset: 3px; }
+.also-edge a:hover { color: var(--text); }

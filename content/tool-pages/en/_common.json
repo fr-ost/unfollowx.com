@@ -13,7 +13,7 @@
     ],
     "platform": [
       "Platform",
-      "Google Chrome {minChrome} or later on desktop"
+      "Google Chrome {minChrome} or later, or Microsoft Edge, on a computer"
     ],
     "connect": [
       "How it connects",

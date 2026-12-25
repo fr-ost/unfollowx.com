@@ -3,7 +3,7 @@ import { notFound } from 'next/navigation';
 import '@/app/styles/locale.css';
 import FaqAccordion from '@/components/FaqAccordion';
 import Icon from '@/components/Icon';
-import InstallLink from '@/components/InstallLink';
+import InstallLink, { AlsoOnEdge } from '@/components/InstallLink';
 import JsonLd from '@/components/JsonLd';
 import Screenshot from '@/components/Screenshot';
 import { LANGUAGE_ALTERNATES, LOCALES, LOCALE_SLUGS, getLocale, headingCase } from '@/lib/i18n';
@@ -76,6 +76,7 @@ export default async function LocalePage({ params }) {
           <div className="cta-row">
             <InstallLink location={loc('hero')} size="lg">{l.ui.cta}</InstallLink>
           </div>
+          <AlsoOnEdge location={loc('hero')} />
           <ul className="locale-trust" role="list">
             {l.ui.trust.map((t) => <li key={t}><Icon name="check" strokeWidth={2.4} />{t}</li>)}
           </ul>

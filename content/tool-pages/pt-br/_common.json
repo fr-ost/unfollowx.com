@@ -13,7 +13,7 @@
     ],
     "platform": [
       "Plataforma",
-      "Google Chrome {minChrome} ou mais recente no computador"
+      "Google Chrome {minChrome} ou mais recente, ou Microsoft Edge, no computador"
     ],
     "connect": [
       "Como se conecta",

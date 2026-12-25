@@ -2,7 +2,7 @@ import Link from 'next/link';
 import Icon from '@/components/Icon';
 import InstallLink from '@/components/InstallLink';
 import { ConsentSettingsButton } from '@/components/Analytics';
-import { CONTACT_EMAIL, PUBLISHER, STORE_URL, TELEGRAM_URL } from '@/lib/site';
+import { CONTACT_EMAIL, EDGE_STORE_URL, PUBLISHER, STORE_URL, TELEGRAM_URL } from '@/lib/site';
 import { LOCALES } from '@/lib/i18n';
 
 // Footer columns as [label key, href]. English labels are the defaults; the
@@ -20,6 +20,7 @@ const EN_LINKS = {
   setup: 'Setup guide',
   changelog: 'Changelog',
   store: 'Chrome Web Store',
+  edgeStore: 'Microsoft Edge Add-ons',
   guides: 'How-to guides',
   blog: 'Blog',
   faq: 'FAQ',
@@ -35,7 +36,7 @@ const EN_COLUMNS = { tools: 'Twitter (X) tools', product: 'Product', learn: 'Lea
 
 const columns = (tool) => [
   { key: 'tools', links: [['massUnfollow', tool('mass-unfollow-twitter')], ['checker', tool('twitter-non-followers-checker')], ['tracker', tool('x-follower-tracker')], ['alternatives', '/alternatives'], ['circleboom', '/alternatives/circleboom'], ['howToUnfollow', '/blog/how-to-unfollow-on-twitter']] },
-  { key: 'product', links: [['features', '/features'], ['howItWorks', '/#how-it-works'], ['setup', '/setup'], ['changelog', '/changelog'], ['store', STORE_URL]] },
+  { key: 'product', links: [['features', '/features'], ['howItWorks', '/#how-it-works'], ['setup', '/setup'], ['changelog', '/changelog'], ['store', STORE_URL], ['edgeStore', EDGE_STORE_URL]] },
   { key: 'learn', links: [['guides', '/guides'], ['blog', '/blog'], ['faq', '/faq'], ['promise', '/#free-forever']] },
   { key: 'company', links: [['about', '/about'], ['privacy', '/privacy'], ['contact', '/faq#support'], ['telegram', TELEGRAM_URL], ['email', `mailto:${CONTACT_EMAIL}`]] }
 ];
@@ -68,7 +69,7 @@ export default function SiteFooter({ locale = null, labels = null, localTools = 
                 return (
                   <li key={key}>
                     {external ? (
-                      href === STORE_URL ? (
+                      href === STORE_URL || href === EDGE_STORE_URL ? (
                         <a href={href} target="_blank" rel="noopener" data-install="" data-location="footer_links">{label}</a>
                       ) : (
                         <a href={href} {...(href.startsWith('http') ? { target: '_blank', rel: 'noopener' } : {})}>{label}</a>

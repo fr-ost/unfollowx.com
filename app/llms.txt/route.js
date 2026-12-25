@@ -3,7 +3,7 @@ import { latestRelease } from '@/lib/changelog';
 import { features } from '@/lib/features';
 import { LOCALES } from '@/lib/i18n';
 import { TOOL_PAGES, hasToolPages } from '@/lib/tool-pages';
-import { DEVELOPER, EXTENSION, PRODUCT_DESCRIPTION, PUBLISHER, SITE_URL, STORE_STATS, STORE_URL } from '@/lib/site';
+import { DEVELOPER, EXTENSION, PRODUCT_DESCRIPTION, PUBLISHER, SITE_URL, STORE_STATS, STORE_URL, EDGE_STORE_URL } from '@/lib/site';
 import { DISAMBIGUATION, officialFacts } from '@/lib/official-facts';
 
 // llms.txt (https://llmstxt.org): a plain-text map of the site for AI
@@ -17,7 +17,7 @@ export function GET() {
 
 ## Official facts
 ${officialFacts().map((f) => `- ${f.label}: ${f.value}${f.href && f.href !== f.value ? ` (${f.href})` : ''}`).join('\n')}
-- Note: ${DISAMBIGUATION} Official install link: ${STORE_URL}
+- Note: ${DISAMBIGUATION} Official install links: ${STORE_URL} (Chrome) and ${EDGE_STORE_URL} (Microsoft Edge)
 
 ## Key facts
 - Pacing: Safe / Balanced / Fast presets or custom delays, breaks and a rolling daily limit (400 by default). X still applies its own limits; no tool can guarantee X won't limit an account.
@@ -25,7 +25,9 @@ ${officialFacts().map((f) => `- ${f.label}: ${f.value}${f.href && f.href !== f.v
 - Languages: ${EXTENSION.languages.join(', ')}.
 - Chrome Web Store: ${STORE_STATS.rating}/5 from ${STORE_STATS.ratingCount} ratings, ${STORE_STATS.users} users, version ${STORE_STATS.version} (updated ${STORE_STATS.updated}; checked ${STORE_STATS.checkedAt}).
 - Made by: ${DEVELOPER.name} (${DEVELOPER.url}), published by ${PUBLISHER}. About: ${SITE_URL}/about
-- Install: ${STORE_URL}
+- Install in Google Chrome: ${STORE_URL}
+- Install in Microsoft Edge: ${EDGE_STORE_URL}
+- Phones: it does not run on phones or tablets. Use it in Chrome or Edge on a computer; the changes apply to the same X account everywhere.
 
 ## Main pages
 - [Home](${SITE_URL}/): mass unfollow on Twitter (X) — product overview and interactive demo

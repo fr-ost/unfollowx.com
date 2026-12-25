@@ -6,7 +6,7 @@ import FaqAccordion from '@/components/FaqAccordion';
 import ArticleCard from '@/components/ArticleCard';
 import CtaBand from '@/components/CtaBand';
 import Icon from '@/components/Icon';
-import InstallLink from '@/components/InstallLink';
+import InstallLink, { AlsoOnEdge } from '@/components/InstallLink';
 import JsonLd from '@/components/JsonLd';
 import Screenshot from '@/components/Screenshot';
 import SupportBox from '@/components/SupportBox';
@@ -148,6 +148,7 @@ export default function HomePage() {
               <InstallLink location="hero" size="lg">Add to Chrome — It’s Free</InstallLink>
               <Link className="btn btn-secondary btn-lg" href="/mass-unfollow-twitter" data-cta="How mass unfollow works" data-cta-location="hero">How mass unfollow works <Icon name="arrowRight" className="btn-arrow" /></Link>
             </div>
+            <AlsoOnEdge location="hero" />
             <StoreRating location="hero" className="hero-rating" />
             <ul className="hero-trust" role="list">
               {trust.map((item) => <li key={item}><Icon name="check" strokeWidth={2.4} />{item}</li>)}
@@ -164,7 +165,7 @@ export default function HomePage() {
         <div className="container fact-inner">
           <span><Icon name="globe" />Works on x.com &amp; twitter.com</span>
           <span><Icon name="refresh" />New and classic X layouts</span>
-          <span><Icon name="monitor" />Chrome 116+ on desktop</span>
+          <span><Icon name="monitor" />Chrome 116+ or Edge on a computer</span>
           <span><Icon name="book" />7 interface languages</span>
           <span><Icon name="moon" />Light &amp; dark themes</span>
         </div>
@@ -298,7 +299,7 @@ export default function HomePage() {
             <li className="card step">
               <span className="step-num">01</span>
               <h3>Install UnfollowX Pro</h3>
-              <p>Add it from the Chrome Web Store. No account to create, no password to share.</p>
+              <p>Add it from the Chrome Web Store or Microsoft Edge Add-ons. No account to create, no password to share.</p>
               <div className="step-visual sv-install" aria-hidden="true"><span className="sv-btn"><Icon name="install" />Add to Chrome</span><span className="sv-ok"><Icon name="checkCircle" />Added</span></div>
             </li>
             <li className="card step">

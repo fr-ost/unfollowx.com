@@ -33,6 +33,12 @@
     "note": "UnfollowX Pro مجاني ويعمل في Chrome أو Edge على الكمبيوتر. ولا يعمل على الهاتف.",
     "store": "عرض في Chrome Web Store"
   },
+  "edge": {
+    "cta": "أضِف إلى Edge: مجانًا",
+    "short": "أضِف إلى Edge",
+    "also": "متوفر أيضًا على Microsoft Edge Add-ons",
+    "opens": "(يفتح Microsoft Edge Add-ons في علامة تبويب جديدة)"
+  },
   "footer": {
     "blurb": "إضافة مجانية لـ Chrome لإلغاء المتابعة الجماعي على Twitter (X): اعرف من لا يتابعك، وتتبّع تغيّرات متابعيك، وألغِ المتابعة بالجملة بوتيرة آمنة. مجانية للأبد، بلا باقة مميزة.",
     "columns": {

@@ -13,7 +13,7 @@
     ],
     "platform": [
       "Platform",
-      "Masaüstünde Google Chrome {minChrome} veya üzeri"
+      "Bilgisayarda Google Chrome {minChrome} veya üzeri ya da Microsoft Edge"
     ],
     "connect": [
       "Nasıl bağlanır",

@@ -5,7 +5,8 @@ import { usePathname } from 'next/navigation';
 import { useEffect, useState } from 'react';
 import { canTrack, getConsent, hasStoredChoice, MANUAL_PAGE_VIEWS, onConsentChange, pagePath, sendPageView, setConsent, track, trackAiReferral } from '@/lib/analytics';
 
-const STORE_HOST = 'chromewebstore.google.com';
+// Store hostname → value of the `store` parameter on chrome_install_click.
+const STORES = { 'chromewebstore.google.com': 'chrome', 'microsoftedge.microsoft.com': 'edge' };
 
 function linkText(el) {
   let text = '';
@@ -32,13 +33,15 @@ function handleClick(event) {
   if (url.protocol !== 'http:' && url.protocol !== 'https:') return; // skip mailto:, tel: (no emails in events)
 
   // One event per interaction: install clicks are never also counted as outbound/nav.
-  const isStoreListing = url.hostname === STORE_HOST && !url.pathname.endsWith('/reviews');
+  const store = STORES[url.hostname];
+  const isStoreListing = Boolean(store) && !url.pathname.endsWith('/reviews');
   if (el.dataset.install !== undefined || isStoreListing) {
     track('chrome_install_click', {
       page_location: window.location.href,
       page_path: path,
       button_location: el.dataset.location || 'unknown',
-      button_text: linkText(el)
+      button_text: linkText(el),
+      store: store || 'chrome'
     });
     return;
   }

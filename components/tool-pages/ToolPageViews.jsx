@@ -6,7 +6,7 @@ import Breadcrumbs from '@/components/Breadcrumbs';
 import CtaBand from '@/components/CtaBand';
 import FaqAccordion from '@/components/FaqAccordion';
 import Icon from '@/components/Icon';
-import InstallLink from '@/components/InstallLink';
+import InstallLink, { AlsoOnEdge } from '@/components/InstallLink';
 import JsonLd from '@/components/JsonLd';
 import KeyFacts from '@/components/KeyFacts';
 import Screenshot from '@/components/Screenshot';
@@ -149,6 +149,7 @@ export function MassUnfollowView({ lang, page, t, common }) {
           <h1>{t.h1[0]}<span className="gradient-text">{t.h1[1]}</span></h1>
           <p className="lead">{t.lead}</p>
           <div className="cta-row"><InstallLink location="mass_hero" size="lg" srLabel={f.srLabel}>{common.install}</InstallLink></div>
+          <AlsoOnEdge location="mass_hero" />
           <StoreRating location="mass_hero" className="lp-rating" template={lang === 'en' ? undefined : common.rating} lang={f.tag} />
           <ul className="lp-points" role="list">
             {t.points.map((point) => <li key={point}><Icon name="check" />{point}</li>)}

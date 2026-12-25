@@ -33,6 +33,12 @@
     "note": "UnfollowX Pro is free and runs in Chrome or Edge on a computer. It doesn’t run on phones.",
     "store": "View in the Chrome Web Store"
   },
+  "edge": {
+    "cta": "Add to Edge: Free",
+    "short": "Add to Edge",
+    "also": "Also on Microsoft Edge Add-ons",
+    "opens": "(opens Microsoft Edge Add-ons in a new tab)"
+  },
   "footer": {
     "blurb": "A free Chrome extension to mass unfollow on Twitter (X): find non-followers, track follower changes and bulk unfollow at a safe pace. Free forever, with no premium plan.",
     "columns": {

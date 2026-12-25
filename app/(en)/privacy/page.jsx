@@ -33,7 +33,7 @@ export default function PrivacyPage() {
       <section className="page-hero">
         <div className="container">
           <Breadcrumbs items={[{ name: 'Privacy policy', path: '/privacy' }]} />
-          <div className="eyebrow" style={{ marginTop: 28 }}>Last updated · December 22, 2026</div>
+          <div className="eyebrow" style={{ marginTop: 28 }}>Last updated · December 25, 2026</div>
           <h1>Your data, <span className="gradient-text">clearly explained.</span></h1>
           <p className="lead">This policy covers the UnfollowX Pro browser extension (version {EXTENSION.privacyPolicyFrom} and later) and this website, www.unfollowx.com.</p>
         </div>
@@ -147,7 +147,7 @@ export default function PrivacyPage() {
           <ul>
             <li>pages viewed, the referring page or search source, and campaign parameters in the URL;</li>
             <li>device, browser, screen size, language and approximate location (city or region, derived by Google from your IP address);</li>
-            <li>interactions on this site: clicks on Chrome Web Store links, call-to-action and navigation links, outbound links, FAQ questions opened, theme changes and use of the interactive demo;</li>
+            <li>interactions on this site: clicks on Chrome Web Store and Microsoft Edge Add-ons links, use of “Send to my computer” on a phone (only which option you used, never where you send it), call-to-action and navigation links, outbound links, FAQ questions opened, theme changes and use of the interactive demo;</li>
             <li>whether a visit came from an AI assistant such as ChatGPT or Perplexity (only the assistant’s website name, never the address of the conversation).</li>
           </ul>
           <p>We don’t send names, email addresses, X usernames, X account data or anything you type into the demo. Google signals and ad personalization are disabled in our configuration, and advertising consent types are set to “denied”. Google states that <a href="https://support.google.com/analytics/answer/12017362" target="_blank" rel="noopener">Google Analytics 4 does not log or store IP addresses</a>.</p>
@@ -169,7 +169,7 @@ export default function PrivacyPage() {
           ) : null}
           <h3>Small preferences stored in your browser</h3>
           <p>The site stores your theme choice (<code>unfollowx-theme</code>) and your analytics choice (<code>unfollowx-analytics-consent</code>) in your browser’s local storage. They never leave your device.</p>
-          <p>Links to the Chrome Web Store, X, Telegram and other services take you to sites with their own privacy practices.</p>
+          <p>Links to the Chrome Web Store, Microsoft Edge Add-ons, X, Telegram and other services take you to sites with their own privacy practices.</p>
 
           <h2 id="children">Children</h2>
           <p>The extension and website are not directed at children under 13, and the developer does not knowingly collect personal information from children.</p>

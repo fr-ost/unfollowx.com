@@ -5,12 +5,12 @@ import VideoEmbed from '@/components/VideoEmbed';
 import CtaBand from '@/components/CtaBand';
 import FaqAccordion from '@/components/FaqAccordion';
 import Icon from '@/components/Icon';
-import InstallLink from '@/components/InstallLink';
+import InstallLink, { AlsoOnEdge } from '@/components/InstallLink';
 import JsonLd from '@/components/JsonLd';
 import Screenshot from '@/components/Screenshot';
 import SupportBox from '@/components/SupportBox';
 import { buildMetadata } from '@/lib/seo';
-import { STORE_URL, absoluteUrl } from '@/lib/site';
+import { EDGE_STORE_URL, STORE_URL, absoluteUrl } from '@/lib/site';
 
 export const metadata = buildMetadata({
   title: 'How to Set Up UnfollowX Pro in Chrome',
@@ -21,8 +21,8 @@ export const metadata = buildMetadata({
 const steps = [
   {
     title: 'Add UnfollowX Pro to Chrome',
-    body: <>Open the <a href={STORE_URL} target="_blank" rel="noopener" data-install="" data-location="setup_step">UnfollowX Pro listing in the Chrome Web Store</a> and choose <strong>Add to Chrome</strong>, then confirm Chrome’s prompt. There is no UnfollowX account to create and nothing to pay. Pin the extension from Chrome’s puzzle-piece menu so its icon stays in the toolbar.</>,
-    note: 'Desktop Chrome 116 or newer. Chrome on phones and tablets doesn’t run extensions.'
+    body: <>Open the <a href={STORE_URL} target="_blank" rel="noopener" data-install="" data-location="setup_step">UnfollowX Pro listing in the Chrome Web Store</a> and choose <strong>Add to Chrome</strong>, then confirm Chrome’s prompt. On Microsoft Edge, install it from the <a href={EDGE_STORE_URL} target="_blank" rel="noopener" data-install="" data-location="setup_step">Microsoft Edge Add-ons listing</a> instead: it is the same extension. There is no UnfollowX Pro account to create and nothing to pay. Pin the extension from Chrome’s puzzle-piece menu so its icon stays in the toolbar.</>,
+    note: 'Chrome 116 or newer, or Microsoft Edge, on a computer. Chrome on phones and tablets doesn’t run extensions.'
   },
   {
     title: 'Sign in to X as usual',
@@ -79,7 +79,7 @@ export default function SetupPage() {
     name: 'How to set up UnfollowX Pro in Chrome',
     description: 'Install UnfollowX Pro, run a read-only scan of your X following list, protect accounts and start a paced run.',
     totalTime: 'PT5M',
-    tool: [{ '@type': 'HowToTool', name: 'Google Chrome (desktop, version 116 or newer)' }],
+    tool: [{ '@type': 'HowToTool', name: 'Google Chrome 116 or newer, or Microsoft Edge, on a computer' }],
     step: steps.map((s, i) => ({ '@type': 'HowToStep', position: i + 1, name: s.title, url: `${absoluteUrl('/setup')}#step-${i + 1}`, text: s.note }))
   };
 
@@ -95,6 +95,7 @@ export default function SetupPage() {
           <div className="cta-row">
             <InstallLink location="setup_hero" size="lg" />
           </div>
+          <AlsoOnEdge location="setup_hero" />
           <p className="hero-note"><span><Icon name="check" />Free forever</span><span><Icon name="check" />No sign-up</span><span><Icon name="check" />No X password</span></p>
         </div>
       </section>
