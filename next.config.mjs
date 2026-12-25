@@ -6,7 +6,7 @@ import { djb2Hash } from 'next/dist/shared/lib/hash.js';
 // function Next uses, so these rewrites keep every original
 // …/opengraph-image URL working (shared links, BlogPosting.image).
 const ogSuffix = (parent) => djb2Hash(parent).toString(36).slice(0, 6);
-const OG_SEGMENTS = ['/about', '/alternatives', '/alternatives/circleboom', '/blog', '/changelog', '/faq', '/features', '/guides', '/mass-unfollow-twitter', '/privacy', '/setup', '/twitter-non-followers-checker', '/x-follower-tracker'];
+const OG_SEGMENTS = ['/about', '/alternatives', '/alternatives/circleboom', '/blog', '/changelog', '/faq', '/features', '/guides', '/mass-unfollow-twitter', '/privacy', '/setup', '/twitter-non-followers-checker', '/video', '/x-follower-tracker'];
 const ogRewrites = [
   ...OG_SEGMENTS.map((seg) => ({ source: `${seg}/opengraph-image`, destination: `${seg}/opengraph-image-${ogSuffix(`/(en)${seg}`)}` })),
   { source: '/alternatives/:tool/opengraph-image', destination: `/alternatives/:tool/opengraph-image-${ogSuffix('/(en)/alternatives/[tool]')}` },

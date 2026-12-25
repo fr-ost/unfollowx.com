@@ -27,6 +27,7 @@ const pages = [
   { path: '/twitter-non-followers-checker', priority: 0.8, changeFrequency: 'monthly', updated: TOOL_UPDATED, images: [shot('unfollowx-pro-popup-scan-results-light-v7-4'), shot('unfollowx-pro-dashboard-following-review-v7-4')] },
   { path: '/x-follower-tracker', priority: 0.8, changeFrequency: 'monthly', updated: TOOL_UPDATED, images: [shot('unfollowx-pro-dashboard-followers-unfollowed-you-v7-4'), shot('unfollowx-pro-popup-scan-results-dark-v7-4')] },
   { path: '/setup', priority: 0.8, changeFrequency: 'monthly', updated: day('2026-12-25'), images: [shot('unfollowx-pro-settings-speed-presets-v7-4'), shot('unfollowx-pro-settings-keep-rules-v7-4')] },
+  { path: '/video', priority: 0.6, changeFrequency: 'yearly', updated: day('2026-12-25') },
   { path: '/guides', priority: 0.7, changeFrequency: 'monthly', updated: day('2026-12-25') },
   { path: '/blog', priority: 0.7, changeFrequency: 'weekly', updated: day(getArticles()[0].updatedAt) },
   { path: '/faq', priority: 0.7, changeFrequency: 'monthly', updated: day('2026-12-25') },

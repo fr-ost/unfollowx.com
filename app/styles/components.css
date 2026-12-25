@@ -528,6 +528,8 @@
 .video-facade:hover .video-play, .video-facade:focus-visible .video-play { transform: scale(1.06); }
 .video-facade:focus-visible { outline: 3px solid var(--accent); outline-offset: -3px; }
 .video-badge { position: absolute; right: 12px; bottom: 12px; padding: 3px 8px; border-radius: 6px; background: rgba(0, 0, 0, .78); color: #fff; font-size: .8125rem; font-weight: 650; font-variant-numeric: tabular-nums; }
+.video-more { margin-top: var(--space-4); font-size: var(--text-sm); }
+.video-more a, .video-note a { color: var(--accent-text); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
 .video-chapters-title { font-weight: 700; font-size: var(--text-sm); color: var(--text); }
 .video-chapters ol { list-style: none; margin: var(--space-2) 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 4px 18px; }
 .video-chapters button { display: flex; gap: 10px; width: 100%; padding: 6px 0; border: 0; background: none; text-align: left; color: var(--text-2); font-size: var(--text-sm); cursor: pointer; }

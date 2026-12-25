@@ -18,7 +18,7 @@ import { richText } from '@/components/RichText';
 import { getArticle } from '@/lib/blog';
 import { faqPageSchema } from '@/lib/faq';
 import { LOCALES, getLocale } from '@/lib/i18n';
-import { SOFTWARE_ID, WEBSITE_ID, softwareSchema, softwareSchemaWithVideo } from '@/lib/seo';
+import { SOFTWARE_ID, WEBSITE_ID, softwareSchema } from '@/lib/seo';
 import { EXTENSION, absoluteUrl } from '@/lib/site';
 import { fill, getFrame, intlTag, toolLocales, toolPath } from '@/lib/tool-pages';
 
@@ -103,11 +103,11 @@ function Guides({ slugs, lang, common, location, eyebrow, title, headingId, note
   );
 }
 
-function pageSchemas({ lang, page, t, faqId, extra = [], withVideo = false }) {
+function pageSchemas({ lang, page, t, faqId, extra = [] }) {
   const url = absoluteUrl(toolPath(page, lang));
   const l = lang === 'en' ? null : getLocale(lang);
   const base = lang === 'en'
-    ? [withVideo ? softwareSchemaWithVideo() : softwareSchema]
+    ? [softwareSchema]
     : [{ '@context': 'https://schema.org', '@type': 'WebPage', '@id': `${url}#webpage`, url, name: t.meta.title, inLanguage: l.hreflang, isPartOf: { '@id': WEBSITE_ID }, about: { '@id': SOFTWARE_ID } }];
   const faq = faqPageSchema(t.faq.items, url);
   if (l) faq.inLanguage = l.hreflang;
@@ -138,7 +138,7 @@ export function MassUnfollowView({ lang, page, t, common }) {
 
   return (
     <>
-      <JsonLd data={pageSchemas({ lang, page, t, faqId: 'faq', extra: [howTo], withVideo: true })} />
+      <JsonLd data={pageSchemas({ lang, page, t, faqId: 'faq', extra: [howTo] })} />
       <TrackEvent name="feature_page_view" params={{ feature_name: 'mass_unfollow' }} withPath />
 
       <section className="container lp-hero">

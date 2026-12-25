@@ -18,6 +18,7 @@ const EN_LINKS = {
   features: 'Features',
   howItWorks: 'How it works',
   setup: 'Setup guide',
+  video: 'Video walkthrough',
   changelog: 'Changelog',
   store: 'Chrome Web Store',
   edgeStore: 'Microsoft Edge Add-ons',
@@ -36,7 +37,7 @@ const EN_COLUMNS = { tools: 'Twitter (X) tools', product: 'Product', learn: 'Lea
 
 const columns = (tool) => [
   { key: 'tools', links: [['massUnfollow', tool('mass-unfollow-twitter')], ['checker', tool('twitter-non-followers-checker')], ['tracker', tool('x-follower-tracker')], ['alternatives', '/alternatives'], ['circleboom', '/alternatives/circleboom'], ['howToUnfollow', '/blog/how-to-unfollow-on-twitter']] },
-  { key: 'product', links: [['features', '/features'], ['howItWorks', '/#how-it-works'], ['setup', '/setup'], ['changelog', '/changelog'], ['store', STORE_URL], ['edgeStore', EDGE_STORE_URL]] },
+  { key: 'product', links: [['features', '/features'], ['howItWorks', '/#how-it-works'], ['setup', '/setup'], ['video', '/video'], ['changelog', '/changelog'], ['store', STORE_URL], ['edgeStore', EDGE_STORE_URL]] },
   { key: 'learn', links: [['guides', '/guides'], ['blog', '/blog'], ['faq', '/faq'], ['promise', '/#free-forever']] },
   { key: 'company', links: [['about', '/about'], ['privacy', '/privacy'], ['contact', '/faq#support'], ['telegram', TELEGRAM_URL], ['email', `mailto:${CONTACT_EMAIL}`]] }
 ];

@@ -42,6 +42,7 @@ ${closedTools.map((t) => `- [${t.name} alternative](${SITE_URL}${closedToolPath(
 - [About](${SITE_URL}/about): who makes UnfollowX Pro, official facts
 - [Changelog](${SITE_URL}/changelog): every release, newest first (latest: ${latestRelease.version}, ${latestRelease.date})
 - [Setup guide](${SITE_URL}/setup)
+- [Video](${SITE_URL}/video): a 3:57 walkthrough of a full cleanup, with chapters and transcript (made in November 2026)
 - [How-to guides](${SITE_URL}/guides)
 - [FAQ](${SITE_URL}/faq)
 - [Privacy policy](${SITE_URL}/privacy)

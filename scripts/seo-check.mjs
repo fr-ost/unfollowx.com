@@ -125,7 +125,7 @@ function validateNode(path, node, pageText) {
   }
   if (t.includes('VideoObject')) {
     need(path, node, ['name', 'description', 'thumbnailUrl', 'uploadDate', 'duration', 'embedUrl']);
-    (node.hasPart || []).forEach((clip, i) => { if (clip['@type'] !== 'Clip' || !clip.name || !(clip.startOffset >= 0) || !(clip.endOffset > clip.startOffset) || !clip.url) fail(path, `VideoObject clip ${i + 1} malformed`); });
+    (node.hasPart || []).forEach((clip, i) => { if (clip['@type'] !== 'Clip' || !clip.name || !(clip.startOffset >= 0) || !(clip.endOffset > clip.startOffset) || !String(clip.url || '').startsWith(`${PROD}/video?t=`)) fail(path, `VideoObject clip ${i + 1} malformed (its url must be the watch page with ?t=)`); });
   }
   if (t.includes('Organization') && node.logo !== undefined) need(path, node, ['name', 'url', 'logo']);
   else if (t.includes('Organization')) need(path, node, ['name']);
@@ -217,13 +217,18 @@ for (const url of urls) {
       nodes.forEach((n) => { types(n).forEach((t) => schemaTypes.add(t)); validateNode(path, n, pageText); });
     } catch (e) { fail(path, `invalid JSON-LD: ${e.message}`); }
   }
-  // Google expects a video in structured data to be visible on the page: a
-  // VideoObject (top level or nested, e.g. SoftwareApplication.video) only
-  // where the player is shown, and the player always with its markup.
+  // Google indexes a video on its watch page only (Search Console: "Video isn't
+  // on a watch page"). So /video has the player and the VideoObject markup, and
+  // every other page that shows the player has no markup but links to /video.
   const videoMarkup = [...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/gi)].some((m) => m[1].includes('"VideoObject"'));
   const videoPlayer = /class="video-facade"|<iframe[^>]+youtube(?:-nocookie)?\.com\/embed\//.test(body);
-  if (videoMarkup && !videoPlayer) fail(path, 'VideoObject markup but no video player on the page');
-  if (videoPlayer && !videoMarkup) fail(path, 'video player without VideoObject markup');
+  if (path === '/video') {
+    if (!videoMarkup) fail(path, 'the watch page has no VideoObject markup');
+    if (!videoPlayer) fail(path, 'the watch page has no video player');
+  } else {
+    if (videoMarkup) fail(path, 'VideoObject markup belongs on /video only');
+    if (videoPlayer && !linkTargets(body).includes('/video')) fail(path, 'video player without a link to the watch page /video');
+  }
   if (path !== '/' && !LOCALE_HOME.test(path) && !schemaTypes.has('BreadcrumbList')) fail(path, 'no BreadcrumbList JSON-LD');
   if (path !== '/' && !LOCALE_HOME.test(path) && !/aria-label="Breadcrumb"/.test(body)) fail(path, 'no visible breadcrumb');
 

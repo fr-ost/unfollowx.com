@@ -189,6 +189,13 @@
 .lp-points li { display: flex; gap: 10px; color: var(--text-2); line-height: 1.55; }
 .lp-points svg { width: 18px; height: 18px; flex: none; margin-top: 3px; color: var(--success); }
 .lp-section { padding-top: var(--section-y); }
+
+/* Watch page (/video): the player is the main content, near the top */
+.container-watch { width: min(100% - (var(--gutter) * 2), 960px); margin-inline: auto; }
+.video-hero { padding-top: clamp(1.5rem, 1rem + 2vw, 2.75rem); }
+.video-hero h1 { margin-top: var(--space-5); font-size: clamp(1.75rem, 1.2rem + 2.2vw, 2.75rem); }
+.video-hero .lead { margin-top: var(--space-3); font-size: var(--text-lg); }
+.video-note { margin-top: var(--space-6); padding-top: var(--space-5); border-top: 1px solid var(--border); font-size: var(--text-sm); line-height: 1.65; color: var(--text-2); }
 .lp-split { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(2rem, 1rem + 4vw, 4.5rem); align-items: center; }
 .lp-split h2 { font-size: var(--text-3xl); margin-top: var(--space-4); }
 .lp-split .prose { margin-top: var(--space-5); }
