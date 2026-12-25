@@ -72,6 +72,7 @@ export default async function LocalePage({ params }) {
           <span className="badge locale-badge"><span className="badge-dot"><Icon name="check" strokeWidth={3} /></span>{l.ui.trust[0]}</span>
           <h1>{l.title}</h1>
           <p className="lead">{l.intro[0]}</p>
+          <p className="locale-where">{l.ui.where}</p>
           {l.intro[1] ? <p className="locale-note"><Icon name="refresh" />{l.intro[1]}</p> : null}
           <div className="cta-row">
             <InstallLink location={loc('hero')} size="lg">{l.ui.cta}</InstallLink>

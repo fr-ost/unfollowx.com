@@ -1,6 +1,6 @@
 X tells you when someone follows you, but not when someone leaves. There is no unfollow notification and no unfollow history in the app. The only reliable way to find out who unfollowed you is to **save your followers list, check it again later, and compare the two**. Tools automate that comparison; none of them can see unfollows from before you started tracking.
 
-> [!TIP] **Quick answer:** with [UnfollowX Pro](/x-follower-tracker), run a scan to save your first followers snapshot. Next time you scan (or press **Check now** on the Followers page), it compares the new complete list with the previous one and shows **Unfollowed you**, **New followers** and **You don’t follow back**.
+> [!TIP] **Quick answer:** with [UnfollowX Pro](/x-follower-tracker), run a scan to save your first followers snapshot. Next time you scan (or press **Check now** on the Followers page), it compares the new complete list with the previous one and shows **Unfollowed you**, **New followers** and **You don’t follow back**. It is free, with no paid plan, and runs in Chrome or Edge on a computer, not on a phone.
 
 The same scan also shows the other side — [who you follow that doesn’t follow you back](/twitter-non-followers-checker) — and, if you want to tidy up, lets you [unfollow them in bulk](/mass-unfollow-twitter) at a measured pace.
 

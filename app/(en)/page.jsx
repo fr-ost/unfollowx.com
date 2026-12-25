@@ -143,7 +143,7 @@ export default function HomePage() {
           <div className="hero-copy">
             <span className="badge hero-badge"><span className="badge-dot"><Icon name="check" strokeWidth={3} /></span>Free forever · Safe pace</span>
             <h1>Mass unfollow on Twitter (X) — <span className="gradient-text">free, safe and in bulk</span></h1>
-            <p className="hero-lede">UnfollowX Pro is a free Chrome extension that finds who doesn’t follow you back on Twitter / X, then bulk unfollows them at a human pace while your whitelist stays safe.</p>
+            <p className="hero-lede">UnfollowX Pro finds who doesn’t follow you back on Twitter (X), then bulk unfollows them at a human pace while your whitelist stays safe. It is free, with no paid plan, and runs in Chrome or Edge on a computer, not on a phone.</p>
             <div className="cta-row hero-ctas">
               <InstallLink location="hero" size="lg">Add to Chrome — It’s Free</InstallLink>
               <Link className="btn btn-secondary btn-lg" href="/mass-unfollow-twitter" data-cta="How mass unfollow works" data-cta-location="hero">How mass unfollow works <Icon name="arrowRight" className="btn-arrow" /></Link>

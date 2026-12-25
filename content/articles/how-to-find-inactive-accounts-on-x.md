@@ -1,4 +1,4 @@
-**Quick answer:** to find inactive accounts you follow on X, check when each one last posted, because X has no built-in filter for it. UnfollowX Pro, a free Chrome extension, does this for your whole following list and filters accounts by 30, 90 or 180 days or a year since their newest readable post.
+**Quick answer:** to find inactive accounts you follow on X, check when each one last posted, because X has no built-in filter for it. UnfollowX Pro does this for your whole following list and filters accounts by 30, 90 or 180 days or a year since their newest readable post. It is free, with no paid plan, and runs in Chrome or Edge on a computer, not on a phone.
 
 An inactive account is one that has stopped posting. Following a lot of them doesn’t hurt you, but it does make your following list a poor picture of who you actually read — and it inflates the number of accounts X counts against your follow limits. X has no built-in filter for inactive accounts, so finding them means checking when each account last posted.
 

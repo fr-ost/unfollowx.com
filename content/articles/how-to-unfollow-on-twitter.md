@@ -1,4 +1,4 @@
-Unfollowing someone on Twitter (X) takes two taps once you know where the button is. This guide shows every way to unfollow on the web, on iPhone and on Android, how to see the full list of accounts you follow, and what actually changes when you unfollow someone. If you need to remove more than a handful of accounts, skip to [unfollowing hundreds at once](#need-to-unfollow-hundreds-at-once).
+Unfollowing someone on Twitter (X) takes two taps once you know where the button is. This guide shows every way to unfollow on the web, on iPhone and on Android, how to see the full list of accounts you follow, and what actually changes when you unfollow someone. If you need to remove more than a handful of accounts, skip to [unfollowing hundreds at once](#need-to-unfollow-hundreds-at-once) with UnfollowX Pro. It is free, with no paid plan, and runs in Chrome or Edge on a computer, not on a phone.
 
 > [!NOTE] X redesigns its apps from time to time, so a button may look slightly different from the description here. The labels — **Following**, **Unfollow** and the **⋯** (More) menu — have stayed the same for years.
 
