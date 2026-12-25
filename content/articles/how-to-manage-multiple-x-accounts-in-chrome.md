@@ -1,19 +1,34 @@
-Plenty of people run more than one X account: a personal account and a work one, a brand and its founder, or a few client accounts. Chrome gives you two good ways to handle this — X’s built-in account switcher and separate Chrome profiles — and the right choice depends on how often you switch and how strictly you want to keep accounts apart.
+**Quick answer:** to manage multiple X (Twitter) accounts on one computer, add them all to X’s own account switcher. On x.com, open the account menu, choose **Add an existing account** and sign in. After that you switch in one click. If two accounts must never mix, give each one its own browser profile instead.
 
-Whichever option you choose, [UnfollowX Pro](/) keeps each account’s scan, whitelist and history separate — so a [non-follower check](/twitter-non-followers-checker) or a [bulk unfollow](/mass-unfollow-twitter) on one account never touches another.
+## Which way fits you?
+
+| Your situation | Best way |
+| --- | --- |
+| Two or three accounts that you run yourself | X’s account switcher |
+| You want to see several accounts side by side | One browser profile per account |
+| Client accounts, or a brand and a personal account that must not mix | One browser profile per account |
+| A team shares one account | X’s Delegate feature |
 
 ## Option 1: X’s account switcher
 
-X lets you [add and switch between several accounts](https://help.x.com/en/managing-your-account/managing-multiple-x-accounts) in the same browser. On x.com, open the account menu at the bottom of the left sidebar and choose **Add an existing account**, then sign in. Afterwards, the same menu switches between accounts in a click.
+This works in any browser and in X’s phone apps. X explains it on its page about [managing multiple accounts](https://help.x.com/en/managing-your-account/managing-multiple-x-accounts).
+
+1. Open x.com and click your profile icon in the side menu.
+2. Choose **Add an existing account** and sign in to the second account.
+3. Open the same menu whenever you want to switch.
 
 **Good for:** switching a few times a day between accounts you manage yourself.
-**Trade-off:** all accounts share the same browser, extensions and history, so it’s easy to post or act from the wrong account if you’re not paying attention.
+**Trade-off:** all accounts share one browser, so it’s easy to post or act from the wrong one. Check the profile picture before you press anything.
 
-## Option 2: One Chrome profile per account
+## Option 2: Share one account with Delegate
 
-Chrome profiles are separate browser identities, each with its own cookies, history, bookmarks and extensions. Signing in to a different X account in each profile keeps them completely apart, and you can open profiles side by side in separate windows with different colours and names. Chrome’s help explains [how to add and switch profiles](https://support.google.com/chrome/answer/2364824).
+If several people need the same account, don’t share the password. X’s [Delegate feature](https://help.x.com/en/managing-your-account/how-to-use-the-delegate-feature) lets the owner invite someone as an admin or a contributor. They use the account from their own login, and the owner can remove them at any time. You find it on x.com in the settings, under **Security and account access**.
 
-**Good for:** accounts that must never mix — clients, a brand and a personal account, or accounts used by different people.
+## Option 3: One Chrome profile per account
+
+A Chrome profile is like a separate browser, with its own sign-ins, history, bookmarks and extensions. Sign in to a different X account in each profile, and they stay apart. You can open the profiles next to each other in separate windows, each with its own name and colour. Google explains [how to add and switch profiles](https://support.google.com/chrome/answer/2364824).
+
+**Good for:** accounts that must never mix, such as clients, or a brand and a personal account.
 **Trade-off:** you install extensions per profile, so a tool you use in one profile needs to be added to the others.
 
 | | X account switcher | Separate Chrome profiles |
@@ -24,11 +39,11 @@ Chrome profiles are separate browser identities, each with its own cookies, hist
 | Extensions and their data | Shared | Separate per profile |
 | Risk of acting as the wrong account | Higher | Lower |
 
-## Managing following lists across accounts with UnfollowX Pro
+## Cleaning up the following list of each account
 
-[UnfollowX Pro](/features) supports multiple X accounts in either setup.
+[UnfollowX Pro](/features) works with several X accounts in either setup, so a [non-follower check](/twitter-non-followers-checker) or a [bulk unfollow](/mass-unfollow-twitter) on one account never touches another. It is free, with no paid plan, and runs in Chrome or Edge on a computer, not on a phone.
 
-**With X’s account switcher (one Chrome profile):** the extension keeps each X account’s data separate — its scan, whitelist, history, saved groups and daily action count. When you switch to another account on X, that account’s data loads automatically. It never switches in the middle of a run, so a cleanup for one account can’t spill into another. In **Settings**, you can see the accounts the extension has saved and delete one account’s data without affecting the others.
+**With X’s account switcher (one Chrome profile):** the extension keeps each X account’s data separate: its scan, whitelist, history, saved groups and daily action count. When you switch to another account on X, that account’s data loads automatically. It never switches in the middle of a run, so a cleanup for one account can’t spill into another. In **Settings**, you can see the accounts the extension has saved and delete one account’s data without affecting the others.
 
 **With separate Chrome profiles:** install UnfollowX Pro in each profile. Each installation has its own extension storage, settings and daily count.
 
@@ -36,28 +51,24 @@ Chrome profiles are separate browser identities, each with its own cookies, hist
 
 ## Habits that prevent mix-ups
 
-- **Name and colour your profiles** clearly in Chrome (for example “Brand — red”, “Personal — blue”).
+- **Name and colour your profiles** clearly in Chrome (for example a red “Brand” and a blue “Personal”).
 - **Keep separate whitelists.** A friend you protect on your personal account may not matter to your brand account, and the reverse.
 - **Pace each account independently.** X applies [follow limits](https://help.x.com/en/using-x/x-follow-limit) to each account; UnfollowX Pro’s daily limit is tracked per account too.
-- **Export before big changes.** A CSV of each account’s following list is a cheap backup — see [how to export your X following list](/blog/how-to-export-your-x-following-list-to-csv).
+- **Export before big changes.** A CSV of each account’s following list is a cheap backup. See [how to export your X following list](/blog/how-to-export-your-x-following-list-to-csv).
 - **Sign out of accounts you no longer manage.** Old sessions are easy to forget in a shared browser.
 
 [[cta]]
 
 ## Frequently asked questions
 
-### How many X accounts can I add to the switcher?
-
-X sets the number. Check X’s [help page on managing multiple accounts](https://help.x.com/en/managing-your-account/managing-multiple-x-accounts) for the current details.
-
 ### Can I merge two X accounts?
 
 No. X doesn’t offer a way to merge accounts or move followers between them.
 
-### Does UnfollowX Pro mix data between accounts?
+### Does this work in Microsoft Edge too?
 
-No. Scans, whitelists, history, groups and daily counts are stored per X account, and switching accounts never happens mid-run.
+Yes. X’s account switcher works in any browser, and Edge has profiles as well.
 
 ## The bottom line
 
-Use X’s account switcher if you manage a couple of accounts yourself and switch often. Use separate Chrome profiles when accounts must stay strictly apart. Either way, keep a separate whitelist and pace for each account, and check which account is active before any bulk change.
+Use X’s account switcher for a couple of accounts you run yourself, Delegate for a shared account, and separate Chrome profiles when accounts must stay apart. Whatever you choose, check which account is active before any bulk change.
