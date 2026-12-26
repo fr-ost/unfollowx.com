@@ -130,6 +130,7 @@ export default async function LocalePage({ params }) {
           <h2>{h('data')}</h2>
           {s.data.paragraphs.map((p) => <p key={p}>{p}</p>)}
           <p>{l.ui.featureNote}</p>
+          <p>{l.ui.adsNote}</p>
           <p><Link href="/privacy" hrefLang="en" className="text-link">{l.ui.privacy} <Icon name="arrowRight" className="arrow" size={15} /></Link></p>
         </div>
       </section>

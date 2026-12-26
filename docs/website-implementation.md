@@ -100,7 +100,7 @@ Rewritten (same URLs): see-who-doesn’t-follow-back, find-out-who-unfollowed, m
 - **Sample data is labelled** (“Sample data”, “Interactive demo · sample accounts · not connected to X”).
 - **Real screenshots** come from the extension’s store assets and are captioned as such.
 - **Independent product disclaimer** in the footer, features page, articles and privacy policy.
-- Optional donations and the GrowX link inside the extension are disclosed in the FAQ (“Why is it free?”) rather than hidden; no commercial reason or future funding claim is invented.
+- Optional donations, the GrowX link and (from 7.4.5) the two small ads inside the extension are disclosed in the FAQ (“Why is it free?”) rather than hidden; the ads are also on the home page of every language and in the privacy policy; no commercial reason or future funding claim is invented.
 
 ## 5. Analytics
 

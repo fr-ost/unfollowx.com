@@ -16,12 +16,12 @@ const languages = absMap(LANGUAGE_ALTERNATES);
 // The three tool pages form one hreflang cluster each (English + translations).
 // Every language says "free, computer only" near the top since this date.
 const TOOL_UPDATED = day('2026-12-25');
-const LOCALE_HOME_UPDATED = day('2026-12-25');
+const LOCALE_HOME_UPDATED = day('2026-12-26');
 const toolLanguages = Object.fromEntries(TOOL_PAGES.map((page) => [page, absMap(toolAlternates(page))]));
 const shot = (name) => `${SITE_URL}/images/screenshots/${name}.webp`;
 
 const pages = [
-  { path: '/', priority: 1, changeFrequency: 'weekly', languages: true, updated: day('2026-12-25'), images: [shot('unfollowx-pro-popup-scan-results-light-v7-4'), shot('unfollowx-pro-dashboard-overview-light-v7-4'), shot('unfollowx-pro-dashboard-inactive-accounts-dark-v7-4')] },
+  { path: '/', priority: 1, changeFrequency: 'weekly', languages: true, updated: day('2026-12-26'), images: [shot('unfollowx-pro-popup-scan-results-light-v7-4'), shot('unfollowx-pro-dashboard-overview-light-v7-4'), shot('unfollowx-pro-dashboard-inactive-accounts-dark-v7-4')] },
   { path: '/features', priority: 0.9, changeFrequency: 'monthly', updated: day('2026-12-22'), images: [shot('unfollowx-pro-dashboard-followers-unfollowed-you-v7-4'), shot('unfollowx-pro-dashboard-suggested-light-v7-4'), shot('unfollowx-pro-dashboard-likely-bots-dark-v7-4'), shot('unfollowx-pro-dashboard-following-review-v7-4'), shot('unfollowx-pro-settings-keep-rules-v7-4'), shot('unfollowx-pro-settings-speed-presets-v7-4'), shot('unfollowx-pro-popup-paced-run-light-v7-4')] },
   { path: '/mass-unfollow-twitter', priority: 0.9, changeFrequency: 'monthly', updated: day('2026-12-25'), images: [shot('unfollowx-pro-popup-paced-run-light-v7-4'), shot('unfollowx-pro-dashboard-following-review-v7-4'), shot('unfollowx-pro-settings-keep-rules-v7-4')] },
   { path: '/twitter-non-followers-checker', priority: 0.8, changeFrequency: 'monthly', updated: TOOL_UPDATED, images: [shot('unfollowx-pro-popup-scan-results-light-v7-4'), shot('unfollowx-pro-dashboard-following-review-v7-4')] },
@@ -30,7 +30,7 @@ const pages = [
   { path: '/video', priority: 0.6, changeFrequency: 'yearly', updated: day('2026-12-25') },
   { path: '/guides', priority: 0.7, changeFrequency: 'monthly', updated: day('2026-12-25') },
   { path: '/blog', priority: 0.7, changeFrequency: 'weekly', updated: day(getArticles()[0].updatedAt) },
-  { path: '/faq', priority: 0.7, changeFrequency: 'monthly', updated: day('2026-12-25') },
+  { path: '/faq', priority: 0.7, changeFrequency: 'monthly', updated: day('2026-12-26') },
   { path: '/alternatives', priority: 0.6, changeFrequency: 'monthly', updated: day('2026-12-25') },
   { path: '/alternatives/circleboom', priority: 0.6, changeFrequency: 'monthly', updated: day('2026-12-25'), images: [shot('unfollowx-pro-dashboard-following-review-v7-4'), shot('unfollowx-pro-settings-speed-presets-v7-4')] },
   ...closedTools.map((t) => ({ path: closedToolPath(t.slug), priority: 0.6, changeFrequency: 'yearly', updated: day(t.updated) })),
